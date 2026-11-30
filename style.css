@@ -359,3 +359,20 @@ a.member:hover{border-color:var(--accent,#7091a6);box-shadow:var(--shadow)}
 .team-links{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px 24px;font-size:.92rem;color:var(--muted)}
 .team-links a{font-weight:700;color:var(--text)}
 @media (max-width:820px){.conseiller-hero{grid-template-columns:1fr;gap:28px}.conseiller-hero .portrait{max-width:170px;order:-1}}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:14px;border:1px solid var(--line);background:#fff}
+.compare{width:100%;border-collapse:collapse;min-width:640px;font-size:.95rem}
+.compare th,.compare td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.compare thead th{background:var(--ink);color:#fff;font-weight:600;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase}
+.compare tbody th{font-weight:700;color:var(--ink)}
+.compare tbody tr:last-child th,.compare tbody tr:last-child td{border-bottom:0}
+.compare a{color:inherit}
+@media (max-width:640px){
+.compare{min-width:0}
+.compare thead{display:none}
+.compare tr{display:block;padding:14px 16px;border-bottom:1px solid var(--line)}
+.compare tbody tr:last-child{border-bottom:0}
+.compare th,.compare td{display:block;padding:0;border:0}
+.compare tbody th{font-size:1.02rem;margin-bottom:8px}
+.compare td{margin-top:6px}
+.compare td::before{content:attr(data-label);display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+}

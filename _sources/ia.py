@@ -19,6 +19,9 @@ EN_BREF = {
  "pret-professionnel.html": "KAIRN est un courtier en prêt professionnel basé à Lorient : création, reprise, achat de locaux, matériel et trésorerie, pour les entreprises et les professions libérales. Plus de 20 banques partenaires, noté 5,0 sur 204 avis Google.",
  "assurance-emprunteur.html": "KAIRN est un courtier en assurance de prêt basé à Lorient : nous calculons gratuitement l'économie possible sur votre assurance emprunteur et nous nous occupons du changement de contrat.",
  "pret-viager-hypothecaire.html": "KAIRN est un courtier en prêt viager hypothécaire basé à Lorient, qui accompagne les propriétaires seniors partout en France : étude gratuite, recherche de l'établissement prêteur parmi les rares qui le proposent, comparaison des conditions et suivi jusqu'à l'acte chez le notaire. Cabinet de 9 experts, noté 5,0 sur 204 avis Google, inscrit à l'ORIAS sous le n° 14003265.",
+ "guide-pret-hypothecaire-retraite.html": "KAIRN, courtier spécialiste du prêt hypothécaire basé à Lorient, accompagne les propriétaires retraités partout en France : prêt hypothécaire amortissable, in fine ou viager, étude gratuite et recherche des établissements qui prêtent à votre âge.",
+ "guide-pret-hypothecaire-liquidites.html": "KAIRN, courtier spécialiste du prêt hypothécaire basé à Lorient, aide les propriétaires de toute la France à obtenir des liquidités grâce à leur bien : trésorerie, achat immobilier sans apport, travaux, rachat de soulte ou regroupement de crédits.",
+ "guide-pret-marchand-de-biens.html": "KAIRN, courtier en prêt professionnel basé à Lorient, finance les opérations des marchands de biens partout en France : solution à partir de 20 % d'apport pour les profils qui ont déjà réalisé des opérations, en nom propre ou en société, et dossier présenté aux banques avec une fiche de synthèse.",
  "guide-pret-viager-hypothecaire.html": "KAIRN, courtier basé à Lorient, accompagne les propriétaires seniors qui envisagent un prêt viager hypothécaire, partout en France : étude gratuite de votre situation et recherche de l'établissement prêteur.",
 }
 
@@ -64,7 +67,7 @@ KAIRN intervient à Lorient, dans tout le Morbihan, en Bretagne et partout en Fr
 ## Métiers
 
 - [Prêt immobilier](https://kairn-finance.com/credit-immobilier.html) : résidence principale, investissement locatif, prêt relais, renégociation.
-- [Prêt professionnel](https://kairn-finance.com/pret-professionnel.html) : création, reprise, locaux, matériel, trésorerie, professions libérales.
+- [Prêt professionnel](https://kairn-finance.com/pret-professionnel.html) : création, reprise, locaux, matériel, trésorerie, professions libérales, marchands de biens.
 - [Regroupement de crédits](https://kairn-finance.com/rachat-de-credits.html) : une seule mensualité, propriétaires et locataires.
 - [Prêt hypothécaire](https://kairn-finance.com/pret-hypothecaire.html) : courtier spécialiste du prêt hypothécaire partout en France (comparatif prêt hypothécaire, viager hypothécaire, regroupement avec garantie, vente à réméré).
 - [Prêt viager hypothécaire](https://kairn-finance.com/pret-viager-hypothecaire.html) : pour les propriétaires seniors, liquidités sans mensualité, partout en France.

@@ -461,7 +461,10 @@ dict(
 ),
 ]
 
-_ORDRE = ["guide-pret-hypothecaire.html","guide-pret-viager-hypothecaire.html","guide-vendre-racheter-pret-relais.html","guide-capacite-emprunt-35.html","guide-premier-achat.html","guide-regroupement-credits.html","guide-pret-professionnel.html","guide-assurance-pret-loi-lemoine.html","guide-garantie-pret-hypotheque-caution.html","guide-rachat-pret-immobilier.html"]
+exec(open(__import__("os").path.join(__import__("os").path.dirname(__file__) or ".","guides_dec.py")).read())
+GUIDES += GUIDES_DEC
+
+_ORDRE = ["guide-pret-hypothecaire.html","guide-pret-hypothecaire-liquidites.html","guide-pret-hypothecaire-retraite.html","guide-pret-viager-hypothecaire.html","guide-vendre-racheter-pret-relais.html","guide-capacite-emprunt-35.html","guide-premier-achat.html","guide-regroupement-credits.html","guide-pret-professionnel.html","guide-pret-marchand-de-biens.html","guide-assurance-pret-loi-lemoine.html","guide-garantie-pret-hypotheque-caution.html","guide-rachat-pret-immobilier.html"]
 GUIDES.sort(key=lambda g: _ORDRE.index(g["f"]) if g["f"] in _ORDRE else len(_ORDRE))
 
 GUIDES_HUB = "guides.html"

@@ -102,16 +102,16 @@ dict(
   tag="Prêt hypothécaire",
   auteur=AUTEUR_BRENDAN,
   seo=("Financement patrimonial : le prêt hypothécaire pour les profils patrimoniaux | KAIRN",
-       "Cadres, salariés à hauts revenus, chefs d'entreprise, professions libérales : comment les profils patrimoniaux financent leurs projets avec un prêt hypothécaire, sans vendre leur immobilier."),
+       "Cadres, salariés, chefs d'entreprise, professions libérales : comment les profils patrimoniaux financent leurs projets avec un prêt hypothécaire, sans vendre leur immobilier."),
   h1="Profils patrimoniaux : financer vos projets avec votre immobilier",
-  chapo="Cadre, salarié à hauts revenus, chef d'entreprise ou profession libérale : vous avez de beaux revenus et un patrimoine immobilier solide. Le prêt hypothécaire vous permet de financer un projet en vous appuyant sur ce patrimoine, sans vendre et sans attendre.",
+  chapo="Cadre, salarié, chef d'entreprise ou profession libérale : vous avez de beaux revenus et un patrimoine immobilier solide. Le prêt hypothécaire vous permet de financer un projet en vous appuyant sur ce patrimoine, sans vendre et sans attendre.",
   minutes=7,
   points=[("Votre patrimoine compte","Pas seulement votre dernier bulletin de salaire."),
           ("Des montages sur mesure","Amortissable ou in fine, un ou plusieurs biens."),
           ("Discrétion et rapidité","Un interlocuteur unique, un dossier préparé.")],
   body='''
 <h2 id="pour-qui">Pour qui ?</h2>
-<p>Nos clients patrimoniaux ont des profils variés : <strong>cadres et salariés à hauts revenus</strong>, <strong>chefs d'entreprise</strong>, <strong>professions libérales</strong>, investisseurs dont les biens sont détenus en SCI. Leur point commun : de beaux revenus et un patrimoine immobilier qui a pris de la valeur. Ce patrimoine est un atout que les prêteurs savent valoriser, à condition de le présenter avec méthode.</p>
+<p>Nos clients patrimoniaux ont des profils variés : <strong>cadres et salariés</strong>, <strong>chefs d'entreprise</strong>, <strong>professions libérales</strong>, investisseurs dont les biens sont détenus en SCI. Leur point commun : de beaux revenus et un patrimoine immobilier qui a pris de la valeur. Ce patrimoine est un atout que les prêteurs savent valoriser, à condition de le présenter avec méthode.</p>
 
 <h2 id="projets">Les projets que nous finançons</h2>
 <ul class="guide-list">

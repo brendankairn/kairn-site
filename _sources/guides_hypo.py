@@ -98,24 +98,24 @@ dict(
 dict(
   f="guide-pret-hypothecaire-patrimonial.html",
   date="2026-12-07",
-  court="Profils patrimoniaux et dirigeants",
+  court="Profils patrimoniaux",
   tag="Prêt hypothécaire",
   auteur=AUTEUR_BRENDAN,
-  seo=("Financement patrimonial : prêt hypothécaire pour dirigeants et profils patrimoniaux | KAIRN",
-       "Revenus élevés mais irréguliers, dividendes, patrimoine immobilier important : comment les dirigeants et profils patrimoniaux financent leurs projets avec un prêt hypothécaire."),
-  h1="Profils patrimoniaux et dirigeants : financer vos projets avec votre immobilier",
-  chapo="Des revenus confortables, un patrimoine immobilier solide, et pourtant un dossier que les banques classent mal : revenus variables, dividendes, holdings, biens en SCI. Le prêt hypothécaire est souvent la réponse la plus simple pour ces profils.",
+  seo=("Financement patrimonial : le prêt hypothécaire pour les profils patrimoniaux | KAIRN",
+       "Cadres, salariés à hauts revenus, chefs d'entreprise, professions libérales : comment les profils patrimoniaux financent leurs projets avec un prêt hypothécaire, sans vendre leur immobilier."),
+  h1="Profils patrimoniaux : financer vos projets avec votre immobilier",
+  chapo="Cadre, salarié à hauts revenus, chef d'entreprise ou profession libérale : vous avez de beaux revenus et un patrimoine immobilier solide. Le prêt hypothécaire vous permet de financer un projet en vous appuyant sur ce patrimoine, sans vendre et sans attendre.",
   minutes=7,
   points=[("Votre patrimoine compte","Pas seulement votre dernier bulletin de salaire."),
           ("Des montages sur mesure","Amortissable ou in fine, un ou plusieurs biens."),
           ("Discrétion et rapidité","Un interlocuteur unique, un dossier préparé.")],
   body='''
-<h2 id="pourquoi">Pourquoi ces dossiers sont mal traités</h2>
-<p>Les grilles des banques sont faites pour des salaires réguliers. Un dirigeant qui se rémunère en partie par dividendes, un professionnel libéral dont les revenus varient d'une année à l'autre, un investisseur dont le patrimoine est logé dans plusieurs SCI : ces profils sont souvent solides, mais ils <strong>rentrent mal dans les cases</strong>. Le patrimoine immobilier, lui, est un argument que tous les prêteurs comprennent.</p>
+<h2 id="pour-qui">Pour qui ?</h2>
+<p>Nos clients patrimoniaux ont des profils variés : <strong>cadres et salariés à hauts revenus</strong>, <strong>chefs d'entreprise</strong>, <strong>professions libérales</strong>, investisseurs dont les biens sont détenus en SCI. Leur point commun : de beaux revenus et un patrimoine immobilier qui a pris de la valeur. Ce patrimoine est un atout que les prêteurs savent valoriser, à condition de le présenter avec méthode.</p>
 
 <h2 id="projets">Les projets que nous finançons</h2>
 <ul class="guide-list">
-<li><b>Apporter des fonds à son entreprise.</b> Compte courant d'associé, rachat de parts, développement, sans alourdir le bilan de la société.</li>
+<li><b>Apporter des fonds à son entreprise, pour les chefs d'entreprise.</b> Compte courant d'associé, rachat de parts, développement, sans alourdir le bilan de la société.</li>
 <li><b>Acheter un bien sans attendre une vente.</b> Une résidence, un bien d'exception, une opportunité à saisir rapidement.</li>
 <li><b>Réorganiser son patrimoine.</b> Regrouper des crédits, racheter des parts de SCI, sortir d'une indivision, préparer une transmission.</li>
 <li><b>Disposer d'une réserve de trésorerie.</b> Pour un projet personnel ou familial, une donation, un investissement.</li>

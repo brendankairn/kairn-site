@@ -2,6 +2,9 @@ Options -Indexes
 
 # www.kairn-finance.com -> kairn-finance.com (HTTPS)
 RewriteEngine On
+# ancien domaine kairn-finance.fr (+ www) -> kairn-finance.com (multisite OVH avec SSL ; mails et CRM du .fr non concernés)
+RewriteCond %{HTTP_HOST} ^(www\.)?kairn-finance\.fr$ [NC]
+RewriteRule ^(.*)$ https://kairn-finance.com/$1 [R=301,L]
 RewriteCond %{HTTP_HOST} ^www\.kairn-finance\.com$ [NC]
 RewriteRule ^(.*)$ https://kairn-finance.com/$1 [R=301,L]
 RewriteCond %{HTTPS} off

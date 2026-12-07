@@ -159,13 +159,13 @@ def sim_assurance(p="ass"):
 
 def sim_hypo(p="hyp"):
     return f'''<div class="sim" data-sim="hypothecaire"><div class="sim-inputs">
-{rng(p,"valeur","Valeur de votre bien",80000,1500000,10000,320000)}
-{rng(p,"crd","Crédit restant sur ce bien",0,500000,5000,40000)}
+{rng(p,"valeur","Valeur du ou des biens en garantie",80000,3000000,10000,320000)}
+{rng(p,"crd","Crédit restant sur ces biens",0,1500000,5000,40000)}
 {rng(p,"duree","Durée souhaitée",5,25,1,15,"ans")}
 {rng(p,"taux","Taux indicatif",3,8,0.1,4.8,"pct1")}
 </div><div class="sim-out"><span class="out-label">Montant mobilisable estimé</span><span class="big" data-out="mobilisable">–</span>
-<div class="out-lines"><div>Mensualité correspondante<b data-out="mensualite" data-fmt="eurm">–</b></div><div>Quotité retenue<b>70 % de la valeur</b></div></div>
-<p class="fine">Estimation indicative : la valeur retenue par la banque, votre capacité de remboursement et la nature du bien déterminent le montant final.</p>
+<div class="out-lines"><div>Mensualité correspondante<b data-out="mensualite" data-fmt="eurm">–</b></div><div>Quotité retenue<b>jusqu'à 70 % de la valeur</b></div></div>
+<p class="fine">Estimation indicative, calculée au maximum de 70 % : selon la situation et la nature du bien, la quotité peut être plus basse. La valeur retenue par le prêteur et votre capacité de remboursement déterminent le montant final.</p>
 <a class="btn btn-light" href="contact.html#hypo">Étudier mon prêt hypothécaire {I["arrow"]}</a></div></div>'''
 
 def sim_pro(p="pro"):
@@ -293,7 +293,7 @@ if MODE=="site":
         if p in _old and _old[p]!=today: return _old[p]
         d=_sp.run(["git","-C",OUT,"log","-1","--format=%cs","--",p],capture_output=True,text=True).stdout.strip()
         return d or today
-    pages=["index.html","credit-immobilier.html","pret-professionnel.html","rachat-de-credits.html","pret-hypothecaire.html","pret-viager-hypothecaire.html","assurance-emprunteur.html","simulateurs.html","cabinet.html","partenaires.html","bmb-financement.html","contact.html","mentions-legales.html"]+[z["f"] for z in ZONES]+[v["f"] for v in HYPO_VILLES]+[conseiller_url(c["slug"]) for c in CONSEILLERS]+["guides.html"]+[g["f"] for g in GUIDES]
+    pages=["index.html","credit-immobilier.html","pret-professionnel.html","rachat-de-credits.html","pret-hypothecaire.html","pret-viager-hypothecaire.html","assurance-emprunteur.html","simulateurs.html","simulateur-pret-hypothecaire.html","cabinet.html","partenaires.html","bmb-financement.html","contact.html","mentions-legales.html"]+[z["f"] for z in ZONES]+[v["f"] for v in HYPO_VILLES]+[conseiller_url(c["slug"]) for c in CONSEILLERS]+["guides.html"]+[g["f"] for g in GUIDES]
     urls="".join(f"  <url><loc>https://kairn-finance.com/{'' if p=='index.html' else p}</loc><lastmod>{lastmod(p)}</lastmod></url>\n" for p in pages)
     open(os.path.join(OUT,"sitemap.xml"),"w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
     open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nDisallow: /_sources/\nDisallow: /envoi.php\n\nSitemap: https://kairn-finance.com/sitemap.xml\n")
@@ -302,6 +302,6 @@ if MODE=="site":
     _llms+="\n## Prêt hypothécaire partout en France\n\n"+"".join(f"- [Prêt hypothécaire à {v['ville']}](https://kairn-finance.com/{v['f']})\n" for v in HYPO_VILLES)
     _llms+="\n## L'équipe\n\n"+"".join(f"- [{c['nom']}, {c['titre'].lower()}](https://kairn-finance.com/{conseiller_url(c['slug'])})\n" for c in CONSEILLERS)
     _llms+="\n## Guides\n\n- [Tous nos guides](https://kairn-finance.com/guides.html)\n"+"".join(f"- [{g['court']}](https://kairn-finance.com/{g['f']})\n" for g in GUIDES)
-    _llms+="\n## Outils\n\n- [Simulateurs de crédit](https://kairn-finance.com/simulateurs.html) : capacité d'emprunt, regroupement de crédits, prêt hypothécaire, prêt professionnel, assurance de prêt.\n"
+    _llms+="\n## Outils\n\n- [Simulateurs de crédit](https://kairn-finance.com/simulateurs.html) : capacité d'emprunt, regroupement de crédits, prêt hypothécaire, prêt professionnel, assurance de prêt.\n- [Simulateur de prêt hypothécaire](https://kairn-finance.com/simulateur-pret-hypothecaire.html) : montant mobilisable grâce à un ou plusieurs biens, jusqu'à 70 % de leur valeur selon leur situation et leur nature.\n"
     open(os.path.join(OUT,"llms.txt"),"w").write(_llms)
 for _f in ["favicon.svg","favicon.ico","favicon-48.png","favicon-96.png","favicon-192.png","favicon-512.png","apple-touch-icon.png"]: shutil.copy(_f, OUT)

@@ -463,8 +463,13 @@ dict(
 
 exec(open(__import__("os").path.join(__import__("os").path.dirname(__file__) or ".","guides_dec.py")).read())
 GUIDES += GUIDES_DEC
+exec(open(__import__("os").path.join(__import__("os").path.dirname(__file__) or ".","guides_hypo.py")).read())
+GUIDES += GUIDES_HYPO
+# Les guides hypothécaires sont signés par Brendan Le Roux (expertise visible pour Google et les IA).
+for _g in GUIDES:
+    if _g["tag"] in ("Prêt hypothécaire",) and "auteur" not in _g: _g["auteur"] = AUTEUR_BRENDAN
 
-_ORDRE = ["guide-pret-hypothecaire.html","guide-pret-hypothecaire-liquidites.html","guide-pret-hypothecaire-retraite.html","guide-pret-viager-hypothecaire.html","guide-vendre-racheter-pret-relais.html","guide-capacite-emprunt-35.html","guide-premier-achat.html","guide-regroupement-credits.html","guide-pret-professionnel.html","guide-pret-marchand-de-biens.html","guide-assurance-pret-loi-lemoine.html","guide-garantie-pret-hypotheque-caution.html","guide-rachat-pret-immobilier.html"]
+_ORDRE = ["guide-pret-hypothecaire.html","guide-pret-hypothecaire-liquidites.html","guide-pret-hypothecaire-patrimonial.html","guide-pret-hypothecaire-succession.html","guide-pret-hypothecaire-investisseur.html","guide-pret-hypothecaire-retraite.html","guide-pret-hypothecaire-in-fine.html","guide-pret-viager-hypothecaire.html","guide-cout-hypotheque-frais.html","guide-pret-hypothecaire-etapes-delais.html","guide-vendre-racheter-pret-relais.html","guide-capacite-emprunt-35.html","guide-premier-achat.html","guide-regroupement-credits.html","guide-pret-professionnel.html","guide-pret-marchand-de-biens.html","guide-assurance-pret-loi-lemoine.html","guide-garantie-pret-hypotheque-caution.html","guide-rachat-pret-immobilier.html"]
 GUIDES.sort(key=lambda g: _ORDRE.index(g["f"]) if g["f"] in _ORDRE else len(_ORDRE))
 
 GUIDES_HUB = "guides.html"
@@ -476,7 +481,7 @@ def guide_schema(g):
     d={"@context":"https://schema.org","@graph":[
       {"@type":"Article","headline":g["h1"],"description":g["seo"][1],"datePublished":g.get("date",GUIDE_DATE),"dateModified":g.get("date",GUIDE_DATE),"inLanguage":"fr-FR",
        "mainEntityOfPage":"https://kairn-finance.com/"+g["f"],
-       "author":{"@type":"Organization","name":"KAIRN","url":"https://kairn-finance.com/"},
+       "author":({"@type":"Person","name":g["auteur"][0],"jobTitle":"Dirigeant, expert en prêt hypothécaire","url":"https://kairn-finance.com/"+g["auteur"][1],"worksFor":{"@type":"Organization","name":"KAIRN","url":"https://kairn-finance.com/"}} if g.get("auteur") else {"@type":"Organization","name":"KAIRN","url":"https://kairn-finance.com/"}),
        "publisher":{"@type":"Organization","name":"KAIRN","url":"https://kairn-finance.com/","logo":{"@type":"ImageObject","url":"https://kairn-finance.com/favicon.svg"}}},
       {"@type":"BreadcrumbList","itemListElement":[
         {"@type":"ListItem","position":1,"name":"Accueil","item":"https://kairn-finance.com/"},
@@ -495,7 +500,7 @@ for g in GUIDES:
     body = f'''
 <section class="dark page-hero guide-hero">{HEXWM}<div class="wrap"><p class="crumbs"><a href="index.html">Accueil</a> / <a href="{GUIDES_HUB}">Guides</a> / {g["court"]}</p>
 <span class="eyebrow">Guide · {g["tag"]}</span><h1 style="margin-top:14px;max-width:24ch">{g["h1"]}</h1><p class="lead" style="margin-top:18px">{g["chapo"]}</p>
-<p class="guide-meta">Par l'équipe KAIRN · mis à jour le {_date_fr(g.get("date",GUIDE_DATE))} · {g["minutes"]} min de lecture</p></div></section>
+<p class="guide-meta">Par {('<a href="'+g["auteur"][1]+'" style="color:inherit">'+g["auteur"][0]+'</a>, '+g["auteur"][2]) if g.get("auteur") else "l'équipe KAIRN"} · mis à jour le {_date_fr(g.get("date",GUIDE_DATE))} · {g["minutes"]} min de lecture</p></div></section>
 <section class="section white"><div class="wrap guide-grid">
 <article class="guide-body"><div class="guide-points">{pts}</div>{g["body"]}</article>
 <aside class="guide-aside"><nav class="panel guide-toc" aria-label="Sommaire"><h3>Sommaire</h3><ol>{toc}</ol></nav>

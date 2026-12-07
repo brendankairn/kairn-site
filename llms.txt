@@ -73,8 +73,14 @@ KAIRN intervient à Lorient, dans tout le Morbihan, en Bretagne et partout en Fr
 - [Tous nos guides](https://kairn-finance.com/guides.html)
 - [Prêt hypothécaire](https://kairn-finance.com/guide-pret-hypothecaire.html)
 - [Liquidités grâce à son bien](https://kairn-finance.com/guide-pret-hypothecaire-liquidites.html)
+- [Profils patrimoniaux](https://kairn-finance.com/guide-pret-hypothecaire-patrimonial.html)
+- [Refinancer un bien reçu en succession](https://kairn-finance.com/guide-pret-hypothecaire-succession.html)
+- [Investisseurs : dégager des liquidités](https://kairn-finance.com/guide-pret-hypothecaire-investisseur.html)
 - [Prêt hypothécaire à la retraite](https://kairn-finance.com/guide-pret-hypothecaire-retraite.html)
+- [Prêt hypothécaire in fine](https://kairn-finance.com/guide-pret-hypothecaire-in-fine.html)
 - [Prêt viager hypothécaire](https://kairn-finance.com/guide-pret-viager-hypothecaire.html)
+- [Coût d'une hypothèque](https://kairn-finance.com/guide-cout-hypotheque-frais.html)
+- [Étapes et délais](https://kairn-finance.com/guide-pret-hypothecaire-etapes-delais.html)
 - [Vendre pour racheter](https://kairn-finance.com/guide-vendre-racheter-pret-relais.html)
 - [Capacité d'emprunt](https://kairn-finance.com/guide-capacite-emprunt-35.html)
 - [Premier achat](https://kairn-finance.com/guide-premier-achat.html)
@@ -88,3 +94,4 @@ KAIRN intervient à Lorient, dans tout le Morbihan, en Bretagne et partout en Fr
 ## Outils
 
 - [Simulateurs de crédit](https://kairn-finance.com/simulateurs.html) : capacité d'emprunt, regroupement de crédits, prêt hypothécaire, prêt professionnel, assurance de prêt.
+- [Simulateur de prêt hypothécaire](https://kairn-finance.com/simulateur-pret-hypothecaire.html) : montant mobilisable grâce à un ou plusieurs biens, jusqu'à 70 % de leur valeur selon leur situation et leur nature.

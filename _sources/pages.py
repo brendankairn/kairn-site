@@ -298,7 +298,7 @@ page("simulateur-pret-hypothecaire.html","Simulateur de prêt hypothécaire : co
 
 # ---------- CAS CLIENTS PRÊT HYPOTHÉCAIRE ----------
 _cas_faqs=[("Ces cas sont-ils réels ?","Oui. Ce sont des dossiers financés par KAIRN, présentés de façon anonyme, sans aucun élément qui permette de reconnaître nos clients."),
- ("Faut-il donner tous ses biens en garantie ?","Non. Le prêteur ne prend en garantie que les biens nécessaires pour couvrir le montant emprunté. Dans notre premier cas, 2 biens sur 8 ont suffi à financer 1 million d'euros."),
+ ("Faut-il donner tous ses biens en garantie ?","Non. Le prêteur ne prend en garantie que les biens nécessaires pour couvrir le montant emprunté. Dans notre premier cas, 2 biens sur 8 ont suffi à financer environ 1 million d'euros."),
  ("Une SCI peut-elle emprunter avec son bien en garantie ?","Oui. Le bien détenu par la SCI peut servir de garantie, par exemple pour rembourser le compte courant d'un associé et lui rendre ses liquidités."),
  ("Combien de temps faut-il pour obtenir un prêt hypothécaire ?","Comptez en général plusieurs semaines entre l'étude du dossier et la signature chez le notaire, selon l'estimation des biens et le prêteur. Le détail est dans notre guide sur les étapes du prêt hypothécaire.")]
 def _cas(num,tag,titre,situation,besoin,solution,resultat,chiffres,lien,lien_txt):
@@ -310,21 +310,21 @@ def _cas(num,tag,titre,situation,besoin,solution,resultat,chiffres,lien,lien_txt
 <p><a href="{lien}">{lien_txt}</a></p></div>
 <div class="panel">{ticks(chiffres)}</div></div></section>'''
 _casp = page_hero('<a href="pret-hypothecaire.html">Prêt hypothécaire</a> / Cas clients',"Cas clients","Prêt hypothécaire : <span class='u'>cas clients</span> financés par KAIRN","Deux dossiers récents, présentés de façon anonyme, pour comprendre concrètement comment un patrimoine immobilier permet de financer un projet sans rien vendre.") + _cas(1,"Succession","Payer 1 million d'euros de droits de succession sans vendre",
- "Un client de 40 ans hérite d'un patrimoine immobilier de 5 millions d'euros : 8 biens, reçus en totalité.",
- "Les droits de succession s'élèvent à 1 million d'euros. Le patrimoine est en pierre, les droits sont à payer en euros, et notre client ne veut pas vendre.",
- "Un prêt hypothécaire amortissable sur 25 ans, garanti par 2 des 8 biens, d'une valeur totale de 1,7 million d'euros. Les 6 autres biens restent libres de toute garantie.",
+ "Un client d'une quarantaine d'années hérite d'un patrimoine immobilier d'environ 5 millions d'euros : 8 biens, reçus en totalité.",
+ "Les droits de succession s'élèvent à environ 1 million d'euros. Le patrimoine est en pierre, les droits sont à payer en euros, et notre client ne veut pas vendre.",
+ "Un prêt hypothécaire amortissable sur 25 ans, garanti par 2 des 8 biens, d'une valeur totale d'environ 1,7 million d'euros. Les 6 autres biens restent libres de toute garantie.",
  "La totalité des droits de succession est financée. Notre client garde l'ensemble du patrimoine reçu.",
- [("1 000 000 € financés","La totalité des droits de succession."),("2 biens sur 8 en garantie","D'une valeur totale de 1,7 M€ : le prêt représente moins de 60 % de cette valeur."),("25 ans","Prêt amortissable."),("0 bien vendu","Le patrimoine reste dans la famille.")],
+ [("Environ 1 M€ financés","La totalité des droits de succession."),("2 biens sur 8 en garantie","D'une valeur totale d'environ 1,7 M€ : le prêt représente moins de 60 % de cette valeur."),("25 ans","Prêt amortissable."),("0 bien vendu","Le patrimoine reste dans la famille.")],
  "guide-pret-hypothecaire-succession.html","Lire notre guide : refinancer un bien reçu en succession") + _cas(2,"SCI","Récupérer 700 000 € de compte courant d'associé",
- "Un client a apporté 700 000 € en compte courant d'associé à sa SCI, qui détient un bien immobilier.",
+ "Un client a apporté environ 700 000 € en compte courant d'associé à sa SCI, qui détient un bien immobilier.",
  "Cet argent est immobilisé dans la SCI. Notre client veut retrouver sa liquidité sans vendre le bien.",
- "La SCI emprunte 700 000 € sur 20 ans, avec le bien qu'elle détient en garantie, et rembourse le compte courant de l'associé.",
- "Notre client retrouve 700 000 € de liquidités. La SCI garde son bien et rembourse le prêt sur 20 ans.",
- [("700 000 € refinancés","Le compte courant d'associé est remboursé."),("Garantie : le bien de la SCI","Aucun bien personnel engagé."),("20 ans","Durée du refinancement."),("Liquidités retrouvées","Pour un nouveau projet ou un investissement.")],
+ "La SCI emprunte environ 700 000 € sur 20 ans, avec le bien qu'elle détient en garantie, et rembourse le compte courant de l'associé.",
+ "Notre client retrouve environ 700 000 € de liquidités. La SCI garde son bien et rembourse le prêt sur 20 ans.",
+ [("Environ 700 000 € refinancés","Le compte courant d'associé est remboursé."),("Garantie : le bien de la SCI","Aucun bien personnel engagé."),("20 ans","Durée du refinancement."),("Liquidités retrouvées","Pour un nouveau projet ou un investissement.")],
  "guide-pret-hypothecaire-investisseur.html","Lire notre guide : investisseurs, dégager des liquidités") + f'''
 <section class="section"><div class="wrap split"><div class="section-head"><span class="eyebrow">Questions fréquentes</span><h2>Vos questions</h2></div>{faq(_cas_faqs)}</div></section>
 {cta_band("Votre situation ressemble à l'un de ces cas ?","Estimez d'abord ce que vos biens peuvent financer avec notre simulateur, puis un expert en prêt hypothécaire étudie votre dossier gratuitement et vous rappelle sous 24 h.")}'''
-page("cas-clients-pret-hypothecaire.html","Prêt hypothécaire : cas clients (succession, SCI) | KAIRN","Deux cas réels de prêt hypothécaire : 1 M€ de droits de succession financés avec 2 biens sur 8 en garantie, 700 000 € de compte courant d'associé de SCI refinancés.",_casp,active="pret-hypothecaire.html",extra_head=faq_schema(_cas_faqs))
+page("cas-clients-pret-hypothecaire.html","Prêt hypothécaire : cas clients (succession, SCI) | KAIRN","Deux cas réels de prêt hypothécaire : environ 1 M€ de droits de succession financés avec 2 biens sur 8 en garantie, environ 700 000 € de compte courant d'associé de SCI refinancés.",_casp,active="pret-hypothecaire.html",extra_head=faq_schema(_cas_faqs))
 
 
 # ---------- CABINET ----------

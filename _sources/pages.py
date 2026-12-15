@@ -1,6 +1,6 @@
 # ---------- ACCUEIL ----------
 cards = "".join(f'''<a class="card{' card-feature' if k=='immo' else ''}" href="{f}"><div class="ico">{I[i]}</div><span class="tag">{tag}</span><h3>{t}</h3><p>{d}</p><span class="more">Découvrir {I["arrow"]}</span></a>''' for f,i,t,tag,d,k in EXPERTISES)
-cards += f'''<a class="card" href="contact.html"><div class="ico">{I["plus"]}</div><span class="tag">Sur mesure</span><h3>Un dossier atypique ?</h3><p>Viager hypothécaire, vente à réméré, profils refusés ailleurs : chaque situation a sa solution. Parlons-en.</p><span class="more">Nous contacter {I["arrow"]}</span></a>'''
+cards += f'''<a class="card" href="contact.html"><div class="ico">{I["plus"]}</div><span class="tag">Sur mesure</span><h3>Un dossier atypique ?</h3><p>Succession, liquidités, viager hypothécaire, montage patrimonial : chaque situation a sa solution. Parlons-en.</p><span class="more">Nous contacter {I["arrow"]}</span></a>'''
 
 home = f'''
 <section class="dark hero">{HEXWM}<div class="wrap hero-grid">

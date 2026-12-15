@@ -375,9 +375,9 @@ dict(
   date="2026-11-16",
   court="Prêt viager hypothécaire",
   tag="Prêt hypothécaire",
-  seo=("Prêt viager hypothécaire : fonctionnement et coût | KAIRN",
-       "Emprunter sans mensualité grâce à son logement, après 60 ou 70 ans : principe, remboursement à la succession, protection des héritiers et alternatives. Le guide KAIRN."),
-  h1="Prêt viager hypothécaire : emprunter sans mensualité grâce à son logement",
+  seo=("Comment fonctionne le prêt viager hypothécaire ? Le guide | KAIRN",
+       "Comment marche un prêt viager hypothécaire : versement, intérêts qui s'ajoutent à la dette, remboursement à la succession, engagements et délai de réflexion. Le guide pas à pas."),
+  h1="Comment fonctionne le prêt viager hypothécaire ?",
   chapo="Vous êtes propriétaire, à la retraite, et vous avez besoin de liquidités sans alourdir votre budget mensuel. Le prêt viager hypothécaire répond à ce besoin. C'est une solution utile, mais engageante : voici ce qu'il faut savoir.",
   minutes=6,
   points=[("Aucune mensualité","Le prêt est remboursé à la vente du bien ou à la succession."),
@@ -412,7 +412,7 @@ dict(
 </ul>
 <p>Peu d'établissements proposent le prêt viager hypothécaire. Notre rôle est de savoir qui le fait, à quelles conditions, et de vous dire honnêtement si une autre solution vous convient mieux.</p>
 ''',
-  sim="sim_hypo", sim_titre="Estimez ce que votre bien peut mobiliser",
+  sim=None, sim_titre="",
   lien=("pret-viager-hypothecaire.html","Notre service prêt viager hypothécaire"),
   faqs=[("Faut-il un bilan de santé ?","Non. Il n'y a pas d'assurance décès sur ce prêt, puisqu'il est justement remboursé au décès."),
         ("Le bien doit-il être libre de tout crédit ?","Pas forcément, mais le prêt viager sert d'abord à rembourser ce qui reste dû sur le bien. Le reste vous est versé."),
@@ -465,11 +465,13 @@ exec(open(__import__("os").path.join(__import__("os").path.dirname(__file__) or 
 GUIDES += GUIDES_DEC
 exec(open(__import__("os").path.join(__import__("os").path.dirname(__file__) or ".","guides_hypo.py")).read())
 GUIDES += GUIDES_HYPO
+exec(open(__import__("os").path.join(__import__("os").path.dirname(__file__) or ".","guides_viager.py")).read())
+GUIDES += GUIDES_VIAGER
 # Les guides hypothécaires sont signés par Brendan Le Roux (expertise visible pour Google et les IA).
 for _g in GUIDES:
     if _g["tag"] in ("Prêt hypothécaire",) and "auteur" not in _g: _g["auteur"] = AUTEUR_BRENDAN
 
-_ORDRE = ["guide-pret-hypothecaire.html","guide-pret-hypothecaire-liquidites.html","guide-pret-hypothecaire-patrimonial.html","guide-pret-hypothecaire-succession.html","guide-pret-hypothecaire-investisseur.html","guide-pret-hypothecaire-retraite.html","guide-pret-hypothecaire-in-fine.html","guide-pret-viager-hypothecaire.html","guide-cout-hypotheque-frais.html","guide-pret-hypothecaire-etapes-delais.html","guide-vendre-racheter-pret-relais.html","guide-capacite-emprunt-35.html","guide-premier-achat.html","guide-regroupement-credits.html","guide-pret-professionnel.html","guide-pret-marchand-de-biens.html","guide-assurance-pret-loi-lemoine.html","guide-garantie-pret-hypotheque-caution.html","guide-rachat-pret-immobilier.html"]
+_ORDRE = ["guide-pret-hypothecaire.html","guide-pret-hypothecaire-liquidites.html","guide-pret-hypothecaire-patrimonial.html","guide-pret-hypothecaire-succession.html","guide-pret-hypothecaire-investisseur.html","guide-pret-hypothecaire-retraite.html","guide-pret-hypothecaire-in-fine.html","guide-pret-viager-hypothecaire.html","guide-viager-hypothecaire-ou-vente-viager.html","guide-pret-viager-hypothecaire-heritiers.html","guide-pret-viager-hypothecaire-etapes.html","guide-cout-hypotheque-frais.html","guide-pret-hypothecaire-etapes-delais.html","guide-vendre-racheter-pret-relais.html","guide-capacite-emprunt-35.html","guide-premier-achat.html","guide-regroupement-credits.html","guide-pret-professionnel.html","guide-pret-marchand-de-biens.html","guide-assurance-pret-loi-lemoine.html","guide-garantie-pret-hypotheque-caution.html","guide-rachat-pret-immobilier.html"]
 GUIDES.sort(key=lambda g: _ORDRE.index(g["f"]) if g["f"] in _ORDRE else len(_ORDRE))
 
 GUIDES_HUB = "guides.html"
@@ -496,7 +498,7 @@ def _date_fr(d):
 for g in GUIDES:
     toc = "".join('<li><a href="#%s">%s</a></li>' % (a, _re.sub(r"^\d+\. ", "", t)) for a,t in _re.findall(r'<h2 id="([^"]+)">([^<]+)</h2>', g["body"]))
     pts = "".join(f'<div><b>{b}</b><span>{s}</span></div>' for b,s in g["points"])
-    simfn = globals()[g["sim"]]
+    simfn = globals()[g["sim"]] if g.get("sim") else None
     body = f'''
 <section class="dark page-hero guide-hero">{HEXWM}<div class="wrap"><p class="crumbs"><a href="index.html">Accueil</a> / <a href="{GUIDES_HUB}">Guides</a> / {g["court"]}</p>
 <span class="eyebrow">Guide · {g["tag"]}</span><h1 style="margin-top:14px;max-width:24ch">{g["h1"]}</h1><p class="lead" style="margin-top:18px">{g["chapo"]}</p>
@@ -508,7 +510,7 @@ for g in GUIDES:
 <button class="btn btn-primary" type="button" data-callback style="width:100%;justify-content:center">Être rappelé</button>
 <a class="btn btn-outline" href="{g["lien"][0]}" style="width:100%;justify-content:center">{g["lien"][1]}</a></div></aside>
 </div></section>
-<section class="section"><div class="wrap"><div class="section-head"><span class="eyebrow">Simulateur</span><h2>{g["sim_titre"]}</h2></div>{simfn("g"+g["f"][6:10])}</div></section>
+{f'''<section class="section"><div class="wrap"><div class="section-head"><span class="eyebrow">Simulateur</span><h2>{g["sim_titre"]}</h2></div>{simfn("g"+g["f"][6:10])}</div></section>''' if simfn else ""}
 <section class="section white"><div class="wrap split"><div class="section-head"><span class="eyebrow">Questions fréquentes</span><h2>Vos questions</h2></div>{faq(g["faqs"])}</div></section>
 <section class="section"><div class="wrap"><div class="section-head"><span class="eyebrow">À lire aussi</span><h2>Nos autres guides</h2></div><div class="cards">{guide_cards(g["f"])}</div></div></section>
 {cta_band()}'''

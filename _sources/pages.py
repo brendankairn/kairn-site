@@ -241,12 +241,16 @@ viager_body = page_hero('<a href="pret-hypothecaire.html">Prêt hypothécaire</a
 </div></section>
 {avis_metier("pret-hypothecaire.html")}
 <section class="section white"><div class="wrap"><div class="section-head"><span class="eyebrow">Pour aller plus loin</span><h2>Nos guides</h2></div><div class="cards">
-<a class="card" href="guide-pret-viager-hypothecaire.html"><span class="tag">Guide</span><h3>Prêt viager hypothécaire : fonctionnement, coût et héritiers</h3><span class="more">Lire le guide {I["arrow"]}</span></a>
+<a class="card" href="guide-pret-viager-hypothecaire.html"><span class="tag">Guide</span><h3>Comment fonctionne le prêt viager hypothécaire ?</h3><span class="more">Lire le guide {I["arrow"]}</span></a>
+<a class="card" href="guide-viager-hypothecaire-ou-vente-viager.html"><span class="tag">Guide</span><h3>Prêt viager hypothécaire ou vente en viager : que choisir ?</h3><span class="more">Lire le guide {I["arrow"]}</span></a>
+<a class="card" href="guide-pret-viager-hypothecaire-heritiers.html"><span class="tag">Guide</span><h3>Prêt viager hypothécaire : ce que deviennent les héritiers</h3><span class="more">Lire le guide {I["arrow"]}</span></a>
+<a class="card" href="guide-pret-viager-hypothecaire-etapes.html"><span class="tag">Guide</span><h3>Prêt viager hypothécaire : les étapes, de l'étude au versement</h3><span class="more">Lire le guide {I["arrow"]}</span></a>
+<a class="card" href="guide-pret-hypothecaire-retraite.html"><span class="tag">Guide</span><h3>Prêt hypothécaire à la retraite : emprunter grâce à votre bien</h3><span class="more">Lire le guide {I["arrow"]}</span></a>
 <a class="card" href="guide-pret-hypothecaire.html"><span class="tag">Guide</span><h3>Prêt hypothécaire : emprunter grâce à votre patrimoine</h3><span class="more">Lire le guide {I["arrow"]}</span></a></div></div></section>
 <section class="section"><div class="wrap split"><div class="section-head"><span class="eyebrow">Questions fréquentes</span><h2>Vos questions sur le prêt viager hypothécaire</h2></div>{faq(VIAGER_FAQS)}</div></section>
 {cta_band("Parlons de votre projet, sans engagement","Un expert étudie votre situation gratuitement et vous rappelle sous 24 h. Vous ne payez nos honoraires qu'une fois votre financement obtenu.")}'''
-page("pret-viager-hypothecaire.html","Prêt viager hypothécaire partout en France | KAIRN",
- "Courtier en prêt viager hypothécaire pour les propriétaires seniors, partout en France : liquidités sans mensualité, recherche du prêteur, étude gratuite.",
+page("pret-viager-hypothecaire.html","Prêt viager hypothécaire : courtier spécialiste en France | KAIRN",
+ "Prêt viager hypothécaire : KAIRN, courtier spécialiste, trouve l'établissement prêteur et vous accompagne partout en France. Sans mensualité, héritiers protégés, étude gratuite.",
  viager_body, active="pret-hypothecaire.html", extra_head=faq_schema(VIAGER_FAQS))
 
 metier("assurance-emprunteur.html","Assurance de prêt","Assurance de prêt",

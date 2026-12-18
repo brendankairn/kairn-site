@@ -9,7 +9,7 @@ dict(
   f="guide-assurance-pret-loi-lemoine.html",
   court="Changer d'assurance de prêt",
   tag="Assurance de prêt",
-  seo=("Changer d'assurance de prêt avec la loi Lemoine : le guide | KAIRN",
+  seo=("Loi Lemoine : changer d'assurance de prêt en 2026 | KAIRN",
        "Résilier son assurance emprunteur à tout moment, sans frais : conditions, équivalence des garanties, délais de la banque et étapes. Le guide KAIRN, courtier à Lorient."),
   h1="Changer d'assurance de prêt : ce que la loi Lemoine permet",
   chapo="Depuis 2022, vous pouvez changer d'assurance emprunteur quand vous voulez, sans frais. Beaucoup d'emprunteurs ne le font pas, faute de savoir par où commencer. Voici comment ça marche, étape par étape.",
@@ -18,6 +18,7 @@ dict(
           ("Sans frais","Ni pénalité, ni changement du taux de votre prêt."),
           ("10 jours ouvrés","C'est le délai de réponse imposé à la banque.")],
   body='''
+<p class="lead"><a href="assurance-emprunteur.html">Calculez gratuitement votre économie</a> : nous comparons votre contrat actuel à des garanties équivalentes et nous gérons les démarches avec votre banque.</p>
 <h2 id="principe">Le principe : vous choisissez votre assureur</h2>
 <p>L'assurance de prêt protège la banque, et vous avec, en cas de décès, d'invalidité ou d'arrêt de travail. La banque l'exige presque toujours, mais elle ne peut pas vous imposer la sienne. C'est la <strong>délégation d'assurance</strong>.</p>
 <p>La loi Lemoine du 28 février 2022 est allée plus loin : vous pouvez <strong>résilier votre contrat à tout moment</strong> et le remplacer par un autre. C'est vrai pour les prêts en cours comme pour les nouveaux, sans frais et sans toucher au taux de votre crédit.</p>
@@ -425,13 +426,24 @@ dict(
   tag="Prêt immobilier",
   seo=("Hypothèque ou caution : quelle garantie pour votre prêt ? | KAIRN",
        "Caution, hypothèque conventionnelle, hypothèque légale du prêteur de deniers (ex-PPD) : fonctionnement, coûts, mainlevée et restitution. Le guide KAIRN."),
-  h1="Hypothèque ou caution : quelle garantie pour votre prêt ?",
+  h1="Hypothèque ou caution : quelle garantie pour votre prêt ?",
   chapo="Toute banque demande une garantie pour un prêt immobilier. Selon le choix fait, les frais au départ et à la revente ne sont pas les mêmes. Voici les trois options, et ce qu'elles changent pour vous.",
   minutes=5,
   points=[("La caution","Un organisme se porte garant de vous."),
           ("L'hypothèque","Votre bien sert de garantie, chez le notaire."),
           ("À la revente","Mainlevée d'un côté, restitution partielle de l'autre.")],
   body='''
+<h2 id="comparatif">Hypothèque ou caution : le comparatif</h2>
+<div class="table-scroll"><table class="compare">
+<thead><tr><th scope="col"></th><th scope="col">Caution d'un organisme</th><th scope="col">Hypothèque</th><th scope="col">Hypothèque légale du prêteur de deniers</th></tr></thead>
+<tbody>
+<tr><th scope="row">Pour quels biens</th><td>Surtout la résidence principale</td><td>Tous : achat, construction, terrain, travaux, investissement</td><td>Achat d'un bien existant seulement</td></tr>
+<tr><th scope="row">Coût au départ</th><td>Commission et participation à un fonds mutuel</td><td>Frais de notaire, taxe de publicité foncière, contribution de sécurité immobilière</td><td>Comme l'hypothèque, sans taxe de publicité foncière</td></tr>
+<tr><th scope="row">À la fin du prêt</th><td>Une partie de la participation est en général restituée</td><td>Rien à rendre, l'inscription prend fin un an après la dernière échéance</td><td>Comme l'hypothèque</td></tr>
+<tr><th scope="row">Si vous revendez avant</th><td>Rien à faire</td><td>Mainlevée chez le notaire, payante</td><td>Mainlevée chez le notaire, payante</td></tr>
+<tr><th scope="row">Accord</th><td>L'organisme étudie et peut refuser</td><td>Décidée avec la banque</td><td>Décidée avec la banque</td></tr>
+</tbody></table></div>
+
 <h2 id="pourquoi">Pourquoi une garantie ?</h2>
 <p>La garantie protège la banque si le prêt n'est plus remboursé. Elle ne remplace pas l'assurance emprunteur, qui couvre le décès, l'invalidité ou l'arrêt de travail. Les deux sont presque toujours demandées.</p>
 

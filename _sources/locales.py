@@ -4,12 +4,12 @@
 
 ZONES = [
  dict(f="courtier-lorient.html", nom="Lorient", court="Lorient",
-  seo=("Courtier immobilier à Lorient · KAIRN, experts en financements",
+  seo=("Courtier à Lorient : immobilier, pro, hypothécaire · KAIRN",
        "Courtier en prêt immobilier à Lorient : agence au 8 mail Jeanne Villepreux-Power, 9 experts, plus de 20 banques partenaires. Étude gratuite, réponse sous 24 h."),
   h1="Votre courtier <span class='u'>à Lorient</span>, à deux pas du port",
   lead="Notre agence est à Lorient depuis le premier jour. Nous connaissons les banques du secteur, leurs directeurs d'agence et ce qu'ils acceptent vraiment.",
-  intro_h="Le crédit immobilier à Lorient, vu de l'intérieur",
-  intro="<p>Acheter un appartement en centre-ville, une maison à Keryado ou à Merville, un premier logement près de la gare ou un bien à rénover : chaque projet lorientais a ses contraintes. Nous savons quelles banques financent volontiers les biens anciens avec travaux, lesquelles regardent d'abord la stabilité du contrat de travail, et lesquelles acceptent un apport réduit.</p><p>Beaucoup de nos clients travaillent sur le port, à l'arsenal, à l'hôpital du Scorff, dans l'agroalimentaire ou à leur compte. Chaque profil se présente différemment à une banque : c'est précisément notre métier.</p>",
+  intro_h="Crédit immobilier à Lorient : ce que regardent les banques",
+  intro="<p>Le courtage immobilier à Lorient, c'est d'abord connaître les banques du secteur et leurs critères. Acheter un appartement en centre-ville, une maison à Keryado ou à Merville, un premier logement près de la gare ou un bien à rénover : chaque projet lorientais a ses contraintes. Nous savons quelles banques financent volontiers les biens anciens avec travaux, lesquelles regardent d'abord la stabilité du contrat de travail, et lesquelles acceptent un apport réduit.</p><p>Beaucoup de nos clients travaillent sur le port, à l'arsenal, à l'hôpital du Scorff, dans l'agroalimentaire ou à leur compte. Chaque profil se présente différemment à une banque : c'est précisément notre métier. Côté Finistère, nous sommes aussi votre <a href='courtier-quimperle.html'>courtier à Quimperlé</a>, à une vingtaine de minutes.</p>",
   projets=[("Premier achat","Budget réel, attestation de financement, dispositifs d'aide à l'accession."),("Achat avec travaux","Financer le bien et la rénovation dans un seul prêt."),("Investissement locatif","Studio étudiant, colocation, immeuble de rapport."),("Renégociation","Faire baisser le coût d'un prêt en cours.")],
   communes="Lorient, Lanester, Ploemeur, Larmor-Plage, Quéven, Caudan, Hennebont, Inzinzac-Lochrist, Guidel, Gâvres, Port-Louis, Riantec, Locmiquélic.",
   faqs=[("Où se trouve votre agence à Lorient ?","Au 8 mail Jeanne Villepreux-Power, 56100 Lorient. Nous vous recevons du lundi au vendredi et le samedi sur rendez-vous. Le premier échange peut aussi se faire par téléphone ou en visio."),
@@ -27,7 +27,7 @@ ZONES = [
   communes="Lanester, Ploemeur, Larmor-Plage, Quéven, Caudan, Hennebont, Inzinzac-Lochrist, Languidic, Kervignac, Guidel, Gestel, Pont-Scorff, Cléguer, Calan, Plouay, Port-Louis, Riantec, Gâvres, Locmiquélic, Groix.",
   faqs=[("Faut-il venir à l'agence de Lorient ?","Non, ce n'est pas obligatoire. Beaucoup de clients du pays de Lorient passent nous voir car l'agence est proche, mais tout peut se faire par téléphone, en visio et via notre espace client sécurisé."),
         ("Financez-vous les résidences secondaires sur le littoral ?","Oui. Les banques sont plus exigeantes sur l'apport et le reste à vivre pour une résidence secondaire : nous savons lesquelles sont les plus ouvertes et comment présenter le projet."),
-        ("Et pour une construction de maison ?","Nous finançons le terrain et la construction, avec déblocage des fonds au fil des appels de fonds du constructeur. Nous vérifions aussi que le contrat de construction rassure la banque.")]),
+        ("Et pour une construction de maison ?","Nous finançons le terrain et la construction, avec déblocage des fonds au fil des appels de fonds du constructeur (voir notre page <a href='pret-terrain-construction.html'>terrain + construction</a>). Nous vérifions aussi que le contrat de construction rassure la banque.")]),
 
  dict(f="courtier-vannes.html", nom="Vannes", court="Vannes",
   seo=("Courtier immobilier à Vannes et golfe du Morbihan · KAIRN",
@@ -60,7 +60,7 @@ ZONES = [
         ("Je suis à la retraite, puis-je financer un achat sur la côte ?","Oui. L'âge n'interdit pas un prêt, mais l'assurance et la durée doivent être bien choisies. Nous comparons aussi les assurances de prêt pour réduire le coût.")]),
 
  dict(f="courtier-quimperle.html", nom="Quimperlé", court="Quimperlé",
-  seo=("Courtier immobilier à Quimperlé et Quimperlé Terre Océane · KAIRN",
+  seo=("Courtier immobilier à Quimperlé · KAIRN",
        "Courtier en financement pour Quimperlé, Moëlan-sur-Mer, Clohars-Carnoët, Bannalec, Scaër et le pays de Quimperlé. À 20 minutes de notre agence de Lorient."),
   h1="Votre courtier pour <span class='u'>Quimperlé</span> et le pays de Quimperlé",
   lead="À une vingtaine de minutes de notre agence, Quimperlé, Moëlan-sur-Mer et Clohars-Carnoët font partie de notre secteur naturel, côté Finistère.",

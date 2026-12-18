@@ -40,6 +40,7 @@ NAV = [("index.html","Accueil"),("#exp","Expertises"),("simulateurs.html","Simul
 
 def header(active):
     sub = "".join(f'<li><a href="{f}">{t}<small>{tag}</small></a></li>' for f,_,t,tag,_,_ in EXPERTISES)
+    sub = sub.replace('</li>','</li><li><a href="pret-terrain-construction.html">Terrain + construction<small>Faire construire</small></a></li>',1)
     sub += '<li><a href="pret-viager-hypothecaire.html">Prêt viager hypothécaire<small>Propriétaires seniors</small></a></li>'
     def a(href,label):
         cur = ' aria-current="page"' if href==active else ''
@@ -60,7 +61,7 @@ def footer():
 <div class="foot-grid">
 <div><a class="brand" href="index.html" aria-label="KAIRN, accueil">{LOGO_FULL}</a>
 <p style="margin-top:18px;max-width:34ch">Courtier en financement à Lorient. Nous accompagnons particuliers et professionnels en Bretagne et partout en France.</p></div>
-<div><h4>Expertises</h4><ul>{exp}<li><a href="pret-viager-hypothecaire.html">Prêt viager hypothécaire</a></li></ul></div>
+<div><h4>Expertises</h4><ul>{exp}<li><a href="pret-terrain-construction.html">Terrain + construction</a></li><li><a href="pret-viager-hypothecaire.html">Prêt viager hypothécaire</a></li></ul></div>
 <div><h4>Nos secteurs</h4><ul><li><a href="courtier-lorient.html">Lorient</a></li><li><a href="courtier-pays-de-lorient.html">Pays de Lorient</a></li><li><a href="courtier-lanester.html">Lanester</a></li><li><a href="courtier-hennebont.html">Hennebont</a></li><li><a href="courtier-ploemeur.html">Ploemeur</a></li><li><a href="courtier-vannes.html">Vannes et le golfe</a></li><li><a href="courtier-auray-carnac-quiberon.html">Auray · Carnac · Quiberon</a></li><li><a href="courtier-quimperle.html">Quimperlé</a></li><li><a href="courtier-quimper.html">Quimper</a></li><li><a href="courtier-concarneau.html">Concarneau</a></li><li><a href="courtier-brest.html">Brest</a></li><li><a href="courtier-rennes.html">Rennes</a></li><li><a href="courtier-saint-malo.html">Saint-Malo</a></li><li><a href="courtier-saint-brieuc.html">Saint-Brieuc</a></li><li><a href="courtier-lannion.html">Lannion</a></li><li><a href="courtier-pontivy.html">Pontivy</a></li><li><a href="courtier-morbihan.html">Morbihan</a></li><li><a href="courtier-bretagne.html">Bretagne</a></li></ul></div>
 <div><h4>Le cabinet</h4><ul><li><a href="cabinet.html">Qui sommes-nous</a></li><li><a href="cabinet.html#methode">Notre méthode</a></li><li><a href="simulateurs.html">Simulateurs</a></li><li><a href="guides.html">Guides pratiques</a></li><li><a href="partenaires.html">Nos partenaires</a></li><li><a href="bmb-financement.html">BMB Financement · site officiel</a></li><li><a href="cabinet.html#recrutement">Recrutement</a></li><li><a href="contact.html">Contact</a></li></ul></div>
 <div><h4>Nous joindre</h4><ul><li><a class="num" href="tel:{TEL}">{PHONE}</a></li><li><a href="mailto:{MAIL}">{MAIL}</a></li><li>{ADDR}</li><li>Lun–jeu 9h–12h / 13h30–18h<br>Ven 9h–12h / 13h30–17h<br>Samedi sur rendez-vous</li>
@@ -293,7 +294,7 @@ if MODE=="site":
         if p in _old and _old[p]!=today: return _old[p]
         d=_sp.run(["git","-C",OUT,"log","-1","--format=%cs","--",p],capture_output=True,text=True).stdout.strip()
         return d or today
-    pages=["index.html","credit-immobilier.html","pret-professionnel.html","rachat-de-credits.html","pret-hypothecaire.html","pret-viager-hypothecaire.html","assurance-emprunteur.html","simulateurs.html","simulateur-pret-hypothecaire.html","cas-clients-pret-hypothecaire.html","cabinet.html","partenaires.html","bmb-financement.html","contact.html","mentions-legales.html"]+[z["f"] for z in ZONES]+[v["f"] for v in HYPO_VILLES]+[conseiller_url(c["slug"]) for c in CONSEILLERS]+["guides.html"]+[g["f"] for g in GUIDES]
+    pages=["index.html","credit-immobilier.html","pret-terrain-construction.html","pret-professionnel.html","rachat-de-credits.html","pret-hypothecaire.html","pret-viager-hypothecaire.html","assurance-emprunteur.html","simulateurs.html","simulateur-pret-hypothecaire.html","cas-clients-pret-hypothecaire.html","cabinet.html","partenaires.html","bmb-financement.html","contact.html","mentions-legales.html"]+[z["f"] for z in ZONES]+[v["f"] for v in HYPO_VILLES]+[conseiller_url(c["slug"]) for c in CONSEILLERS]+["guides.html"]+[g["f"] for g in GUIDES]
     urls="".join(f"  <url><loc>https://kairn-finance.com/{'' if p=='index.html' else p}</loc><lastmod>{lastmod(p)}</lastmod></url>\n" for p in pages)
     open(os.path.join(OUT,"sitemap.xml"),"w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
     open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nDisallow: /_sources/\nDisallow: /envoi.php\n\nSitemap: https://kairn-finance.com/sitemap.xml\n")

@@ -13,6 +13,11 @@ EN_BREF = {
  "courtier-vannes.html": "KAIRN est un " + FAITS + ". Nous accompagnons les emprunteurs de Vannes et du golfe du Morbihan depuis notre agence de Lorient : à distance, en visio ou en rendez-vous à l'agence, avec un conseiller dédié jusqu'à la signature.",
  "courtier-quimper.html": "KAIRN est un " + FAITS + ". Nous accompagnons les emprunteurs de Quimper et de Cornouaille depuis notre agence de Lorient : à distance, en visio ou en rendez-vous à l'agence, avec un conseiller dédié jusqu'à la signature.",
  "courtier-bretagne.html": "KAIRN est un " + FAITS + ". Nous accompagnons les emprunteurs de toute la Bretagne, de Brest à Rennes, sur place ou à distance.",
+ "pret-terrain-construction.html": "KAIRN est un courtier en prêt immobilier basé à Lorient qui finance l'achat d'un terrain et la construction d'une maison : budget complet, calcul du PTZ, plus de 20 banques mises en concurrence, suivi des appels de fonds jusqu'à la réception. Morbihan, Bretagne et partout en France, noté 5,0 sur 204 avis Google.",
+ "guide-budget-terrain-construction.html": "KAIRN, courtier en prêt immobilier basé à Lorient, calcule avec ses clients le budget complet d'un projet terrain + construction et remet une attestation de financement avant la réservation du terrain.",
+ "guide-deblocage-fonds-construction.html": "KAIRN, courtier en prêt immobilier basé à Lorient, négocie les prêts de construction (intérêts intercalaires ou différé) et suit les appels de fonds jusqu'à la réception de la maison.",
+ "guide-ptz-construction-maison.html": "KAIRN, courtier en prêt immobilier basé à Lorient, vérifie le droit au PTZ de ses clients qui font construire et l'intègre au plan de financement présenté à plus de 20 banques.",
+ "guide-etapes-financement-construction.html": "KAIRN, courtier en prêt immobilier basé à Lorient, accompagne les projets de construction du budget initial jusqu'aux clés, dans le Morbihan, en Bretagne et partout en France.",
  "credit-immobilier.html": "KAIRN est un courtier en prêt immobilier basé à Lorient : 9 experts, plus de 20 banques partenaires, noté 5,0 sur 204 avis Google. Étude gratuite, réponse sous 24 h, honoraires uniquement en cas de succès.",
  "rachat-de-credits.html": "KAIRN est un courtier en regroupement de crédits basé à Lorient, qui accompagne ses clients partout en France : nous réunissons vos crédits immobiliers et à la consommation en une seule mensualité, avec ou sans garantie sur votre bien, trésorerie possible, pour les propriétaires comme pour les locataires. Dossiers suivis par Laëtitia Bernard et Tifenn Le Bouëdec, expertes en regroupement de crédits. 9 experts, plus de 20 banques partenaires, noté 5,0 sur 204 avis Google.",
  "pret-hypothecaire.html": "KAIRN est un courtier spécialisé en prêt hypothécaire, prêt viager hypothécaire et vente à réméré, basé à Lorient et actif partout en France. C'est notre spécialité : les dossiers hypothécaires sont suivis par Brendan Le Roux, dirigeant et expert en prêt hypothécaire, avec plus de 20 banques partenaires et des honoraires au succès.",
@@ -60,7 +65,7 @@ def org_schema():
          "knowsAbout":["Prêt immobilier","Prêt professionnel","Regroupement de crédits","Prêt hypothécaire","Prêt viager hypothécaire","Vente à réméré","Assurance de prêt","Rachat de prêt immobilier"],
          "hasOfferCatalog":{"@type":"OfferCatalog","name":"Courtage en crédit","itemListElement":[
             {"@type":"Offer","itemOffered":{"@type":"Service","name":n,"url":"https://kairn-finance.com/"+u}} for n,u in [
-            ("Courtage en prêt immobilier","credit-immobilier.html"),("Courtage en prêt professionnel","pret-professionnel.html"),
+            ("Courtage en prêt immobilier","credit-immobilier.html"),("Financement terrain + construction","pret-terrain-construction.html"),("Courtage en prêt professionnel","pret-professionnel.html"),
             ("Regroupement de crédits","rachat-de-credits.html"),("Prêt hypothécaire","pret-hypothecaire.html"),("Prêt viager hypothécaire","pret-viager-hypothecaire.html"),
             ("Assurance de prêt","assurance-emprunteur.html")]]},
          "sameAs":["https://www.facebook.com/KairnFinance","https://www.linkedin.com/company/119024045/","https://www.instagram.com/kairn_finance/"]}
@@ -83,6 +88,7 @@ KAIRN intervient à Lorient, dans tout le Morbihan, en Bretagne et partout en Fr
 ## Métiers
 
 - [Prêt immobilier](https://kairn-finance.com/credit-immobilier.html) : résidence principale, investissement locatif, prêt relais, renégociation.
+- [Terrain + construction](https://kairn-finance.com/pret-terrain-construction.html) : financer l'achat d'un terrain et la construction d'une maison, PTZ compris, Morbihan, Bretagne et partout en France.
 - [Prêt professionnel](https://kairn-finance.com/pret-professionnel.html) : création, reprise, locaux, matériel, trésorerie, professions libérales, marchands de biens.
 - [Regroupement de crédits](https://kairn-finance.com/rachat-de-credits.html) : une seule mensualité, propriétaires et locataires.
 - [Prêt hypothécaire](https://kairn-finance.com/pret-hypothecaire.html) : courtier spécialiste du prêt hypothécaire partout en France (comparatif prêt hypothécaire, viager hypothécaire, regroupement avec garantie, vente à réméré).

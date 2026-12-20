@@ -1,0 +1,336 @@
+# Guides prêt professionnel et assurance de prêt ajoutés le 19 décembre 2026 (référencement sur tous les métiers, demande de Brendan).
+# Faits vérifiables seulement : loi Lemoine (questionnaire de santé, droit à l'oubli de 5 ans), convention AERAS (3 niveaux),
+# délai de réponse de 10 jours ouvrés. Aucun taux, aucun barème d'assurance, aucune banque nommée.
+# Organismes publics ou associatifs cités car connus de tous : Bpifrance, Initiative France, Réseau Entreprendre.
+
+GUIDES_PRO_ASSUR = [
+dict(
+  f="guide-pret-creation-entreprise.html",
+  date="2026-12-19",
+  court="Financer une création d'entreprise",
+  tag="Prêt professionnel",
+  seo=("Création d'entreprise : comment financer le démarrage | KAIRN",
+       "Apport, prêt bancaire, prêt d'honneur, garantie Bpifrance, prévisionnel : comment se finance une création d'entreprise et ce que la banque regarde dans votre dossier."),
+  h1="Création d'entreprise : comment financer le démarrage",
+  chapo="Une création d'entreprise se finance rarement avec un seul prêt. Apport, prêt bancaire, prêt d'honneur et garanties se combinent. Voici comment les assembler, et ce que la banque attend de votre dossier.",
+  minutes=6,
+  points=[("Un apport","Souvent complété par un prêt d'honneur."),
+          ("Un prêt bancaire","Pour les investissements de départ."),
+          ("Un prévisionnel","C'est lui qui convainc le banquier.")],
+  body='''
+<h2 id="plan">Le plan de financement d'une création</h2>
+<p>Le plan de financement met face à face vos <strong>besoins</strong> (matériel, travaux, stock, frais d'installation, trésorerie de départ) et vos <strong>ressources</strong> (apport, prêts, aides). Il doit s'équilibrer, et prévoir une marge pour les premiers mois, qui coûtent souvent plus que prévu.</p>
+<div class="table-scroll"><table class="compare">
+<thead><tr><th scope="col">Ressource</th><th scope="col">Ce qu'elle finance</th><th scope="col">À savoir</th></tr></thead>
+<tbody>
+<tr><th scope="row">L'apport personnel</th><td>La part que la banque ne prête pas</td><td>Les banques attendent souvent 20 à 30 % du projet</td></tr>
+<tr><th scope="row">Le prêt d'honneur</th><td>Renforce l'apport</td><td>Prêt personnel sans intérêts ni garantie, accordé par des réseaux comme Initiative France ou Réseau Entreprendre</td></tr>
+<tr><th scope="row">Le prêt bancaire</th><td>Les investissements : matériel, travaux, fonds</td><td>Durée calée sur celle des biens financés</td></tr>
+<tr><th scope="row">La garantie</th><td>Rassure la banque</td><td>Caution personnelle, nantissement, ou garantie d'un organisme comme Bpifrance</td></tr>
+<tr><th scope="row">Le crédit-bail</th><td>Véhicules et matériel</td><td>Vous louez le bien avec une option d'achat, sans mobiliser d'apport</td></tr>
+</tbody></table></div>
+
+<h2 id="banque">Ce que la banque regarde</h2>
+<ul class="guide-list">
+<li><b>Vous.</b> Votre parcours, votre expérience du métier, votre implication personnelle et financière.</li>
+<li><b>Le marché.</b> La clientèle visée, la concurrence locale, l'emplacement pour un commerce.</li>
+<li><b>Le prévisionnel.</b> Un chiffre d'affaires réaliste, des charges complètes, et un résultat qui permet de rembourser le prêt et de vous rémunérer.</li>
+<li><b>La cohérence.</b> Un projet où les montants, les durées et les garanties se tiennent.</li>
+</ul>
+
+<h2 id="kairn">Notre rôle</h2>
+<p>Nous relisons votre prévisionnel avec un regard de banquier, nous construisons le plan de financement et nous présentons le dossier à plusieurs établissements, y compris ceux qui financent le plus votre secteur. Notre cabinet est à Lorient, et nous accompagnons les créateurs en Bretagne et partout en France.</p>
+''',
+  sim="sim_pro", sim_titre="Estimez votre mensualité",
+  lien=("pret-professionnel.html","Notre service prêt professionnel"),
+  faqs=[("Peut-on créer une entreprise sans apport ?","C'est difficile avec un prêt bancaire seul. Un prêt d'honneur ou une aide à la création peut constituer tout ou partie de l'apport attendu par la banque."),
+        ("Faut-il une caution personnelle ?","Souvent, au moins en partie. Une garantie d'un organisme spécialisé peut réduire la part couverte par votre caution. Nous négocions ce point avec la banque."),
+        ("Combien de temps pour obtenir un prêt de création ?","Comptez en général quelques semaines une fois le dossier complet. Un prévisionnel solide dès le départ évite les allers-retours.")]
+),
+dict(
+  f="guide-pret-reprise-entreprise.html",
+  date="2026-12-19",
+  court="Financer une reprise d'entreprise",
+  tag="Prêt professionnel",
+  seo=("Reprise d'entreprise ou de fonds de commerce : le financement | KAIRN",
+       "Rachat d'un fonds de commerce, de parts sociales ou d'une clientèle : montage, apport, garanties, crédit vendeur et ce que la banque analyse avant de financer une reprise."),
+  h1="Reprise d'entreprise ou de fonds de commerce : le financement",
+  chapo="Reprendre une entreprise qui tourne rassure les banques : il y a un historique, des clients, des comptes. Encore faut-il que le prix soit cohérent avec ce que l'activité peut rembourser. Voici comment se monte le financement d'une reprise.",
+  minutes=6,
+  points=[("Fonds ou parts","Deux montages, deux logiques."),
+          ("Le prix","Doit être remboursable par l'activité."),
+          ("Les garanties","Nantissement, caution, organismes.")],
+  body='''
+<h2 id="fonds-parts">Racheter un fonds ou des parts sociales</h2>
+<div class="table-scroll"><table class="compare">
+<thead><tr><th scope="col"></th><th scope="col">Rachat du fonds de commerce</th><th scope="col">Rachat des parts sociales</th></tr></thead>
+<tbody>
+<tr><th scope="row">Ce que vous achetez</th><td>La clientèle, le nom, le droit au bail, le matériel</td><td>La société entière, avec son actif et son passif</td></tr>
+<tr><th scope="row">Qui emprunte</th><td>Vous ou votre nouvelle société</td><td>Souvent une société holding créée pour l'occasion</td></tr>
+<tr><th scope="row">Remboursement</th><td>Par le résultat de l'activité</td><td>Par les dividendes remontés à la holding</td></tr>
+<tr><th scope="row">Points de vigilance</th><td>Durée restante du bail, état du matériel</td><td>Dettes, litiges, garantie d'actif et de passif</td></tr>
+</tbody></table></div>
+
+<h2 id="prix">Le prix doit être remboursable</h2>
+<p>La banque part des comptes des dernières années pour vérifier que l'activité dégage assez de résultat pour rembourser le prêt, vous rémunérer et garder une marge. Un prix trop élevé se voit tout de suite : c'est souvent là que se joue la négociation avec le cédant.</p>
+
+<h2 id="montage">Les briques du montage</h2>
+<ul class="guide-list">
+<li><b>L'apport</b>, que la banque attend en général autour de 20 à 30 % du projet, et que peut compléter un prêt d'honneur.</li>
+<li><b>Le prêt bancaire</b>, souvent sur 5 à 7 ans pour un fonds de commerce.</li>
+<li><b>Le crédit vendeur</b> : le cédant accepte qu'une partie du prix soit payée plus tard. C'est un signal de confiance très apprécié des banques.</li>
+<li><b>Les garanties</b> : nantissement du fonds ou des parts, caution personnelle limitée, garantie d'un organisme comme Bpifrance.</li>
+</ul>
+
+<h2 id="kairn">Notre rôle</h2>
+<p>Nous analysons les comptes avec vous, nous vérifions que le prix et le montage tiennent, puis nous présentons le dossier à plusieurs banques. Nous accompagnons les repreneurs à Lorient, en Bretagne et partout en France.</p>
+''',
+  sim="sim_pro", sim_titre="Estimez votre mensualité",
+  lien=("pret-professionnel.html","Notre service prêt professionnel"),
+  faqs=[("Quels documents fournir pour une reprise ?","Les trois derniers bilans de l'entreprise, le projet de compromis ou de protocole, votre prévisionnel, votre parcours et, pour un fonds, le bail commercial."),
+        ("Le cédant peut-il m'aider à financer ?","Oui, avec un crédit vendeur ou un accompagnement après la vente. Les banques y voient un gage de sérieux."),
+        ("Faut-il créer une holding ?","Ce n'est pas obligatoire, mais c'est fréquent pour un rachat de parts sociales. Le choix se fait avec votre expert-comptable.")]
+),
+dict(
+  f="guide-achat-murs-professionnels-sci.html",
+  date="2026-12-19",
+  court="Acheter ses murs professionnels",
+  tag="Prêt professionnel",
+  seo=("Acheter ses murs professionnels : en direct ou via une SCI | KAIRN",
+       "Local commercial, bureau, cabinet, atelier : acheter en nom propre, par votre société ou par une SCI, avec un bail à votre entreprise. Avantages, financement et points de vigilance."),
+  h1="Acheter ses murs professionnels : en direct ou via une SCI",
+  chapo="Arrêter de payer un loyer et se constituer un patrimoine : c'est l'idée de l'achat des murs. Le montage le plus courant passe par une SCI qui loue le local à votre entreprise. Voici les options et comment elles se financent.",
+  minutes=5,
+  points=[("Trois montages","En nom propre, par la société, par une SCI."),
+          ("La SCI","Loue le local à votre entreprise."),
+          ("Le loyer","Rembourse le prêt de la SCI.")],
+  body='''
+<h2 id="montages">Les trois façons d'acheter</h2>
+<div class="table-scroll"><table class="compare">
+<thead><tr><th scope="col">Montage</th><th scope="col">Principe</th><th scope="col">À savoir</th></tr></thead>
+<tbody>
+<tr><th scope="row">Par une SCI</th><td>Une société civile achète le local et le loue à votre entreprise</td><td>Le plus courant : le patrimoine est séparé de l'activité</td></tr>
+<tr><th scope="row">Par votre société</th><td>L'entreprise achète et inscrit le local à son bilan</td><td>Le bien suit le sort de l'entreprise, y compris en cas de cession</td></tr>
+<tr><th scope="row">En nom propre</th><td>Vous achetez personnellement et louez à votre entreprise</td><td>Simple, mais moins souple pour la transmission</td></tr>
+</tbody></table></div>
+<p>Le choix dépend de votre situation fiscale et patrimoniale : il se fait avec votre expert-comptable et, souvent, votre notaire.</p>
+
+<h2 id="financement">Comment la banque finance une SCI</h2>
+<p>Pour une SCI, la banque regarde surtout le <strong>loyer</strong> que votre entreprise versera, qui doit couvrir la mensualité du prêt, et la <strong>santé de l'entreprise locataire</strong>. Elle demande en général un bail commercial ou professionnel signé entre la SCI et l'entreprise, et la caution des associés.</p>
+<ul class="guide-list">
+<li><b>Durée</b> : plus longue qu'un prêt d'activité, comme pour un bien immobilier.</li>
+<li><b>Garantie</b> : hypothèque sur le local ou caution d'un organisme.</li>
+<li><b>Apport</b> : souvent demandé, au moins pour couvrir les frais.</li>
+</ul>
+
+<h2 id="kairn">Notre rôle</h2>
+<p>Nous finançons les locaux commerciaux, bureaux, cabinets et ateliers, en direct ou via une SCI. Nous présentons le dossier de l'entreprise et celui de la SCI ensemble, aux banques qui connaissent ce montage. Pour les biens que vous détenez déjà, un <a href="pret-hypothecaire.html">prêt hypothécaire</a> peut aussi dégager des liquidités.</p>
+''',
+  sim="sim_pro", sim_titre="Estimez votre mensualité",
+  lien=("pret-professionnel.html","Notre service prêt professionnel"),
+  faqs=[("Une SCI peut-elle emprunter sans apport ?","Certaines banques financent la totalité du prix quand le loyer couvre largement la mensualité et que l'entreprise locataire est solide. Les frais restent en général à apporter."),
+        ("Qui se porte caution pour la SCI ?","Le plus souvent, les associés de la SCI. La banque peut aussi demander une hypothèque sur le local."),
+        ("Peut-on financer des travaux dans le local ?","Oui, s'ils sont chiffrés par des devis au moment de la demande. Ils s'intègrent au même prêt.")]
+),
+dict(
+  f="guide-pret-profession-liberale.html",
+  date="2026-12-19",
+  court="Prêt pour professions libérales",
+  tag="Prêt professionnel",
+  seo=("Prêt profession libérale et santé : installation, cabinet, patientèle | KAIRN",
+       "Médecins, kinés, orthophonistes, infirmiers, avocats, experts-comptables : financer une installation, un rachat de patientèle ou de clientèle, un cabinet ou du matériel."),
+  h1="Professions libérales et santé : financer votre installation",
+  chapo="Les professions libérales, et en particulier les professions de santé, sont parmi les profils que les banques financent le plus volontiers. Encore faut-il présenter le bon dossier au bon interlocuteur. Voici les projets que nous finançons et ce qu'ils demandent.",
+  minutes=5,
+  points=[("Installation","Matériel, travaux, trésorerie de départ."),
+          ("Rachat","Patientèle, clientèle, parts de société."),
+          ("Les murs","Cabinet en direct ou via une SCI.")],
+  body='''
+<h2 id="projets">Les projets que nous finançons</h2>
+<ul class="guide-list">
+<li><b>L'installation</b> : aménagement du cabinet, matériel médical ou professionnel, informatique, trésorerie des premiers mois.</li>
+<li><b>Le rachat de patientèle ou de clientèle</b>, ou de parts dans une société d'exercice.</li>
+<li><b>L'achat du cabinet</b>, en nom propre ou via une SCI. Voir notre guide sur <a href="guide-achat-murs-professionnels-sci.html">l'achat des murs professionnels</a>.</li>
+<li><b>Le matériel</b>, en prêt classique ou en crédit-bail.</li>
+</ul>
+
+<h2 id="dossier">Ce que la banque regarde</h2>
+<p>Pour une installation, la banque s'appuie sur votre diplôme, votre expérience (remplacements, collaboration) et le potentiel du lieu d'exercice. Pour un rachat, elle analyse les revenus du cédant sur les dernières années et le prix demandé. Dans les deux cas, un prévisionnel clair et réaliste fait la différence.</p>
+
+<h2 id="perso">Et votre projet personnel ?</h2>
+<p>Beaucoup de jeunes libéraux veulent aussi acheter leur résidence principale. Les banques regardent alors vos revenus professionnels, souvent sur plusieurs années. Nous coordonnons les deux projets pour qu'ils ne se gênent pas, et nous les présentons dans le bon ordre.</p>
+
+<h2 id="kairn">Notre rôle</h2>
+<p>Depuis Lorient, nous accompagnons des cabinets d'orthophonie, de kinésithérapie, des médecins, des infirmiers et d'autres professions libérales, en Bretagne et partout en France. Nous mettons plusieurs banques en concurrence sur le taux, l'assurance et les garanties.</p>
+''',
+  sim="sim_pro", sim_titre="Estimez votre mensualité",
+  lien=("pret-professionnel.html","Notre service prêt professionnel"),
+  faqs=[("Faut-il un apport pour une installation en libéral ?","Pas toujours. Les professions de santé peuvent obtenir des financements avec peu d'apport, selon le projet et le profil. Nous identifions les banques les plus ouvertes."),
+        ("Peut-on financer un rachat de patientèle ?","Oui. La banque s'appuie sur les revenus du cédant et sur votre projet d'exercice. Le prix doit rester cohérent avec ce que l'activité permet de rembourser."),
+        ("Pouvez-vous aussi financer ma résidence principale ?","Oui. Nous coordonnons le prêt professionnel et le prêt immobilier pour présenter les deux projets dans le bon ordre.")]
+),
+dict(
+  f="guide-delegation-assurance-pret.html",
+  date="2026-12-19",
+  court="Délégation d'assurance de prêt",
+  tag="Assurance de prêt",
+  seo=("Délégation d'assurance de prêt : choisir son assureur dès le départ | KAIRN",
+       "Vous pouvez refuser l'assurance de votre banque dès la demande de prêt : garanties exigées, équivalence, délai de réponse de 10 jours ouvrés et ce que vous pouvez économiser."),
+  h1="Délégation d'assurance : choisir votre assurance de prêt dès le départ",
+  chapo="Rien ne vous oblige à prendre l'assurance proposée par votre banque, ni au départ, ni plus tard. C'est la délégation d'assurance. Bien utilisée dès la demande de prêt, elle baisse souvent nettement le coût total du crédit.",
+  minutes=5,
+  points=[("Votre choix","La banque ne peut pas imposer son contrat."),
+          ("Garanties équivalentes","C'est la seule condition."),
+          ("10 jours ouvrés","Pour que la banque réponde.")],
+  body='''
+<h2 id="principe">Le principe</h2>
+<p>La banque exige une assurance qui la protège si vous ne pouvez plus rembourser. Mais elle ne peut pas vous imposer <strong>son</strong> contrat. Vous pouvez présenter un contrat d'un autre assureur, à condition qu'il offre des <strong>garanties équivalentes</strong> à celles qu'elle demande.</p>
+
+<h2 id="garanties">Les garanties à comparer</h2>
+<div class="table-scroll"><table class="compare">
+<thead><tr><th scope="col">Garantie</th><th scope="col">Ce qu'elle couvre</th></tr></thead>
+<tbody>
+<tr><th scope="row">Décès</th><td>Le capital restant dû est remboursé à la banque</td></tr>
+<tr><th scope="row">Perte totale et irréversible d'autonomie</th><td>Invalidité qui empêche toute activité et nécessite l'aide d'une personne</td></tr>
+<tr><th scope="row">Invalidité permanente totale ou partielle</th><td>Prise en charge des échéances selon le taux d'invalidité</td></tr>
+<tr><th scope="row">Incapacité temporaire de travail</th><td>Prise en charge des échéances pendant un arrêt de travail, après un délai de franchise</td></tr>
+<tr><th scope="row">Perte d'emploi</th><td>Garantie optionnelle, rarement exigée</td></tr>
+</tbody></table></div>
+<p>La banque remet une <strong>fiche standardisée d'information</strong> qui liste les critères exigés. C'est sur cette liste que l'équivalence est vérifiée.</p>
+
+<h2 id="delai">Ce que la banque doit faire</h2>
+<p>Elle doit répondre à votre demande de délégation dans un délai de <strong>10 jours ouvrés</strong>, et motiver un éventuel refus par écrit. Elle ne peut pas modifier le taux de votre prêt en échange, ni facturer de frais pour l'étude de votre contrat.</p>
+
+<h2 id="kairn">Notre rôle</h2>
+<p>Nous comparons l'assurance de la banque à des contrats aux garanties équivalentes, dès la demande de prêt, et nous intégrons le moins cher au dossier. Pour un prêt déjà en cours, la <a href="guide-assurance-pret-loi-lemoine.html">loi Lemoine</a> permet de changer à tout moment.</p>
+''',
+  sim="sim_assurance", sim_titre="Estimez votre économie",
+  lien=("assurance-emprunteur.html","Notre service assurance de prêt"),
+  faqs=[("La délégation fait-elle monter le taux du prêt ?","Non. La loi interdit à la banque de modifier le taux ou les conditions du prêt parce que vous choisissez un autre assureur."),
+        ("Quand faut-il demander la délégation ?","Le plus tôt possible, idéalement dès la demande de prêt, pour que l'offre intègre directement le bon contrat."),
+        ("Toutes les banques l'acceptent-elles ?","Elles y sont obligées dès lors que les garanties sont équivalentes. En pratique, un dossier bien préparé évite les allers-retours.")]
+),
+dict(
+  f="guide-assurance-pret-questionnaire-sante.html",
+  date="2026-12-19",
+  court="Questionnaire de santé et droit à l'oubli",
+  tag="Assurance de prêt",
+  seo=("Assurance de prêt : questionnaire de santé et droit à l'oubli | KAIRN",
+       "Depuis la loi Lemoine, plus de questionnaire de santé sous conditions, et un droit à l'oubli ramené à 5 ans après certains cancers. Qui est concerné et ce qui change pour votre prêt."),
+  h1="Questionnaire de santé et droit à l'oubli : ce qui a changé",
+  chapo="Depuis la loi Lemoine de 2022, beaucoup d'emprunteurs n'ont plus de questionnaire de santé à remplir, et le droit à l'oubli a été renforcé. Voici qui est concerné, et ce qui se passe quand un questionnaire reste nécessaire.",
+  minutes=5,
+  points=[("Pas de questionnaire","Sous 200 000 € assurés par personne, prêt fini avant 60 ans."),
+          ("Droit à l'oubli","5 ans après la fin du protocole thérapeutique."),
+          ("Sinon","Le questionnaire, et parfois la convention AERAS.")],
+  body='''
+<h2 id="suppression">Quand le questionnaire de santé est supprimé</h2>
+<p>L'assureur ne peut pas vous demander de questionnaire de santé si deux conditions sont réunies :</p>
+<ul class="guide-list">
+<li><b>La part assurée est inférieure à 200 000 € par personne</b>, tous prêts immobiliers assurés compris.</li>
+<li><b>Le prêt se termine avant vos 60 ans.</b></li>
+</ul>
+<p>Un couple qui emprunte 350 000 € avec une quotité de 50 % chacun est assuré pour 175 000 € par personne : il peut être concerné.</p>
+
+<h2 id="oubli">Le droit à l'oubli</h2>
+<p>Pour les anciens malades d'un cancer ou d'une hépatite C, vous n'avez plus à déclarer la maladie <strong>5 ans après la fin du protocole thérapeutique</strong>, sans rechute. Ce délai s'applique quel que soit l'âge auquel la maladie a été diagnostiquée.</p>
+
+<h2 id="sinon">Quand un questionnaire reste nécessaire</h2>
+<p>Au-delà de ces seuils, l'assureur peut demander un questionnaire, voire des examens. Répondez avec exactitude : une fausse déclaration peut entraîner la nullité du contrat. En cas de problème de santé, la <a href="guide-assurance-pret-risque-aggrave-aeras.html">convention AERAS</a> organise l'étude de votre demande.</p>
+
+<h2 id="kairn">Notre rôle</h2>
+<p>Nous vérifions si vous êtes concerné par la suppression du questionnaire, nous ajustons la quotité quand c'est pertinent, et nous comparons les contrats pour trouver la meilleure couverture au meilleur prix.</p>
+''',
+  sim="sim_assurance", sim_titre="Estimez votre économie",
+  lien=("assurance-emprunteur.html","Notre service assurance de prêt"),
+  faqs=[("Le seuil de 200 000 € s'entend-il par prêt ou par personne ?","Par personne, en additionnant la part assurée de tous vos prêts immobiliers assurés."),
+        ("Le droit à l'oubli concerne-t-il d'autres maladies ?","La loi vise les cancers et l'hépatite C. Pour d'autres pathologies, la grille de référence de la convention AERAS prévoit des conditions d'assurance sans surprime ou avec des délais propres."),
+        ("Que risque-t-on en cas de fausse déclaration ?","L'assureur peut refuser de prendre en charge le sinistre, voire annuler le contrat. Il faut toujours répondre avec exactitude.")]
+),
+dict(
+  f="guide-assurance-pret-risque-aggrave-aeras.html",
+  date="2026-12-19",
+  court="Risque aggravé de santé et AERAS",
+  tag="Assurance de prêt",
+  seo=("Assurance de prêt et risque aggravé de santé : la convention AERAS | KAIRN",
+       "Problème de santé, maladie chronique, antécédents : comment la convention AERAS organise l'étude de votre assurance de prêt, les trois niveaux d'examen et nos conseils."),
+  h1="Risque aggravé de santé : comment obtenir votre assurance de prêt",
+  chapo="Un problème de santé ne ferme pas la porte à un prêt immobilier. La convention AERAS organise l'étude des dossiers à risque aggravé, et la mise en concurrence des assureurs change souvent tout. Voici comment cela fonctionne.",
+  minutes=5,
+  points=[("AERAS","Une convention entre l'État, les banques et les assureurs."),
+          ("Trois niveaux","Chaque refus déclenche un examen plus poussé."),
+          ("Comparer","Les assureurs n'évaluent pas tous le même risque.")],
+  body='''
+<h2 id="aeras">La convention AERAS</h2>
+<p>La convention AERAS, pour « s'assurer et emprunter avec un risque aggravé de santé », est signée par l'État, les banques, les assureurs et les associations de patients. Elle s'applique automatiquement quand votre questionnaire de santé révèle un risque que l'assureur ne couvre pas aux conditions standard.</p>
+
+<h2 id="niveaux">Les trois niveaux d'examen</h2>
+<ol class="guide-list">
+<li><b>Premier niveau</b> : l'assureur étudie votre demande avec ses règles habituelles.</li>
+<li><b>Deuxième niveau</b> : en cas de refus, un service médical spécialisé réexamine votre dossier.</li>
+<li><b>Troisième niveau</b> : en cas de nouveau refus, un pool de réassureurs étudie les risques les plus lourds.</li>
+</ol>
+<p>L'assureur peut aussi accepter avec une <strong>surprime</strong> ou une <strong>exclusion</strong> de garantie. Des mécanismes d'écrêtement des surprimes existent selon vos revenus.</p>
+
+<h2 id="conseils">Nos conseils</h2>
+<ul class="guide-list">
+<li><b>Faites jouer la concurrence.</b> Une surprime chez un assureur peut ne pas exister chez un autre.</li>
+<li><b>Préparez vos justificatifs médicaux</b> : comptes rendus récents et suivi, pour une étude rapide.</li>
+<li><b>Vérifiez la suppression du questionnaire</b> : sous certaines conditions, il n'y en a plus. Voir notre guide sur <a href="guide-assurance-pret-questionnaire-sante.html">le questionnaire de santé</a>.</li>
+<li><b>Pensez aux garanties alternatives</b> que la banque peut accepter, comme un nantissement d'épargne, quand l'assurance est très limitée.</li>
+</ul>
+
+<h2 id="kairn">Notre rôle</h2>
+<p>Nous présentons votre dossier à plusieurs assureurs, nous comparons les propositions et nous négocions avec la banque l'acceptation de la meilleure. Votre dossier médical reste confidentiel entre vous et l'assureur.</p>
+''',
+  sim="sim_assurance", sim_titre="Estimez votre économie",
+  lien=("assurance-emprunteur.html","Notre service assurance de prêt"),
+  faqs=[("La convention AERAS s'applique-t-elle automatiquement ?","Oui, dès que votre demande d'assurance présente un risque aggravé de santé, sans démarche particulière de votre part."),
+        ("Le courtier voit-il mon dossier médical ?","Non. Les informations médicales sont transmises directement au service médical de l'assureur, sous pli confidentiel."),
+        ("Peut-on emprunter si l'assurance refuse ?","Parfois, avec des garanties alternatives acceptées par la banque, comme un nantissement d'épargne ou une hypothèque sur un autre bien.")]
+),
+dict(
+  f="guide-assurance-pret-couple-quotite.html",
+  date="2026-12-19",
+  court="Assurance de prêt en couple : la quotité",
+  tag="Assurance de prêt",
+  seo=("Assurance de prêt en couple : bien choisir la quotité | KAIRN",
+       "50/50, 100/100, 70/30 : comment répartir l'assurance de prêt entre deux emprunteurs, ce que cela change en cas de décès ou d'arrêt de travail, et l'impact sur le coût."),
+  h1="Assurance de prêt en couple : bien choisir la quotité",
+  chapo="Quand on emprunte à deux, il faut décider quelle part du prêt chacun assure : c'est la quotité. Ce choix change le coût de l'assurance, mais surtout ce qui se passe pour celui qui reste en cas de coup dur.",
+  minutes=4,
+  points=[("Au moins 100 %","Le total des deux quotités."),
+          ("100/100","La protection maximale, le coût le plus élevé."),
+          ("Selon les revenus","Une répartition qui suit le budget du foyer.")],
+  body='''
+<h2 id="principe">Le principe</h2>
+<p>La quotité est la part du prêt couverte par l'assurance de chaque emprunteur. À deux, le total doit atteindre <strong>au moins 100 %</strong>. Chaque emprunteur peut être assuré de 1 à 100 %.</p>
+
+<h2 id="options">Les répartitions courantes</h2>
+<div class="table-scroll"><table class="compare">
+<thead><tr><th scope="col">Répartition</th><th scope="col">En cas de décès d'un emprunteur</th><th scope="col">Coût</th></tr></thead>
+<tbody>
+<tr><th scope="row">50 % / 50 %</th><td>La moitié du capital restant dû est remboursée, l'autre reste à la charge du survivant</td><td>Le plus bas</td></tr>
+<tr><th scope="row">100 % / 100 %</th><td>Tout le capital restant dû est remboursé</td><td>Le plus élevé</td></tr>
+<tr><th scope="row">Selon les revenus, par exemple 70 % / 30 %</th><td>La part remboursée suit le poids de chaque revenu dans le foyer</td><td>Intermédiaire</td></tr>
+</tbody></table></div>
+
+<h2 id="choisir">Comment choisir</h2>
+<p>La bonne question est simple : si l'un de nous disparaît ou ne peut plus travailler, l'autre peut-il continuer à payer la mensualité seul ? Si la réponse est non, une quotité plus élevée sur le revenu principal, voire 100 % sur chaque tête, est plus sûre. La quotité joue aussi sur le seuil de 200 000 € par personne qui permet d'éviter le <a href="guide-assurance-pret-questionnaire-sante.html">questionnaire de santé</a>.</p>
+
+<h2 id="kairn">Notre rôle</h2>
+<p>Nous simulons plusieurs répartitions avec vous, avec leur coût et leur effet sur le budget du foyer, puis nous comparons les contrats pour la quotité retenue.</p>
+''',
+  sim="sim_assurance", sim_titre="Estimez votre économie",
+  lien=("assurance-emprunteur.html","Notre service assurance de prêt"),
+  faqs=[("Peut-on changer de quotité en cours de prêt ?","Oui, en changeant de contrat grâce à la loi Lemoine, à condition que la banque accepte la nouvelle répartition au regard des garanties exigées."),
+        ("La quotité est-elle la même pour toutes les garanties ?","Pas forcément. Certains contrats permettent des quotités différentes selon les garanties. Nous vérifions ce que la banque exige."),
+        ("Un emprunteur seul peut-il être assuré à moins de 100 % ?","En général non : la banque demande que le prêt soit couvert en totalité.")]
+),
+]
+
+for _g in GUIDES_PRO_ASSUR:
+    for _k in ("seo","h1","court","chapo"):
+        _v=_g[_k]
+        if isinstance(_v,tuple): _g[_k]=tuple(x.replace(" :","\u00a0:").replace(" ?","\u00a0?").replace(" !","\u00a0!") for x in _v)
+        else: _g[_k]=_v.replace(" :","\u00a0:").replace(" ?","\u00a0?").replace(" !","\u00a0!")

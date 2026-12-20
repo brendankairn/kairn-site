@@ -1,0 +1,189 @@
+# ---------- REGROUPEMENT DE CRÉDITS ET PRÊT PROFESSIONNEL PAR VILLE (20/12/2026) ----------
+# Une page par métier et par ville où KAIRN est déjà présent dans Google.
+# Contenu propre à chaque ville, aucun chiffre de marché ni taux inventé.
+# Exécuté avant pages.py et locales.py : les listes servent aussi aux liens internes.
+
+RAC_VILLES = [
+ dict(f="regroupement-credits-lorient.html", ville="Lorient", zone="Lorient et son agglomération", local="courtier-lorient.html",
+  seo=("Regroupement de crédits à Lorient · Courtier KAIRN",
+       "Regroupement de crédits à Lorient, Lanester, Ploemeur, Hennebont : une seule mensualité, avec ou sans garantie. Courtier lorientais, étude gratuite et réponse sous 24 h."),
+  lead="Plusieurs crédits, des mensualités qui pèsent sur le budget ? Notre agence est à Lorient : nous faisons le point avec vous, sur place ou à distance, et nous présentons votre dossier aux établissements spécialisés.",
+  h="Un regroupement suivi par une agence lorientaise",
+  p="<p>À Lorient, Lanester, Ploemeur ou Hennebont, beaucoup de ménages cumulent un prêt immobilier, un crédit auto et parfois un crédit renouvelable. Chaque prêt pris séparément semblait raisonnable. Ensemble, ils laissent peu de marge à la fin du mois.</p><p>Nous commençons par un <strong>bilan complet de vos crédits</strong>, puis nous chiffrons plusieurs scénarios côte à côte : mensualité, durée, coût total, frais. Vous venez à l'agence, au 8 mail Jeanne Villepreux-Power, ou tout se fait par téléphone et dans votre espace client sécurisé.</p><p>Et quand l'opération ne vaut pas le coup, nous vous le disons franchement.</p>",
+  cas=[("Propriétaire avec un prêt immobilier","Regrouper l'immobilier et les crédits à la consommation, souvent avec garantie."),("Locataire","Regroupement sans garantie, sur les crédits à la consommation."),("Séparation","Reprendre seul les crédits du couple, ou racheter la part de l'autre."),("Un projet à ajouter","Travaux, véhicule, imprévu, financés dans la même mensualité.")],
+  faq_local=[("Peut-on vous rencontrer à Lorient ?","Oui, à notre agence du 8 mail Jeanne Villepreux-Power, près de la gare de Lorient, sur rendez-vous. Beaucoup de clients préfèrent pourtant tout faire à distance : le dossier se constitue en ligne et la signature se fait par voie électronique ou chez un notaire du secteur."),
+             ("Je suis propriétaire à Lanester ou Ploemeur, faut-il une hypothèque ?","Pas forcément. Si un prêt immobilier est en cours ou si le montant est important, une garantie sur le bien permet souvent une durée plus longue et de meilleures conditions. Nous chiffrons les deux formules, avec et sans garantie.")],
+  communes="Lorient, Lanester, Ploemeur, Larmor-Plage, Quéven, Hennebont, Inzinzac-Lochrist, Caudan, Guidel, Kervignac, Riantec, Port-Louis, Pont-Scorff, Plouay."),
+ dict(f="regroupement-credits-vannes.html", ville="Vannes", zone="Vannes et le golfe du Morbihan", local="courtier-vannes.html",
+  seo=("Regroupement de crédits à Vannes · Courtier KAIRN",
+       "Regroupement de crédits à Vannes, Séné, Saint-Avé et autour du golfe : une seule mensualité, avec ou sans garantie sur votre bien. Étude gratuite, réponse sous 24 h."),
+  lead="À Vannes et autour du golfe, le logement pèse lourd dans le budget. Quand d'autres crédits s'y ajoutent, un regroupement bien construit redonne de la marge chaque mois.",
+  h="Quand le logement et les autres crédits s'additionnent",
+  p="<p>Autour du golfe du Morbihan, beaucoup de propriétaires ont emprunté sur une longue durée pour acheter leur résidence principale. Un crédit auto, un prêt travaux ou un crédit renouvelable viennent ensuite s'ajouter, et le budget se tend.</p><p>Le regroupement de crédits rassemble ces prêts en <strong>un seul crédit</strong>, avec une seule mensualité adaptée à vos revenus. Pour un propriétaire, la valeur du bien permet souvent d'obtenir une durée plus longue et de meilleures conditions qu'un regroupement sans garantie.</p><p>Nous étudions votre situation, nous vous montrons le coût total de chaque scénario, et nous présentons le dossier aux établissements qui correspondent à votre profil.</p>",
+  cas=[("Propriétaire autour du golfe","Regroupement avec garantie sur la résidence principale."),("Résidence secondaire","Intégrer le prêt d'un second bien au regroupement."),("Départ à la retraite","Adapter les mensualités à la baisse de revenus."),("Trésorerie","Ajouter un projet au regroupement : travaux, aide à un enfant.")],
+  faq_local=[("Avez-vous une agence à Vannes ?","Non, notre agence est à Lorient, à moins d'une heure. Nos clients vannetais nous rencontrent à l'agence, en visio ou par téléphone, et déposent leurs documents dans un espace client sécurisé. La signature se fait en ligne ou chez un notaire de Vannes."),
+             ("Je possède aussi une résidence secondaire, peut-on l'inclure ?","Oui. Le prêt d'une résidence secondaire peut être repris dans le regroupement, et ce bien peut aussi servir de garantie. Nous regardons quel bien apporter en garantie pour obtenir les meilleures conditions.")],
+  communes="Vannes, Séné, Saint-Avé, Theix-Noyalo, Arradon, Ploeren, Plescop, Elven, Surzur, Sarzeau, Arzon, Baden, Le Bono, Grand-Champ, Questembert."),
+ dict(f="regroupement-credits-auray.html", ville="Auray", zone="Auray, Carnac et la baie de Quiberon", local="courtier-auray-carnac-quiberon.html",
+  seo=("Regroupement de crédits à Auray, Carnac, Quiberon · KAIRN",
+       "Regroupement de crédits à Auray, Carnac, Quiberon, Pluvigner et la ria d'Étel : une seule mensualité, avec ou sans garantie. Courtier basé à Lorient, étude gratuite."),
+  lead="Résidence principale à Auray, maison de famille à Carnac, revenus qui suivent la saison à Quiberon : sur la côte, chaque regroupement de crédits demande un montage sur mesure.",
+  h="Des budgets qui suivent le rythme de la côte",
+  p="<p>Entre Auray, Carnac, La Trinité-sur-Mer et Quiberon, une partie de l'activité vit au rythme de la saison touristique. Quand les revenus varient d'un mois à l'autre, des mensualités fixes et nombreuses deviennent vite difficiles à tenir.</p><p>Le regroupement de crédits remplace ces prêts par <strong>une seule mensualité</strong>, calculée sur vos revenus annuels. Pour les propriétaires, une garantie sur le bien permet souvent d'allonger la durée et d'obtenir de meilleures conditions.</p><p>Nous vous présentons plusieurs scénarios chiffrés, avec la mensualité et le coût total, avant de solliciter les établissements.</p>",
+  cas=[("Activité saisonnière","Une mensualité calculée sur les revenus de l'année."),("Maison de famille","Garder le bien en regroupant les crédits qui pèsent."),("Prêt immobilier et consommation","Tout réunir en un seul crédit."),("Retraite sur la côte","Alléger le budget au moment du départ en retraite.")],
+  faq_local=[("Mes revenus varient selon la saison, est-ce un frein ?","Non, si le dossier est bien présenté. Nous montrons aux établissements vos revenus sur une année complète, avec les justificatifs adaptés, pour que la mensualité soit calculée sur une base réaliste."),
+             ("Faut-il se déplacer à Lorient ?","Non. Notre agence est à une demi-heure d'Auray, mais tout peut se faire par téléphone, en visio et dans votre espace client sécurisé. La signature se fait en ligne ou chez un notaire du secteur.")],
+  communes="Auray, Pluvigner, Crac'h, Brec'h, Pluneret, Locmariaquer, La Trinité-sur-Mer, Carnac, Plouharnel, Quiberon, Saint-Pierre-Quiberon, Erdeven, Étel, Belz, Landévant."),
+ dict(f="regroupement-credits-quimper.html", ville="Quimper", zone="Quimper et la Cornouaille", local="courtier-quimper.html",
+  seo=("Regroupement de crédits à Quimper · Courtier KAIRN",
+       "Regroupement de crédits à Quimper, Ergué-Gabéric, Concarneau, Douarnenez et en Cornouaille : une seule mensualité, avec ou sans garantie. Étude gratuite sous 24 h."),
+  lead="À Quimper et en Cornouaille, nous accompagnons les propriétaires comme les locataires qui veulent réunir leurs crédits en une seule mensualité, sans perdre de vue le coût total.",
+  h="Retrouver un budget lisible en Cornouaille",
+  p="<p>Un prêt immobilier à Quimper, un crédit pour la voiture, un autre pour l'équipement de la maison : chacun a sa date, son taux et sa durée. Le regroupement de crédits remplace tout cela par <strong>un seul prêt</strong> et une seule mensualité.</p><p>Nous faisons d'abord le bilan de vos crédits et de votre budget. Puis nous comparons plusieurs formules : avec ou sans garantie sur votre bien, avec ou sans trésorerie pour un projet. Vous voyez pour chacune la mensualité, la durée et le coût total.</p><p>Le dossier est ensuite présenté aux établissements spécialisés dans le regroupement, que votre banque ne vous proposera pas forcément.</p>",
+  cas=[("Propriétaire à Quimper","Regroupement avec garantie sur le bien, durée plus longue."),("Locataire","Regroupement des crédits à la consommation, sans garantie."),("Changement de situation","Séparation, retraite, baisse de revenus."),("Projet à financer","Travaux ou achat ajoutés au regroupement.")],
+  faq_local=[("Intervenez-vous à Quimper depuis Lorient ?","Oui. Quimper est à moins d'une heure de notre agence, et l'essentiel se fait à distance : téléphone, visio, espace client sécurisé. La signature a lieu en ligne ou chez un notaire de Quimper."),
+             ("Peut-on regrouper ses crédits en étant locataire à Quimper ?","Oui, avec un regroupement sans garantie immobilière. Les montants sont plus limités et les conditions un peu moins favorables que pour un propriétaire, mais la baisse de mensualité peut être réelle.")],
+  communes="Quimper, Ergué-Gabéric, Pluguffan, Briec, Fouesnant, Bénodet, Concarneau, Rosporden, Douarnenez, Pont-l'Abbé, Plomelin, Locronan, Châteaulin."),
+ dict(f="regroupement-credits-brest.html", ville="Brest", zone="Brest et le Finistère nord", local="courtier-brest.html",
+  seo=("Regroupement de crédits à Brest · Courtier KAIRN",
+       "Regroupement de crédits à Brest, Guipavas, Plougastel, Landerneau et dans le Finistère nord : une seule mensualité, avec ou sans garantie. Étude gratuite, à distance."),
+  lead="Brest, Guipavas, Plougastel, Landerneau : nous montons votre regroupement de crédits à distance, avec un conseiller dédié et plusieurs scénarios chiffrés avant toute décision.",
+  h="Militaires, salariés, retraités : un regroupement sur mesure",
+  p="<p>À Brest, une mutation, un changement de poste ou un départ à la retraite peut modifier le budget du jour au lendemain. Des crédits pris à une autre période deviennent alors trop lourds.</p><p>Le regroupement de crédits réunit vos prêts en <strong>une seule mensualité</strong>, adaptée à vos revenus actuels. Si vous êtes propriétaire, la valeur de votre bien peut servir de garantie pour obtenir une durée plus longue et de meilleures conditions.</p><p>Nous travaillons entièrement à distance pour nos clients brestois : bilan par téléphone, documents dans l'espace client, signature en ligne ou chez votre notaire.</p>",
+  cas=[("Mutation ou changement de poste","Adapter les mensualités à la nouvelle situation."),("Propriétaire à Brest","Regroupement avec garantie sur le bien."),("Retraite","Réduire les mensualités au moment du départ."),("Plusieurs crédits à la consommation","Un seul prêt, une seule date de prélèvement.")],
+  faq_local=[("Je suis militaire à Brest, est-ce possible ?","Oui. Le statut militaire est bien connu des établissements. Nous tenons compte d'une éventuelle mutation dans le montage, notamment si vous êtes propriétaire d'un bien que vous pourriez louer."),
+             ("Tout peut-il se faire à distance depuis Brest ?","Oui. Notre agence est à Lorient, mais nous accompagnons nos clients brestois par téléphone et en visio. Les documents se déposent dans un espace client sécurisé et la signature se fait en ligne ou chez un notaire de Brest.")],
+  communes="Brest, Guipavas, Le Relecq-Kerhuon, Plougastel-Daoulas, Gouesnou, Bohars, Guilers, Plouzané, Saint-Renan, Landerneau, Lesneven, Crozon."),
+ dict(f="regroupement-credits-rennes.html", ville="Rennes", zone="Rennes et l'Ille-et-Vilaine", local="courtier-rennes.html",
+  seo=("Regroupement de crédits à Rennes · Courtier KAIRN",
+       "Regroupement de crédits à Rennes, Cesson-Sévigné, Bruz, Saint-Grégoire et en Ille-et-Vilaine : une seule mensualité, avec ou sans garantie. Étude gratuite, suivi à distance."),
+  lead="Rennes et sa métropole attirent de nombreux jeunes ménages qui ont acheté avec un budget serré. Quand d'autres crédits s'ajoutent, un regroupement peut redonner de l'air.",
+  h="Après l'achat, retrouver de la marge chaque mois",
+  p="<p>Dans la métropole rennaise, beaucoup d'acheteurs empruntent au maximum de leur capacité pour leur premier logement. Une voiture, des travaux ou l'arrivée d'un enfant ajoutent ensuite d'autres crédits, et le reste à vivre diminue.</p><p>Le regroupement de crédits réunit le prêt immobilier et les crédits à la consommation en <strong>un seul prêt</strong>. La mensualité baisse en général parce que la durée s'allonge : nous vous montrons toujours le coût total, pour décider en connaissance de cause.</p><p>Nous accompagnons nos clients rennais à distance, avec un conseiller dédié du premier appel à la signature.</p>",
+  cas=[("Jeunes propriétaires","Réunir prêt immobilier et crédits à la consommation."),("Naissance, travaux, voiture","Intégrer les nouveaux besoins sans multiplier les crédits."),("Locataire","Regroupement sans garantie des crédits à la consommation."),("Séparation","Racheter la part de l'autre et réunir les crédits.")],
+  faq_local=[("Pourquoi un courtier de Lorient pour Rennes ?","Le regroupement de crédits se monte très bien à distance, et nos spécialistes en traitent toute l'année. Vous avez un seul interlocuteur, joignable directement, et la signature se fait en ligne ou chez un notaire rennais."),
+             ("Mon prêt immobilier est récent, peut-on le regrouper ?","Oui, mais il faut vérifier les indemnités de remboursement anticipé et les frais de garantie. Nous les intégrons dans le calcul pour savoir si l'opération reste intéressante.")],
+  communes="Rennes, Cesson-Sévigné, Saint-Grégoire, Bruz, Chantepie, Saint-Jacques-de-la-Lande, Pacé, Betton, Thorigné-Fouillard, Vitré, Fougères, Redon."),
+]
+
+PRO_VILLES = [
+ dict(f="pret-professionnel-vannes.html", ville="Vannes", zone="Vannes et le golfe du Morbihan", local="courtier-vannes.html",
+  seo=("Prêt professionnel à Vannes · Courtier KAIRN",
+       "Prêt professionnel à Vannes et autour du golfe : création, reprise de commerce, murs, matériel, professions libérales. Dossier préparé et présenté à plusieurs banques."),
+  lead="Commerce du centre historique, activité liée au tourisme du golfe, cabinet libéral : nous préparons votre dossier de financement et le présentons aux banques qui financent votre secteur.",
+  h="Créer ou reprendre autour du golfe",
+  p="<p>À Vannes, le centre historique et le port concentrent commerces, restaurants et services, tandis que le golfe fait vivre de nombreuses activités saisonnières. Une banque n'analyse pas de la même façon une boutique à l'année et une activité qui réalise l'essentiel de son chiffre d'affaires en été.</p><p>Nous vous aidons à bâtir un <strong>prévisionnel réaliste</strong>, à présenter votre expérience et à proposer les bonnes garanties. Puis nous sollicitons plusieurs établissements, y compris ceux que vous n'auriez pas contactés seul.</p>",
+  cas=[("Reprise de commerce","Fonds de commerce dans le centre ou en périphérie."),("Activité saisonnière","Un plan de trésorerie qui tient compte de la saison."),("Professions libérales","Installation, rachat de patientèle, cabinet."),("Murs professionnels","Achat en direct ou via une SCI.")],
+  faq_local=[("Avez-vous une agence à Vannes ?","Non, notre agence est à Lorient, à moins d'une heure. Nous rencontrons nos clients vannetais à l'agence, en visio ou par téléphone, et nous pouvons échanger avec votre expert-comptable pour préparer le dossier."),
+             ("Mon activité est saisonnière, comment convaincre la banque ?","Avec un prévisionnel mois par mois et un plan de trésorerie qui montre comment l'activité couvre les échéances hors saison. Nous préparons ces éléments avec vous avant de solliciter les banques.")],
+  communes="Vannes, Séné, Saint-Avé, Theix-Noyalo, Arradon, Ploeren, Plescop, Elven, Sarzeau, Arzon, Grand-Champ, Questembert, Muzillac."),
+ dict(f="pret-professionnel-quimper.html", ville="Quimper", zone="Quimper et la Cornouaille", local="courtier-quimper.html",
+  seo=("Prêt professionnel à Quimper · Courtier KAIRN",
+       "Prêt professionnel à Quimper et en Cornouaille : création, reprise d'entreprise, artisans, commerces, locaux et matériel. Dossier argumenté, plusieurs banques sollicitées."),
+  lead="Artisans, commerçants, créateurs et repreneurs de Cornouaille : nous montons votre dossier de financement et le défendons auprès de plusieurs banques.",
+  h="Artisans, commerces et reprises en Cornouaille",
+  p="<p>Autour de Quimper, une grande partie du tissu économique est faite d'artisans, de commerces et de PME familiales. Beaucoup d'entre elles changent de mains dans les années à venir : la reprise est souvent la voie la plus sûre pour s'installer.</p><p>Nous analysons avec vous les bilans de l'entreprise reprise, le prix et le montage : fonds de commerce, parts sociales, murs. Nous préparons ensuite un dossier complet et le présentons à <strong>plusieurs établissements</strong>, avec les garanties adaptées.</p>",
+  cas=[("Reprise d'entreprise","Fonds de commerce ou parts sociales."),("Artisans","Matériel, véhicules, atelier."),("Création","Démarrage avec un prévisionnel solide."),("Locaux","Achat des murs en direct ou via une SCI.")],
+  faq_local=[("Intervenez-vous à Quimper ?","Oui. Depuis Lorient, nous accompagnons les créateurs, repreneurs et professions libérales de Quimper et de toute la Cornouaille. Les rendez-vous se font à l'agence, en visio ou par téléphone."),
+             ("Faut-il un apport pour reprendre une entreprise ?","Les banques attendent souvent un apport significatif sur une reprise. Des prêts d'honneur ou un crédit vendeur peuvent compléter. Nous regardons avec vous le montage le plus réaliste.")],
+  communes="Quimper, Ergué-Gabéric, Briec, Fouesnant, Bénodet, Concarneau, Rosporden, Douarnenez, Pont-l'Abbé, Châteaulin, Quimperlé."),
+ dict(f="pret-professionnel-brest.html", ville="Brest", zone="Brest et le Finistère nord", local="courtier-brest.html",
+  seo=("Prêt professionnel à Brest · Courtier KAIRN",
+       "Prêt professionnel à Brest et dans le Finistère nord : création, reprise, professions libérales et de santé, murs, matériel. Dossier préparé et présenté à plusieurs banques."),
+  lead="Professions de santé, activités maritimes, commerces, créateurs : nous préparons votre financement professionnel et le présentons aux banques qui connaissent votre métier.",
+  h="Santé, maritime, commerce : chaque secteur a ses codes",
+  p="<p>Brest réunit un grand pôle hospitalier et universitaire, des activités maritimes et de recherche, et un commerce de centre-ville très présent. Chaque secteur a ses codes : une installation de médecin ne se présente pas comme une reprise de restaurant ou l'achat de matériel pour une entreprise du port.</p><p>Nous préparons un dossier adapté à votre activité, avec le prévisionnel, les garanties et les bons interlocuteurs bancaires. Pour nos clients brestois, tout se fait à distance, en lien avec votre expert-comptable.</p>",
+  cas=[("Professions de santé","Installation, rachat de patientèle, matériel."),("Commerce","Reprise de fonds, travaux, stock."),("Activités maritimes","Matériel, atelier, développement."),("Murs professionnels","Achat en direct ou via une SCI.")],
+  faq_local=[("Tout peut-il se faire à distance depuis Brest ?","Oui. Nous échangeons par téléphone et en visio, les documents se déposent dans un espace client sécurisé et nous travaillons directement avec votre expert-comptable."),
+             ("Financez-vous l'installation des professions de santé ?","Oui : installation en libéral, rachat de patientèle, achat ou aménagement d'un cabinet, matériel médical ou paramédical. Les banques connaissent bien ces métiers, à condition que le dossier soit complet.")],
+  communes="Brest, Guipavas, Le Relecq-Kerhuon, Plougastel-Daoulas, Gouesnou, Plouzané, Saint-Renan, Landerneau, Lesneven, Morlaix, Crozon."),
+ dict(f="pret-professionnel-rennes.html", ville="Rennes", zone="Rennes et l'Ille-et-Vilaine", local="courtier-rennes.html",
+  seo=("Prêt professionnel à Rennes · Courtier KAIRN",
+       "Prêt professionnel à Rennes : création, reprise d'entreprise, professions libérales, achat de murs via une SCI, matériel. Dossier préparé et présenté à plusieurs banques."),
+  lead="Créateurs, repreneurs, professions libérales de la métropole rennaise : nous construisons votre dossier de financement et mettons plusieurs banques en concurrence.",
+  h="Une métropole d'entrepreneurs",
+  p="<p>Rennes compte beaucoup de créateurs d'entreprise, de professions libérales et de sociétés de services. Les projets vont de l'ouverture d'un cabinet à la reprise d'une PME, en passant par l'achat de bureaux via une SCI.</p><p>Nous vous aidons à structurer le projet : apport, prévisionnel, garanties, montage entre la société d'exploitation et la SCI. Puis nous présentons le dossier à <strong>plusieurs établissements</strong> pour obtenir les meilleures conditions.</p>",
+  cas=[("Création","Démarrage, avec un prévisionnel défendable."),("Reprise","Parts sociales ou fonds de commerce."),("Professions libérales","Cabinet, patientèle, clientèle."),("Bureaux et locaux","Achat via une SCI, loué à votre société.")],
+  faq_local=[("Pourquoi un courtier de Lorient pour Rennes ?","Le financement professionnel se monte très bien à distance. Vous gardez un seul interlocuteur, qui échange avec votre expert-comptable et présente votre dossier à plusieurs banques."),
+             ("Faut-il acheter ses bureaux en direct ou via une SCI ?","Cela dépend de votre fiscalité, de votre projet patrimonial et de la transmission envisagée. La SCI est souvent retenue : elle achète les murs et les loue à votre société. Nous voyons le montage avec votre expert-comptable.")],
+  communes="Rennes, Cesson-Sévigné, Saint-Grégoire, Bruz, Chantepie, Saint-Jacques-de-la-Lande, Pacé, Betton, Vitré, Fougères, Saint-Malo, Redon."),
+]
+
+# Liens internes : depuis chaque page locale « courtier-<ville> » vers les pages métier de la ville
+SERVICES_VILLE = {}
+for _v in RAC_VILLES: SERVICES_VILLE.setdefault(_v["local"],[]).append((_v["f"],"Regroupement de crédits à "+_v["ville"]))
+for _v in PRO_VILLES: SERVICES_VILLE.setdefault(_v["local"],[]).append((_v["f"],"Prêt professionnel à "+_v["ville"]))
+
+def villes_chips(liste, exclude=None):
+    return "".join(f'<a class="chip" href="{v["f"]}">{v["ville"]}</a>' for v in liste if v["f"]!=exclude)
+
+def metier_ville_schema(v, faqs, service, parent, parent_nom):
+    import json as _j, re as _r
+    url="https://kairn-finance.com/"+v["f"]
+    d={"@context":"https://schema.org","@graph":[
+      {"@type":"Service","@id":url+"#service","name":service+" à "+v["ville"],"serviceType":"Courtage en "+service.lower(),"url":url,
+       "provider":{"@id":"https://kairn-finance.com/#kairn"},
+       "areaServed":[c.strip().rstrip(".") for c in v["communes"].split(",")][:12]},
+      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://kairn-finance.com/"},{"@type":"ListItem","position":2,"name":parent_nom,"item":"https://kairn-finance.com/"+parent},{"@type":"ListItem","position":3,"name":v["ville"],"item":url}]},
+      {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":_r.sub("<[^>]+>","",q),"acceptedAnswer":{"@type":"Answer","text":_r.sub("<[^>]+>","",a)}} for q,a in faqs]}]}
+    return '<script type="application/ld+json">'+_j.dumps(d,ensure_ascii=False)+'</script>'
+
+def _metier_ville_page(v, liste, service, parent, parent_nom, sim_html, sim_titre, methode_h, methode_p, guide, guide_lien, specialistes, faqs_fin, autres_h, warning):
+    faqs=[*v["faq_local"], *faqs_fin]
+    body = page_hero(f'<a href="{parent}">{parent_nom}</a> / {v["ville"]}', f'{service} · {v["ville"]}', f"{service} <span class='u'>à {v['ville']}</span>", v["lead"]) + f'''
+<section class="section"><div class="wrap split">
+<div class="prose"><span class="eyebrow">{v["zone"]}</span><h2 style="color:var(--text)">{v["h"]}</h2>{v["p"]}</div>
+<div class="panel">{ticks(v["cas"])}</div></div></section>
+<section class="section white"><div class="wrap">
+<div class="section-head"><span class="eyebrow">Simulateur</span><h2>{sim_titre}</h2></div>{sim_html}</div></section>
+<section class="section"><div class="wrap split">
+<div class="section-head"><span class="eyebrow">Notre méthode</span><h2>{methode_h}</h2><p class="lead">{methode_p}</p><p style="margin-top:12px">{specialistes}</p>
+<div><a class="btn btn-outline" href="{guide_lien}">{guide} {I["arrow"]}</a></div></div>
+<div class="panel"><h3 style="font-size:1rem;letter-spacing:.06em">Secteur couvert</h3><p style="margin-top:10px;color:var(--muted)">{v["communes"]}</p>
+<h3 style="font-size:1rem;letter-spacing:.06em;margin-top:22px">{autres_h}</h3><div class="chips" style="margin-top:10px">{villes_chips(liste, v["f"])}</div>
+<h3 style="font-size:1rem;letter-spacing:.06em;margin-top:22px">À {v["ville"]}, aussi</h3><div class="chips" style="margin-top:10px"><a class="chip" href="{v["local"]}">Courtier immobilier</a>{"".join(f'<a class="chip" href="{f}">{t.split(" à ")[0]}</a>' for f,t in SERVICES_VILLE.get(v["local"],[]) if f!=v["f"])}</div></div>
+</div></section>
+<section class="section white"><div class="wrap split"><div class="section-head"><span class="eyebrow">Questions fréquentes</span><h2>Vos questions à {v["ville"]}</h2></div>{faq(faqs)}</div></section>
+{warning}{cta_band(f"Un projet de {service.lower()} à {v['ville']} ?")}'''
+    page(v["f"], v["seo"][0], v["seo"][1], body, active=parent, extra_head=metier_ville_schema(v, faqs, service, parent, parent_nom))
+
+for _v in RAC_VILLES:
+    EN_BREF[_v["f"]]=f"KAIRN, courtier en regroupement de crédits basé à Lorient, accompagne les ménages à {_v['ville']} et aux alentours : bilan des crédits, scénarios chiffrés avec ou sans garantie, dossier présenté aux établissements spécialisés. Étude gratuite, honoraires dus seulement si le regroupement est obtenu."
+for _v in PRO_VILLES:
+    EN_BREF[_v["f"]]=f"KAIRN, courtier en prêt professionnel basé à Lorient, finance les créateurs, repreneurs et professions libérales à {_v['ville']} et aux alentours : prévisionnel, garanties, dossier présenté à plusieurs banques."
+
+_RAC_FIN=[("Le regroupement de crédits coûte-t-il plus cher ?","Il baisse la mensualité en allongeant en général la durée, ce qui peut augmenter le coût total. Nous vous présentons toujours les deux chiffres, mensualité et coût total, pour décider en connaissance de cause."),
+          ("Faut-il changer de banque ?","Non, vous gardez votre compte courant. Seuls les crédits sont remboursés et remplacés par le nouveau prêt."),
+          ("Quels sont vos honoraires ?","L'étude est gratuite. Nos honoraires ne sont dus qu'une fois le regroupement obtenu, et ils sont annoncés dès le départ. Aucun versement ne peut être exigé avant.")]
+_PRO_FIN=[("Combien de temps pour obtenir un accord ?","Comptez généralement 3 à 6 semaines selon la taille du projet et la qualité du prévisionnel. Un dossier complet dès le départ réduit nettement ce délai."),
+          ("Quels sont vos honoraires ?","Le premier échange est gratuit. Nos honoraires sont annoncés dès le départ et ne sont dus qu'une fois le financement obtenu.")]
+_WARN='<section class="section" style="padding-block:0 8px"><div class="wrap"><p class="warning">Un crédit vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager.</p></div></section>\n'
+
+for v in RAC_VILLES:
+    _metier_ville_page(v, RAC_VILLES, "Regroupement de crédits", "rachat-de-credits.html", "Regroupement de crédits",
+        sim_rachat("r"+v["f"][21:25]), "Votre mensualité avant et après",
+        "Plusieurs scénarios, avant toute décision",
+        "Bilan de vos crédits et de votre budget, scénarios chiffrés côte à côte (mensualité, durée, coût total, frais), puis dossier présenté aux établissements qui correspondent à votre profil.",
+        "Lire notre guide du regroupement de crédits", "guide-regroupement-credits.html",
+        'Vos dossiers sont suivis par <a href="conseiller-laetitia-bernard.html">Laëtitia Bernard</a> et <a href="conseiller-tifenn-le-bouedec.html">Tifenn Le Bouëdec</a>, nos spécialistes du regroupement de crédits.',
+        _RAC_FIN, "Ailleurs en Bretagne", _WARN)
+
+for v in PRO_VILLES:
+    _metier_ville_page(v, PRO_VILLES, "Prêt professionnel", "pret-professionnel.html", "Prêt professionnel",
+        sim_pro("p"+v["f"][19:23]), "Estimez votre mensualité",
+        "Un dossier argumenté, plusieurs banques",
+        "Analyse du projet, prévisionnel et garanties préparés avec vous et votre expert-comptable, puis présentation du dossier à plusieurs établissements et négociation des conditions.",
+        "Lire notre guide du prêt de création d'entreprise", "guide-pret-creation-entreprise.html",
+        'Vos dossiers sont suivis par <a href="conseiller-valerie-le-barber.html">Valérie Le Barber</a> et <a href="conseiller-laetitia-leven.html">Laëtitia Leven</a>, nos expertes en prêt professionnel.',
+        _PRO_FIN, "Ailleurs en Bretagne", "")
+
+def villes_section(fname):
+    liste={"rachat-de-credits.html":(RAC_VILLES,"Regroupement de crédits"),"pret-professionnel.html":(PRO_VILLES,"Prêt professionnel")}.get(fname)
+    if not liste: return ""
+    l,nom=liste
+    return f'<section class="section white" id="villes"><div class="wrap"><div class="section-head"><span class="eyebrow">Près de chez vous</span><h2>{nom} en Bretagne</h2><p class="lead">Notre agence est à Lorient. Nous accompagnons aussi, sur place ou à distance :</p></div><div class="chips">{"".join(f"<a class=\'chip\' href=\'{v["f"]}\'>{nom} à {v["ville"]}</a>" for v in l)}</div></div></section>\n'
+
+def services_chips(zone_f):
+    s=SERVICES_VILLE.get(zone_f)
+    if not s: return ""
+    return '<h3 style="font-size:1rem;letter-spacing:.06em;margin-top:22px">Nos autres métiers ici</h3><div class="chips" style="margin-top:10px">'+"".join(f'<a class="chip" href="{f}">{t}</a>' for f,t in s)+'</div>'

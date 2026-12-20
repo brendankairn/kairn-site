@@ -123,7 +123,7 @@ def metier(fname, crumb, eyebrow, title, lead, seo, intro_h, intro_p, situations
 <div class="prose"><span class="eyebrow">{eyebrow}</span><h2 style="color:var(--text)">{intro_h}</h2>{intro_p}</div>
 <div class="panel">{ticks(situations)}</div></div></section>
 <section class="section white"><div class="wrap"><div class="section-head"><span class="eyebrow">Simulateur</span><h2>{sim_title}</h2></div>{sim_html}</div></section>
-{extra}{avis_metier(fname)}{guides_metier(fname)}
+{extra}{villes_section(fname)}{avis_metier(fname)}{guides_metier(fname)}
 <section class="section"><div class="wrap split"><div class="section-head"><span class="eyebrow">Questions fréquentes</span><h2>Vos questions</h2></div>{faq(faqs)}</div></section>
 {cta_band()}'''
     page(fname, seo[0], seo[1], body, extra_head=faq_schema(faqs))

@@ -167,7 +167,7 @@ construction_body = page_hero('<a href="credit-immobilier.html">Crédit immobili
 <div class="step-card"><div class="n">4</div><h3>Acte et chantier</h3><ul><li>Versement du terrain chez le notaire</li><li>Suivi des appels de fonds jusqu'à la réception</li></ul></div>
 </div></div></section>
 <section class="section"><div class="wrap"><div class="section-head"><span class="eyebrow">Simulateur</span><h2>Combien pouvez-vous emprunter pour faire construire ?</h2></div>{sim_capacite("tc")}</div></section>
-{avis_metier("credit-immobilier.html")}
+{villes_section("pret-terrain-construction.html")}{avis_metier("credit-immobilier.html")}
 <section class="section white"><div class="wrap"><div class="section-head"><span class="eyebrow">Pour aller plus loin</span><h2>Nos guides pour faire construire</h2></div><div class="cards">
 <a class="card" href="guide-budget-terrain-construction.html"><span class="tag">Guide</span><h3>Terrain + construction : comment calculer votre budget total</h3><span class="more">Lire le guide {I["arrow"]}</span></a>
 <a class="card" href="guide-deblocage-fonds-construction.html"><span class="tag">Guide</span><h3>Prêt construction : comment les fonds sont débloqués pendant le chantier</h3><span class="more">Lire le guide {I["arrow"]}</span></a>

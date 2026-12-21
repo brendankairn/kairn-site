@@ -159,10 +159,54 @@ PRO_VILLES = [
   communes="Rennes, Cesson-Sévigné, Saint-Grégoire, Bruz, Chantepie, Saint-Jacques-de-la-Lande, Pacé, Betton, Vitré, Fougères, Saint-Malo, Redon."),
 ]
 
+CONS_VILLES = [
+ dict(f="faire-construire-lorient.html", ville="Lorient", zone="Le pays de Lorient", local="courtier-lorient.html",
+  seo=("Faire construire à Lorient : prêt terrain + maison · KAIRN",
+       "Acheter un terrain et faire construire dans le pays de Lorient : budget complet, PTZ, prêt débloqué au fil du chantier. Courtier lorientais, étude gratuite sous 24 h."),
+  lead="Guidel, Quéven, Caudan, Plouay, Inzinzac-Lochrist : vous avez repéré un terrain dans le pays de Lorient ? Nous chiffrons le budget complet et négocions un prêt adapté au chantier.",
+  h="Un terrain dans le pays de Lorient, un budget à bâtir",
+  p="<p>Autour de Lorient, les terrains à bâtir se trouvent surtout en lotissement dans les communes de la deuxième couronne, et plus rarement en diffus près du littoral, où les règles d'urbanisme sont plus strictes. Le prix du terrain, sa viabilisation et les contraintes du lotissement pèsent dans le budget autant que la maison elle-même.</p><p>Nous construisons avec vous un <strong>plan de financement complet</strong> : terrain, frais de notaire, maison, raccordements, taxe d'aménagement, extérieurs. Nous vérifions vos droits au PTZ, puis nous mettons les banques en concurrence sur le taux, l'assurance et le différé pendant le chantier.</p><p>Vous nous rencontrez à l'agence, au 8 mail Jeanne Villepreux-Power, ou tout se fait à distance.</p>",
+  cas=[("Terrain en lotissement","Viabilisé, avec un cahier des charges à respecter."),("Terrain en diffus","Prévoir viabilisation et études de sol."),("Primo-accédants","PTZ construction et budget sécurisé."),("Contrat de construction","Appels de fonds suivis jusqu'à la réception.")],
+  faq_local=[("Peut-on vous rencontrer à Lorient pour un projet de construction ?","Oui, à notre agence près de la gare de Lorient, sur rendez-vous. Venez avec l'annonce du terrain et, si vous l'avez, le devis du constructeur : nous chiffrons le budget complet dès le premier rendez-vous."),
+             ("Le terrain est près de la côte, qu'est-ce que ça change ?","Les règles d'urbanisme peuvent être plus strictes près du littoral. Avant de vous engager, vérifiez le certificat d'urbanisme et prévoyez une condition suspensive d'obtention du permis de construire dans le compromis.")],
+  communes="Lorient, Lanester, Ploemeur, Quéven, Guidel, Caudan, Hennebont, Inzinzac-Lochrist, Plouay, Pont-Scorff, Kervignac, Riantec, Languidic, Brandérion."),
+ dict(f="faire-construire-vannes.html", ville="Vannes", zone="Vannes et le golfe du Morbihan", local="courtier-vannes.html",
+  seo=("Faire construire à Vannes : prêt terrain + maison · KAIRN",
+       "Acheter un terrain et faire construire autour de Vannes et du golfe : budget complet, PTZ, déblocage des fonds pendant le chantier. Étude gratuite sous 24 h."),
+  lead="Elven, Grand-Champ, Plescop, Theix-Noyalo, Questembert : autour de Vannes, faire construire demande souvent d'élargir sa recherche. Nous calculons le budget complet avant que vous signiez.",
+  h="Autour du golfe, chaque terrain se négocie",
+  p="<p>Près de Vannes et du golfe, les terrains à bâtir sont recherchés et souvent chers. Beaucoup de projets se font dans les communes plus à l'intérieur des terres, où les lotissements restent plus accessibles. Le budget du terrain conditionne celui de la maison : il faut raisonner sur l'enveloppe totale.</p><p>Nous chiffrons avec vous le terrain, la maison, les frais et les extérieurs, nous calculons vos droits au PTZ et nous vous remettons une <strong>attestation de financement</strong> qui rassure le lotisseur ou le vendeur. Puis nous négocions le prêt et le différé pendant le chantier.</p>",
+  cas=[("Terrain recherché","Attestation de financement pour réserver vite."),("Communes rétro-littorales","Des lotissements plus accessibles."),("PTZ construction","Calcul des droits selon vos revenus."),("Construction sur un terrain déjà détenu","Financer la maison seule.")],
+  faq_local=[("Avez-vous une agence à Vannes ?","Non, notre agence est à Lorient, à moins d'une heure. Nous recevons nos clients vannetais à l'agence, en visio ou par téléphone, et suivons le dossier jusqu'à la signature."),
+             ("Je possède déjà le terrain, comment financer la maison ?","Le prêt ne finance alors que la construction et les frais. Le terrain déjà détenu peut renforcer votre dossier, et il peut compter pour le PTZ s'il a été acheté il y a moins de deux ans.")],
+  communes="Vannes, Saint-Avé, Plescop, Ploeren, Theix-Noyalo, Séné, Elven, Grand-Champ, Saint-Nolff, Monterblanc, Surzur, Questembert, Muzillac."),
+ dict(f="faire-construire-quimper.html", ville="Quimper", zone="Quimper et la Cornouaille", local="courtier-quimper.html",
+  seo=("Faire construire à Quimper : prêt terrain + maison · KAIRN",
+       "Acheter un terrain et faire construire à Quimper et en Cornouaille : budget complet, PTZ, prêt adapté aux appels de fonds du constructeur. Étude gratuite sous 24 h."),
+  lead="Ergué-Gabéric, Pluguffan, Briec, Plomelin, Fouesnant : vous voulez faire construire en Cornouaille ? Nous bâtissons votre plan de financement et le défendons auprès de plusieurs banques.",
+  h="Faire construire en Cornouaille",
+  p="<p>Autour de Quimper, les lotissements des communes voisines permettent souvent de faire construire une maison avec jardin à quelques minutes de la ville. Plus près de la côte, vers Fouesnant ou Bénodet, les terrains sont plus rares et les budgets plus élevés.</p><p>Nous chiffrons avec vous l'ensemble du projet, nous intégrons le PTZ si vous y avez droit, et nous négocions un prêt qui suit le calendrier du chantier : le terrain payé chez le notaire, puis la maison au fil des appels de fonds.</p>",
+  cas=[("Lotissement près de Quimper","Maison avec jardin à quelques minutes."),("Projet près de la côte","Budget et règles d'urbanisme à anticiper."),("PTZ construction","Intégré au plan de financement."),("Suivi du chantier","Appels de fonds et réception.")],
+  faq_local=[("Intervenez-vous à Quimper depuis Lorient ?","Oui. Quimper est à moins d'une heure de notre agence, et l'essentiel se fait à distance : téléphone, visio, espace client sécurisé."),
+             ("Faut-il un apport pour faire construire ?","Un apport couvre au moins les frais de notaire et de garantie dans la plupart des banques. Le PTZ peut compléter le financement. Nous regardons avec vous le montage le plus solide.")],
+  communes="Quimper, Ergué-Gabéric, Pluguffan, Briec, Plomelin, Plogonnec, Landrévarzec, Fouesnant, Bénodet, Concarneau, Rosporden, Pont-l'Abbé."),
+ dict(f="faire-construire-pontivy.html", ville="Pontivy", zone="Pontivy et le centre Bretagne", local="courtier-pontivy.html",
+  seo=("Faire construire à Pontivy : prêt terrain + maison · KAIRN",
+       "Acheter un terrain et faire construire à Pontivy, Noyal-Pontivy, Loudéac et en centre Bretagne : budget complet, PTZ, prêt adapté au chantier. Étude gratuite."),
+  lead="Pontivy, Noyal-Pontivy, Le Sourn, Cléguérec, Loudéac : en centre Bretagne, les terrains plus accessibles rendent la construction possible pour de nombreux primo-accédants.",
+  h="En centre Bretagne, la construction reste accessible",
+  p="<p>En centre Bretagne, les terrains à bâtir sont en général plus grands et plus accessibles que sur la côte. Faire construire une maison neuve y reste une vraie option pour un premier achat, souvent avec l'aide du PTZ.</p><p>Nous construisons votre budget complet, terrain, maison, frais et extérieurs, puis nous négocions le prêt et le différé pendant le chantier. Notre agence est à Lorient, dans le Morbihan, et nous connaissons les établissements qui financent le secteur.</p>",
+  cas=[("Premier achat","PTZ construction et budget sécurisé."),("Grand terrain","Viabilisation et assainissement à chiffrer."),("Contrat de construction","Prix et délais garantis."),("Différé pendant le chantier","Des mensualités allégées jusqu'à l'emménagement.")],
+  faq_local=[("Le terrain n'est pas raccordé au tout-à-l'égout, que prévoir ?","Un assainissement individuel, à chiffrer dès le départ avec une étude de sol. Nous l'intégrons au plan de financement pour éviter une mauvaise surprise en fin de chantier."),
+             ("Peut-on vous rencontrer depuis Pontivy ?","Oui, à notre agence de Lorient, ou à distance par téléphone et en visio. La signature de l'offre se fait en ligne et l'acte chez un notaire du secteur.")],
+  communes="Pontivy, Noyal-Pontivy, Le Sourn, Saint-Thuriau, Cléguérec, Kerfourn, Moustoir-Ac, Baud, Locminé, Rohan, Loudéac, Guémené-sur-Scorff."),
+]
+
 # Liens internes : depuis chaque page locale « courtier-<ville> » vers les pages métier de la ville
 SERVICES_VILLE = {}
 for _v in RAC_VILLES: SERVICES_VILLE.setdefault(_v["local"],[]).append((_v["f"],"Regroupement de crédits à "+_v["ville"]))
 for _v in PRO_VILLES: SERVICES_VILLE.setdefault(_v["local"],[]).append((_v["f"],"Prêt professionnel à "+_v["ville"]))
+for _v in CONS_VILLES: SERVICES_VILLE.setdefault(_v["local"],[]).append((_v["f"],"Faire construire à "+_v["ville"]))
 # Pages prêt hypothécaire bretonnes (contenu dans hypo_villes.py)
 for _l,_f,_n in [("courtier-lorient.html","pret-hypothecaire-lorient.html","Lorient"),("courtier-vannes.html","pret-hypothecaire-vannes.html","Vannes"),("courtier-rennes.html","pret-hypothecaire-rennes.html","Rennes"),("courtier-brest.html","pret-hypothecaire-brest.html","Brest"),("courtier-quimper.html","pret-hypothecaire-quimper.html","Quimper")]:
     SERVICES_VILLE.setdefault(_l,[]).append((_f,"Prêt hypothécaire à "+_n))
@@ -181,7 +225,7 @@ def metier_ville_schema(v, faqs, service, parent, parent_nom):
       {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":_r.sub("<[^>]+>","",q),"acceptedAnswer":{"@type":"Answer","text":_r.sub("<[^>]+>","",a)}} for q,a in faqs]}]}
     return '<script type="application/ld+json">'+_j.dumps(d,ensure_ascii=False)+'</script>'
 
-def _metier_ville_page(v, liste, service, parent, parent_nom, sim_html, sim_titre, methode_h, methode_p, guide, guide_lien, specialistes, faqs_fin, autres_h, warning):
+def _metier_ville_page(v, liste, service, parent, parent_nom, sim_html, sim_titre, methode_h, methode_p, guide, guide_lien, specialistes, faqs_fin, autres_h, warning, cta=None):
     faqs=[*v["faq_local"], *faqs_fin]
     body = page_hero(f'<a href="{parent}">{parent_nom}</a> / {v["ville"]}', f'{service} · {v["ville"]}', f"{service} <span class='u'>à {v['ville']}</span>", v["lead"]) + f'''
 <section class="section"><div class="wrap split">
@@ -197,7 +241,7 @@ def _metier_ville_page(v, liste, service, parent, parent_nom, sim_html, sim_titr
 <h3 style="font-size:1rem;letter-spacing:.06em;margin-top:22px">À {v["ville"]}, aussi</h3><div class="chips" style="margin-top:10px"><a class="chip" href="{v["local"]}">Courtier immobilier</a>{"".join(f'<a class="chip" href="{f}">{t.split(" à ")[0]}</a>' for f,t in SERVICES_VILLE.get(v["local"],[]) if f!=v["f"])}</div></div>
 </div></section>
 <section class="section white"><div class="wrap split"><div class="section-head"><span class="eyebrow">Questions fréquentes</span><h2>Vos questions à {v["ville"]}</h2></div>{faq(faqs)}</div></section>
-{warning}{cta_band(f"Un projet de {service.lower()} à {v['ville']} ?")}'''
+{warning}{cta_band(cta or f"Un projet de {service.lower()} à {v['ville']} ?")}'''
     page(v["f"], v["seo"][0], v["seo"][1], body, active=parent, extra_head=metier_ville_schema(v, faqs, service, parent, parent_nom))
 
 for _v in RAC_VILLES:
@@ -231,7 +275,7 @@ for v in PRO_VILLES:
         _PRO_FIN, "Ailleurs en Bretagne", "")
 
 def villes_section(fname):
-    liste={"rachat-de-credits.html":(RAC_VILLES,"Regroupement de crédits"),"pret-professionnel.html":(PRO_VILLES,"Prêt professionnel")}.get(fname)
+    liste={"pret-terrain-construction.html":(CONS_VILLES,"Faire construire"),"rachat-de-credits.html":(RAC_VILLES,"Regroupement de crédits"),"pret-professionnel.html":(PRO_VILLES,"Prêt professionnel")}.get(fname)
     if not liste: return ""
     l,nom=liste
     return f'<section class="section white" id="villes"><div class="wrap"><div class="section-head"><span class="eyebrow">Près de chez vous</span><h2>{nom} en Bretagne</h2><p class="lead">Notre agence est à Lorient. Nous accompagnons aussi, sur place ou à distance :</p></div><div class="chips">{"".join(f"<a class=\'chip\' href=\'{v["f"]}\'>{nom} à {v["ville"]}</a>" for v in l)}</div></div></section>\n'
@@ -240,3 +284,17 @@ def services_chips(zone_f):
     s=SERVICES_VILLE.get(zone_f)
     if not s: return ""
     return '<h3 style="font-size:1rem;letter-spacing:.06em;margin-top:22px">Nos autres métiers ici</h3><div class="chips" style="margin-top:10px">'+"".join(f'<a class="chip" href="{f}">{t}</a>' for f,t in s)+'</div>'
+
+
+_CONS_FIN=[("Le PTZ est-il possible pour faire construire ?","Oui. Depuis avril 2025, le prêt à taux zéro finance la construction d'une maison neuve partout en France, terrain compris s'il est acheté avec la construction, sous conditions de revenus et si vous n'avez pas été propriétaire de votre résidence principale ces deux dernières années."),
+           ("Quels sont vos honoraires ?","L'étude est gratuite. Nos honoraires ne sont dus qu'une fois votre financement obtenu, et ils sont annoncés dès le départ. Aucun versement ne peut être exigé avant.")]
+for _v in CONS_VILLES:
+    EN_BREF[_v["f"]]=f"KAIRN, courtier en crédit immobilier basé à Lorient, finance les projets terrain + construction à {_v['ville']} et aux alentours : budget complet, PTZ, prêt débloqué au fil du chantier, plus de 20 banques mises en concurrence."
+for v in CONS_VILLES:
+    _metier_ville_page(v, CONS_VILLES, "Faire construire", "pret-terrain-construction.html", "Terrain + construction",
+        sim_capacite("c"+v["f"][17:-5].replace("-","")), "Combien pouvez-vous emprunter pour faire construire ?",
+        "Du terrain aux clés, un seul interlocuteur",
+        "Budget complet et droit au PTZ, attestation de financement, banques mises en concurrence sur le taux, l'assurance et le différé, puis suivi des appels de fonds jusqu'à la réception.",
+        "Lire notre guide des étapes du financement", "guide-etapes-financement-construction.html",
+        'Vos projets de construction sont suivis par nos experts en prêt immobilier, dont <a href="conseiller-maxime-hellec-duval.html">Maxime Hellec-Duval</a> et <a href="conseiller-solen-rojouant.html">Solen Rojouant</a>.',
+        _CONS_FIN, "Ailleurs en Bretagne", "", cta=f"Un terrain en vue à {v['ville']} ?")

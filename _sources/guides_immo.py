@@ -128,6 +128,63 @@ dict(
         ("Faut-il des devis signés ?","Des devis détaillés suffisent en général pour la demande de prêt. La banque débloque ensuite les fonds sur factures."),
         ("Les travaux que je fais moi-même sont-ils finançables ?","En général seulement l'achat des matériaux, sur factures. Les banques préfèrent des travaux réalisés par des professionnels.")]
 ),
+dict(
+  f="guide-garantie-hypothecaire.html",
+  date="2026-12-21",
+  court="Garantie hypothécaire",
+  tag="Prêt hypothécaire",
+  auteur=AUTEUR_BRENDAN,
+  seo=("Garantie hypothécaire : définition, montant et durée | KAIRN",
+       "Garantie hypothécaire : comment elle fonctionne, combien la banque prête sur la valeur du bien, combien de temps elle dure, comment la lever en cas de vente. Le guide KAIRN."),
+  h1="Garantie hypothécaire : comment elle fonctionne",
+  chapo="La garantie hypothécaire permet à la banque de s'appuyer sur la valeur d'un bien immobilier plutôt que sur les seuls revenus. C'est elle qui rend possible le prêt hypothécaire. Voici ce qu'elle implique, du jour de la signature à la revente du bien.",
+  minutes=6,
+  points=[("Un droit sur le bien","Le bien garantit le remboursement du prêt."),
+          ("Vous restez propriétaire","Vous l'habitez, le louez ou le vendez."),
+          ("Une fin automatique","Un an après la dernière échéance.")],
+  body='''
+<h2 id="definition">Qu'est-ce qu'une garantie hypothécaire ?</h2>
+<p>Une garantie hypothécaire donne à la banque un <strong>droit sur un bien immobilier</strong> pour garantir le remboursement d'un prêt. Si les échéances ne sont plus payées, elle peut, au terme d'une procédure judiciaire, faire vendre le bien et se rembourser en priorité sur le prix. Ce droit suit le bien, même s'il change de propriétaire.</p>
+<p>Tant que le prêt est remboursé normalement, rien ne change pour vous : vous restez <strong>propriétaire</strong>, vous pouvez habiter le bien, le louer, y faire des travaux ou le vendre.</p>
+
+<h2 id="formes">Les deux formes de garantie hypothécaire</h2>
+<div class="table-scroll"><table class="compare">
+<thead><tr><th scope="col">Garantie</th><th scope="col">Pour quoi</th><th scope="col">Coût</th></tr></thead>
+<tbody>
+<tr><th scope="row">Hypothèque conventionnelle</th><td data-label="Pour quoi">Tout prêt : achat, travaux, trésorerie, regroupement, prêt hypothécaire sur un bien déjà détenu</td><td data-label="Coût">Acte notarié, taxes et émoluments proportionnels au montant garanti</td></tr>
+<tr><th scope="row">Hypothèque légale du prêteur de deniers (ex-PPD)</th><td data-label="Pour quoi">Seulement la part du prêt qui finance l'achat d'un bien existant ou d'un terrain</td><td data-label="Coût">En général moins coûteuse que l'hypothèque conventionnelle</td></tr>
+</tbody></table></div>
+<p>Pour un <a href="pret-hypothecaire.html">prêt hypothécaire</a>, c'est-à-dire un prêt obtenu grâce à un bien que vous possédez déjà, c'est l'hypothèque conventionnelle qui s'applique. Le détail des frais est dans notre guide <a href="guide-cout-hypotheque-frais.html">Combien coûte une hypothèque ?</a></p>
+
+<h2 id="montant">Combien peut-on emprunter avec une garantie hypothécaire ?</h2>
+<p>La banque ne prête pas la totalité de la valeur du bien. Elle retient une <strong>quotité</strong>, en général jusqu'à 70 % de la valeur, selon la nature du bien et sa localisation. Elle en déduit les crédits qui pèsent déjà dessus.</p>
+<p>Exemple simplifié : une maison estimée 400 000 € sans crédit en cours peut garantir un prêt d'environ 280 000 € au maximum. Si 100 000 € restent dus sur un ancien prêt, la marge tombe autour de 180 000 €. Le montant accordé dépend aussi de votre capacité de remboursement : la garantie ne remplace pas une mensualité soutenable.</p>
+
+<h2 id="biens">Quels biens peuvent servir de garantie ?</h2>
+<ul class="guide-list">
+<li><b>La résidence principale.</b> Le cas le plus courant.</li>
+<li><b>Une résidence secondaire ou un bien locatif.</b> Souvent utilisés par les investisseurs et les héritiers.</li>
+<li><b>Plusieurs biens à la fois.</b> Pour un montant important, deux biens peuvent être apportés ensemble.</li>
+<li><b>Des biens détenus en SCI.</b> La SCI peut consentir la garantie, avec l'accord prévu par ses statuts.</li>
+</ul>
+<p>Un bien déjà hypothéqué peut parfois recevoir une seconde garantie, après la première. La banque regarde alors ce qui reste disponible sur la valeur.</p>
+
+<h2 id="duree">Combien de temps dure la garantie ?</h2>
+<p>L'inscription court jusqu'à <strong>un an après la dernière échéance</strong> prévue du prêt. Si vous remboursez jusqu'au bout, elle s'éteint d'elle-même, sans démarche ni frais.</p>
+
+<h2 id="mainlevee">Vendre le bien ou rembourser plus tôt : la mainlevée</h2>
+<p>Si vous vendez le bien ou remboursez le prêt avant son terme, le notaire rembourse la banque sur le prix de vente puis fait procéder à la <strong>mainlevée</strong>, l'acte qui supprime l'inscription. Elle a un coût, à prévoir si une vente est probable pendant la durée du prêt.</p>
+
+<h2 id="notre-role">Notre rôle</h2>
+<p>Nous estimons avec vous ce que votre bien peut garantir, nous choisissons le bien à apporter si vous en avez plusieurs, et nous présentons le dossier aux établissements qui pratiquent ce type de financement. Le coût complet, frais de garantie compris, est chiffré avant toute décision.</p>
+''',
+  sim="sim_hypo", sim_titre="Estimez ce que votre bien peut garantir",
+  lien=("pret-hypothecaire.html","Notre service prêt hypothécaire"),
+  faqs=[("Une garantie hypothécaire, est-ce la même chose qu'un prêt hypothécaire ?","Pas tout à fait. La garantie hypothécaire est la sûreté inscrite sur le bien. Le prêt hypothécaire est le financement accordé grâce à cette garantie, souvent sur un bien que vous possédez déjà."),
+        ("Peut-on vendre un bien sous garantie hypothécaire ?","Oui. Le notaire rembourse la banque sur le prix de vente, fait lever la garantie et vous verse le solde."),
+        ("La banque peut-elle saisir le bien facilement ?","Non. Elle ne peut agir qu'en cas d'impayés et au terme d'une procédure judiciaire. C'est pourquoi nous vérifions que la mensualité reste supportable avant de monter le dossier."),
+        ("Faut-il une garantie hypothécaire pour un crédit immobilier classique ?","Pas forcément : beaucoup de banques acceptent une caution d'un organisme spécialisé. Voir notre guide <a href='guide-garantie-pret-hypotheque-caution.html'>Hypothèque ou caution</a>.")]
+),
 ]
 
 for _g in GUIDES_IMMO:

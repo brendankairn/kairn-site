@@ -62,14 +62,45 @@ HYPO_VILLES = [
   p="<p>Le prêt hypothécaire s'adresse à tous les propriétaires qui ont besoin de financement et dont le bien a de la valeur : travaux, rachat de soulte, trésorerie, regroupement de crédits ou nouvel achat. La banque s'appuie sur la valeur du bien, en général jusqu'à 70 %.</p><p>Nous estimons avec vous le montant mobilisable, préparons le dossier et le présentons aux banques qui maîtrisent ce type de financement. Votre notaire reste celui de votre choix.</p>",
   cas=[("Travaux","Rénover, agrandir, adapter son logement."),("Rachat de soulte","Garder le bien après une séparation."),("Trésorerie","Un besoin personnel ou professionnel."),("Regroupement avec garantie","Une seule mensualité, de meilleures conditions.")],
   communes="Strasbourg, Schiltigheim, Illkirch-Graffenstaden, Lingolsheim, Bischheim, Haguenau, Sélestat, Colmar, Mulhouse."),
+ dict(f="pret-hypothecaire-lorient.html", ville="Lorient", zone="Lorient et le Morbihan",
+  lead="Propriétaire à Lorient ou dans le Morbihan ? Le prêt hypothécaire est notre spécialité : votre bien peut financer vos projets sans avoir à le vendre, avec un expert que vous rencontrez à l'agence.",
+  h="Notre spécialité, à deux pas de chez vous",
+  p="<p>Notre agence est à Lorient, et le prêt hypothécaire est l'une de nos spécialités. Héritiers qui doivent régler des droits de succession, investisseurs qui veulent dégager des liquidités, propriétaires qui financent des travaux ou un projet professionnel : la valeur de votre patrimoine immobilier devient un levier de financement.</p><p>Nous estimons avec vous ce que votre bien peut garantir, nous comparons les solutions, puis nous présentons le dossier aux établissements spécialisés. Vous nous rencontrez au 8 mail Jeanne Villepreux-Power, ou tout se fait à distance.</p>",
+  cas=[("Succession","Régler les droits ou racheter la part des cohéritiers."),("Investisseurs","Dégager des liquidités sur un bien détenu."),("Profils patrimoniaux","Cadres, salariés, chefs d'entreprise, professions libérales."),("Prêt viager hypothécaire","Pour les seniors : des liquidités sans mensualités.")],
+  communes="Lorient, Lanester, Ploemeur, Larmor-Plage, Quéven, Hennebont, Guidel, Caudan, Port-Louis, Quimperlé, et tout le Morbihan."),
+ dict(f="pret-hypothecaire-vannes.html", ville="Vannes", zone="Vannes et le golfe du Morbihan",
+  lead="Propriétaire à Vannes ou autour du golfe ? Votre bien, souvent bien valorisé, peut garantir un financement pour vos projets sans avoir à le vendre.",
+  h="Des patrimoines bien valorisés autour du golfe",
+  p="<p>Autour du golfe du Morbihan, beaucoup de propriétaires possèdent un bien qui a pris de la valeur : résidence principale à Vannes, maison de famille à Arradon, résidence secondaire sur la presqu'île de Rhuys. Le prêt hypothécaire permet d'en mobiliser une partie, pour un projet, une succession ou un besoin de trésorerie.</p><p>Notre agence de Lorient est à moins d'une heure. Nous estimons le bien, comparons les solutions et suivons le dossier jusqu'à la signature chez votre notaire.</p>",
+  cas=[("Maison de famille","Racheter la part des cohéritiers et garder le bien."),("Résidence secondaire","S'appuyer sur un second bien pour financer un projet."),("Trésorerie","Un besoin personnel ou professionnel."),("Prêt viager hypothécaire","Pour les seniors : des liquidités sans mensualités.")],
+  communes="Vannes, Séné, Saint-Avé, Theix-Noyalo, Arradon, Ploeren, Baden, Larmor-Baden, Sarzeau, Arzon, Auray, et tout le golfe du Morbihan."),
+ dict(f="pret-hypothecaire-rennes.html", ville="Rennes", zone="Rennes et l'Ille-et-Vilaine",
+  lead="Propriétaire à Rennes ou en Ille-et-Vilaine ? Le prêt hypothécaire transforme une partie de la valeur de votre bien en financement, sans vente.",
+  h="Mobiliser son patrimoine dans la métropole rennaise",
+  p="<p>À Rennes, de nombreux propriétaires bailleurs et chefs d'entreprise détiennent des biens dont la valeur dépasse largement ce qui reste à rembourser. Le prêt hypothécaire permet de s'appuyer sur ce patrimoine pour financer un nouvel investissement, des travaux ou un besoin professionnel.</p><p>Nous montons le dossier à distance : estimation, étude de faisabilité, mise en concurrence des établissements spécialisés, puis signature chez le notaire de votre choix.</p>",
+  cas=[("Nouvel investissement","S'appuyer sur un bien pour en acheter un autre."),("Trésorerie professionnelle","Financer son activité avec son patrimoine."),("Rachat de soulte","Garder le bien après une séparation."),("Travaux","Rénover un bien locatif ou sa résidence.")],
+  communes="Rennes, Cesson-Sévigné, Saint-Grégoire, Bruz, Chantepie, Betton, Pacé, Vitré, Fougères, Saint-Malo, et toute l'Ille-et-Vilaine."),
+ dict(f="pret-hypothecaire-brest.html", ville="Brest", zone="Brest et le Finistère",
+  lead="Propriétaire à Brest ou dans le Finistère ? Votre bien peut garantir un prêt pour vos projets, regrouper vos crédits ou régler une succession, sans le vendre.",
+  h="Des solutions pour chaque étape de la vie",
+  p="<p>Dans le Finistère, beaucoup de patrimoines se transmettent en famille : maisons de bord de mer, biens locatifs, terrains. Le prêt hypothécaire permet de racheter la part d'un cohéritier, de régler des droits de succession ou de financer un projet en gardant le bien. Pour les seniors, le <a href='pret-viager-hypothecaire.html'>prêt viager hypothécaire</a> apporte des liquidités sans mensualités.</p><p>Nous accompagnons nos clients brestois à distance, de l'estimation du bien à la signature chez le notaire.</p>",
+  cas=[("Succession","Racheter la part des cohéritiers."),("Regroupement avec garantie","Une seule mensualité, de meilleures conditions."),("Trésorerie","Un besoin personnel ou professionnel."),("Prêt viager hypothécaire","Pour les seniors : des liquidités sans mensualités.")],
+  communes="Brest, Guipavas, Le Relecq-Kerhuon, Plougastel-Daoulas, Plouzané, Landerneau, Morlaix, Crozon, et tout le Finistère."),
+ dict(f="pret-hypothecaire-quimper.html", ville="Quimper", zone="Quimper et la Cornouaille",
+  lead="Propriétaire à Quimper ou en Cornouaille ? Le prêt hypothécaire permet de financer un projet ou une succession en s'appuyant sur votre bien.",
+  h="Un financement adossé à votre patrimoine",
+  p="<p>En Cornouaille, entre Quimper, Concarneau, Fouesnant et le pays bigouden, beaucoup de propriétaires ont un patrimoine important et des besoins ponctuels : travaux, aide à un enfant, droits de succession, développement d'une activité. Le prêt hypothécaire permet de les financer sans vendre.</p><p>Notre agence de Lorient est à moins d'une heure. Nous estimons le bien, comparons les solutions et suivons le dossier jusqu'à la signature.</p>",
+  cas=[("Succession","Régler les droits sans vendre."),("Travaux","Rénover ou adapter son logement."),("Aide familiale","Aider un enfant à acheter."),("Activité professionnelle","Financer un projet avec son patrimoine.")],
+  communes="Quimper, Ergué-Gabéric, Fouesnant, Bénodet, Concarneau, Pont-l'Abbé, Douarnenez, Châteaulin, Quimperlé, et toute la Cornouaille."),
 ]
+
 
 
 # Questions propres à chaque ville (mécanismes généraux, aucun chiffre de marché)
 FAQ_VILLE = {
  "pret-hypothecaire-paris.html": [
   ("Peut-on financer un rachat de soulte à Paris avec un prêt hypothécaire ?","Oui. Après un divorce ou une succession, la banque finance la part due à l'autre propriétaire et prend une garantie sur le logement que vous conservez. Le notaire rédige l'acte de partage et inscrit la garantie le même jour."),
-  ("Un dirigeant aux revenus irréguliers peut-il emprunter sur son bien ?","Oui, c'est l'un des cas les plus fréquents. La banque regarde d'abord la valeur du bien et le patrimoine, puis vérifie que la mensualité reste supportable sur la durée. Nous présentons vos bilans et votre situation de façon claire pour que le dossier soit compris.")],
+  ("Un chef d'entreprise ou une profession libérale peut-il emprunter sur son bien ?","Oui, c'est l'un des cas les plus fréquents. La banque regarde d'abord la valeur du bien et le patrimoine, puis vérifie que la mensualité reste supportable sur la durée. Nous présentons vos bilans et votre situation de façon claire pour que le dossier soit compris.")],
  "pret-hypothecaire-lyon.html": [
   ("Un chef d'entreprise lyonnais peut-il garantir un prêt avec son bien personnel ?","Oui. Le prêt hypothécaire peut financer un besoin professionnel tout en étant garanti par un bien privé, résidence principale ou bien locatif. Nous vérifions avec vous la répartition des risques entre votre patrimoine et votre société avant de déposer le dossier."),
   ("Un bien locatif peut-il servir de garantie ?","Oui. Un appartement loué, même encore en partie financé, peut garantir un nouveau prêt. Le montant mobilisable dépend de sa valeur, du crédit restant dû et des loyers perçus.")],
@@ -97,6 +128,21 @@ FAQ_VILLE = {
  "pret-hypothecaire-strasbourg.html": [
   ("Le prêt hypothécaire fonctionne-t-il autrement en Alsace ?","Le principe est le même, mais l'Alsace et la Moselle ont leur propre publicité foncière : l'hypothèque est inscrite au Livre foncier et non au service de la publicité foncière. Votre notaire s'en charge, nous en tenons compte dans le calendrier."),
   ("Peut-on emprunter sans vendre pour racheter une soulte ?","Oui. La banque finance la part due à votre ex-conjoint ou à vos cohéritiers, et le bien que vous conservez sert de garantie.")],
+ "pret-hypothecaire-lorient.html": [
+  ("Peut-on vous rencontrer à Lorient pour un prêt hypothécaire ?","Oui, à notre agence du 8 mail Jeanne Villepreux-Power, sur rendez-vous. Brendan Le Roux et Laëtitia Bernard, nos spécialistes du prêt hypothécaire, suivent ces dossiers."),
+  ("Peut-on financer des droits de succession avec un prêt hypothécaire ?","Oui. La banque finance les droits ou le rachat de la part des cohéritiers, avec une garantie sur un ou plusieurs biens reçus. Notre guide sur la succession détaille le montage.")],
+ "pret-hypothecaire-vannes.html": [
+  ("Une résidence secondaire peut-elle servir de garantie ?","Oui. Une résidence secondaire ou un bien locatif peut garantir le prêt, à la place de la résidence principale ou en complément."),
+  ("Avez-vous une agence à Vannes ?","Non, notre agence est à Lorient, à moins d'une heure. Nous recevons nos clients vannetais à l'agence ou à distance, et la signature a lieu chez le notaire de votre choix.")],
+ "pret-hypothecaire-rennes.html": [
+  ("Un bien locatif peut-il garantir un prêt hypothécaire ?","Oui. Beaucoup de propriétaires bailleurs s'appuient sur un bien déjà détenu pour financer un nouvel investissement. Les loyers perçus comptent aussi dans l'analyse."),
+  ("Peut-on faire un prêt hypothécaire via une SCI ?","Oui, la SCI peut emprunter et apporter ses biens en garantie, dans les conditions prévues par ses statuts. Nous vérifions les statuts avec vous et le notaire.")],
+ "pret-hypothecaire-brest.html": [
+  ("Peut-on racheter la part d'un cohéritier avec un prêt hypothécaire ?","Oui. La banque finance la part due aux cohéritiers et prend une garantie sur le bien que vous conservez. Le notaire rédige l'acte de partage et inscrit la garantie."),
+  ("Le prêt viager hypothécaire est-il possible dans le Finistère ?","Oui, partout en France. Il s'adresse aux seniors propriétaires et ne demande aucune mensualité : le prêt est remboursé à la fin, en général lors de la succession ou de la vente du bien.")],
+ "pret-hypothecaire-quimper.html": [
+  ("Peut-on aider un enfant à acheter grâce à son bien ?","Oui. Le prêt hypothécaire peut financer une donation ou un prêt familial, en gardant votre bien. Nous vérifions avec vous que la mensualité reste confortable."),
+  ("Intervenez-vous en pays bigouden et à Douarnenez ?","Oui, sur toute la Cornouaille et partout en France. Tout se fait à distance et la signature a lieu chez un notaire proche de chez vous.")],
 }
 
 def hypo_schema(v, faqs):

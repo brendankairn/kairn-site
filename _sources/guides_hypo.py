@@ -44,6 +44,8 @@ dict(
 
 <h2 id="notre-role">Notre rôle</h2>
 <p>Les biens reçus en succession sont souvent atypiques : maison ancienne, bien occupé, part en indivision, plusieurs héritiers aux attentes différentes. Nous savons quels prêteurs acceptent ces dossiers et comment les présenter. L'étude est gratuite et les honoraires ne sont dus qu'en cas de succès.</p>
+<h2 id="quel-courtier">Quel courtier pour un prêt de succession ?</h2>
+<p>Cherchez un courtier qui monte régulièrement des prêts hypothécaires, et pas seulement des prêts immobiliers classiques : il doit consulter à la fois les banques de réseau et les établissements spécialisés, estimer tôt ce que le bien peut garantir et travailler avec le notaire chargé de la succession. Vérifiez aussi son inscription à l'ORIAS et qu'aucun versement n'est demandé avant l'obtention du prêt. Chez KAIRN, ces dossiers sont suivis par <a href="conseiller-brendan-le-roux.html">Brendan Le Roux</a> et <a href="conseiller-laetitia-bernard.html">Laëtitia Bernard</a>, depuis Lorient et partout en France. Voir aussi <a href="guide-choisir-courtier-pret-hypothecaire.html">comment choisir un courtier en prêt hypothécaire</a>.</p>
 ''',
   sim="sim_hypo", sim_titre="Estimez ce que le bien peut financer",
   lien=("pret-hypothecaire.html","Notre service prêt hypothécaire"),

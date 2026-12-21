@@ -146,7 +146,7 @@ ZONES = [
         ("Financez-vous un prêt hypothécaire ou un regroupement de crédits à Quimper ?","Oui. En plus du prêt immobilier, nous montons des <a href='pret-hypothecaire.html'>prêts hypothécaires</a>, des <a href='rachat-de-credits.html'>regroupements de crédits</a> et des <a href='pret-viager-hypothecaire.html'>prêts viagers hypothécaires</a> pour les propriétaires de toute la Cornouaille.")]),
 
  dict(f="courtier-rennes.html", nom="Rennes", court="Rennes",
-  seo=("Courtier en prêt immobilier à Rennes et Rennes Métropole · KAIRN",
+  seo=("Courtier immobilier à Rennes : prêt et financement · KAIRN",
        "Courtier en financement pour Rennes, Cesson-Sévigné, Saint-Grégoire, Bruz et Rennes Métropole. Prêt immobilier, professionnel, hypothécaire. Étude gratuite, suivi 100 % à distance."),
   h1="Votre courtier pour <span class='u'>Rennes</span> et sa métropole",
   lead="Rennes, Cesson-Sévigné, Saint-Grégoire, Bruz, Chantepie : un marché dynamique où il faut savoir agir vite. Nous vous accompagnons à distance, avec un conseiller dédié.",

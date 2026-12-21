@@ -78,14 +78,16 @@ def org_schema():
          "address":{"@type":"PostalAddress","streetAddress":"8 mail Jeanne Villepreux-Power","postalCode":"56100","addressLocality":"Lorient","addressRegion":"Bretagne","addressCountry":"FR"},
          "areaServed":["Lorient","Morbihan","Bretagne","France"],
          "openingHours":["Mo-Fr 09:00-12:00","Mo-Th 13:30-18:00","Fr 13:30-17:00"],
-         "identifier":["ORIAS 14003265","SIREN 800090607"],"taxID":"800090607","numberOfEmployees":{"@type":"QuantitativeValue","value":9},
+         "identifier":["ORIAS 14003265","SIREN 800090607"],"taxID":"800090607","numberOfEmployees":{"@type":"QuantitativeValue","value":9},"foundingDate":"2012","foundingLocation":{"@type":"Place","name":"Lorient"},
+         "hasCredential":{"@type":"EducationalOccupationalCredential","name":"Inscription ORIAS n° 14003265 : courtier en opérations de banque et en services de paiement (COBSP), mandataire d'intermédiaire en opérations de banque (MIOBSP), mandataire d'intermédiaire d'assurance (MIA)","credentialCategory":"Immatriculation professionnelle","recognizedBy":{"@type":"Organization","name":"ORIAS","url":"https://www.orias.fr/"}},
+         "memberOf":{"@type":"Organization","name":"ANACOFI Courtage"},
          "knowsAbout":["Prêt immobilier","Prêt professionnel","Regroupement de crédits","Prêt hypothécaire","Prêt viager hypothécaire","Vente à réméré","Assurance de prêt","Rachat de prêt immobilier"],
          "hasOfferCatalog":{"@type":"OfferCatalog","name":"Courtage en crédit","itemListElement":[
             {"@type":"Offer","itemOffered":{"@type":"Service","name":n,"url":"https://kairn-finance.com/"+u}} for n,u in [
             ("Courtage en prêt immobilier","credit-immobilier.html"),("Financement terrain + construction","pret-terrain-construction.html"),("Courtage en prêt professionnel","pret-professionnel.html"),
             ("Regroupement de crédits","rachat-de-credits.html"),("Prêt hypothécaire","pret-hypothecaire.html"),("Prêt viager hypothécaire","pret-viager-hypothecaire.html"),
             ("Assurance de prêt","assurance-emprunteur.html")]]},
-         "sameAs":["https://www.facebook.com/KairnFinance","https://www.linkedin.com/company/119024045/","https://www.instagram.com/kairn_finance/"]}
+         "sameAs":["https://www.facebook.com/KairnFinance","https://www.linkedin.com/company/119024045/","https://www.instagram.com/kairn_finance/","https://www.pappers.fr/entreprise/bmb-financement-800090607"]}
     return '<script type="application/ld+json">'+_json.dumps(d,ensure_ascii=False)+'</script>'
 
 def faq_schema(items):

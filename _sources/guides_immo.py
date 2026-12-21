@@ -185,6 +185,145 @@ dict(
         ("La banque peut-elle saisir le bien facilement ?","Non. Elle ne peut agir qu'en cas d'impayés et au terme d'une procédure judiciaire. C'est pourquoi nous vérifions que la mensualité reste supportable avant de monter le dossier."),
         ("Faut-il une garantie hypothécaire pour un crédit immobilier classique ?","Pas forcément : beaucoup de banques acceptent une caution d'un organisme spécialisé. Voir notre guide <a href='guide-garantie-pret-hypotheque-caution.html'>Hypothèque ou caution</a>.")]
 ),
+dict(
+  f="guide-choisir-courtier-lorient.html",
+  date="2026-12-21",
+  court="Choisir son courtier à Lorient",
+  tag="Prêt immobilier",
+  seo=("Quel courtier choisir à Lorient et dans le Morbihan ? | KAIRN",
+       "Prêt immobilier, regroupement de crédits, prêt professionnel : les 6 points à vérifier pour choisir un courtier à Lorient et dans le Morbihan, et les questions à lui poser."),
+  h1="Quel courtier choisir à Lorient et dans le Morbihan ?",
+  chapo="Courtier national en ligne, réseau d'agences, cabinet indépendant : autour de Lorient, le choix ne manque pas. Voici les points qui font vraiment la différence, et les questions à poser avant de signer un mandat.",
+  minutes=6,
+  points=[("L'ORIAS","L'inscription se vérifie en deux minutes."),
+          ("Les honoraires","Rien à payer avant l'obtention du prêt."),
+          ("Les avis","Nombreux, récents, avec des réponses.")],
+  body='''
+<h2 id="orias">1. Vérifier l'inscription à l'ORIAS</h2>
+<p>Un courtier en crédit doit être inscrit à l'<strong>ORIAS</strong>, le registre des intermédiaires en assurance, banque et finance, comme intermédiaire en opérations de banque (IOBSP). Le numéro figure sur son site et ses documents ; il se vérifie gratuitement sur orias.fr. Sans inscription, passez votre chemin.</p>
+
+<h2 id="honoraires">2. Comprendre comment il est payé</h2>
+<p>La loi interdit d'exiger le moindre versement d'un particulier <strong>avant l'obtention du prêt</strong>. Un mandat écrit précise la mission et le montant des honoraires. Demandez ce montant dès le premier rendez-vous et comparez-le au gain obtenu sur le taux, l'assurance et les frais.</p>
+
+<h2 id="banques">3. Savoir combien de banques il sollicite vraiment</h2>
+<p>Un courtier qui travaille avec beaucoup d'établissements a plus de chances de trouver celui qui correspond à votre profil. Demandez lesquels il va consulter pour votre dossier, et pourquoi. Pour un regroupement de crédits ou un prêt hypothécaire, vérifiez qu'il travaille aussi avec les établissements spécialisés, que les banques de réseau ne proposent pas.</p>
+
+<h2 id="local">4. Privilégier la connaissance du secteur</h2>
+<p>Un achat en centre-ville de Lorient, une maison à rénover à Lanester, une résidence secondaire à Carnac ou un terrain à bâtir à Quéven ne se présentent pas de la même façon aux banques. Un courtier qui connaît les établissements du Morbihan et leurs critères gagne du temps et des conditions.</p>
+
+<h2 id="metiers">5. Vérifier qu'il couvre votre besoin</h2>
+<p>Beaucoup de courtiers font surtout du prêt immobilier. Si votre projet est un <a href="rachat-de-credits.html">regroupement de crédits</a>, un <a href="pret-professionnel.html">prêt professionnel</a> ou un <a href="pret-hypothecaire.html">prêt hypothécaire</a>, demandez combien de dossiers de ce type il traite et qui s'en occupe.</p>
+
+<h2 id="avis">6. Lire les avis clients</h2>
+<p>Regardez la note, mais aussi le nombre d'avis, leur date et les réponses du cabinet. Des avis qui citent un conseiller par son nom et décrivent un vrai projet sont un bon signe.</p>
+
+<h2 id="tableau">Les questions à poser avant de signer</h2>
+<div class="table-scroll"><table class="compare">
+<thead><tr><th scope="col">Question</th><th scope="col">Ce que vous devez obtenir</th></tr></thead>
+<tbody>
+<tr><th scope="row">Quel est votre numéro ORIAS ?</th><td data-label="Réponse attendue">Un numéro vérifiable sur orias.fr</td></tr>
+<tr><th scope="row">Combien vais-je payer, et quand ?</th><td data-label="Réponse attendue">Un montant écrit, payable seulement après l'obtention du prêt</td></tr>
+<tr><th scope="row">Quelles banques allez-vous consulter ?</th><td data-label="Réponse attendue">Plusieurs établissements, adaptés à votre profil</td></tr>
+<tr><th scope="row">Qui suit mon dossier ?</th><td data-label="Réponse attendue">Un conseiller nommé, joignable directement</td></tr>
+<tr><th scope="row">Négociez-vous aussi l'assurance ?</th><td data-label="Réponse attendue">Oui : elle pèse souvent autant que le taux</td></tr>
+</tbody></table></div>
+
+<h2 id="kairn">Et KAIRN ?</h2>
+<p>Nous sommes un cabinet de courtage installé à Lorient depuis 2012, inscrit à l'ORIAS sous le n° 14003265. Neuf personnes, plus de 20 banques partenaires, une note de 5,0 sur 208 avis Google. Nous traitons le prêt immobilier, le terrain + construction, le regroupement de crédits, le prêt professionnel, le prêt hypothécaire et l'assurance de prêt. L'étude est gratuite et nos honoraires ne sont dus qu'une fois votre financement obtenu.</p>
+''',
+  sim="sim_capacite", sim_titre="Combien pouvez-vous emprunter ?",
+  lien=("courtier-lorient.html","Notre agence de Lorient"),
+  faqs=[("Un courtier est-il vraiment utile à Lorient ?","Souvent oui : il compare plusieurs banques, négocie aussi l'assurance et les frais, et prépare un dossier complet. Sur un marché où les biens partent vite, une attestation de financement solide aide aussi à convaincre un vendeur."),
+        ("Quand faut-il contacter un courtier ?","Avant de visiter, idéalement. Il calcule votre budget réel et vous remet une attestation de financement. Vous pouvez aussi le contacter après la signature du compromis, mais les délais sont plus courts."),
+        ("Courtier en ligne ou courtier local ?","Les deux fonctionnent à distance. Un cabinet local connaît mieux les banques du secteur et vous pouvez le rencontrer. L'essentiel reste l'ORIAS, les honoraires annoncés et le nombre de banques consultées.")]
+),
+dict(
+  f="guide-choisir-courtier-pret-hypothecaire.html",
+  date="2026-12-21",
+  court="Choisir son courtier en prêt hypothécaire",
+  tag="Prêt hypothécaire",
+  seo=("Courtier en prêt hypothécaire : comment bien le choisir | KAIRN",
+       "Prêt hypothécaire, succession, viager hypothécaire : comment choisir un courtier spécialisé, quelles questions lui poser et quels signaux doivent vous alerter."),
+  h1="Comment choisir un courtier spécialisé en prêt hypothécaire",
+  chapo="Le prêt hypothécaire n'est pas un crédit immobilier comme les autres. Peu de banques le pratiquent, et les dossiers demandent une vraie expertise. Voici comment reconnaître un courtier qui maîtrise le sujet.",
+  minutes=5,
+  points=[("Des établissements spécialisés","Souvent hors des banques de réseau."),
+          ("Une estimation réaliste","Le montant dépend de la valeur du bien."),
+          ("Un coût complet","Frais de garantie et honoraires compris.")],
+  body='''
+<h2 id="specialite">Pourquoi un courtier spécialisé</h2>
+<p>Un prêt hypothécaire s'appuie d'abord sur la valeur d'un bien que vous possédez. Beaucoup de banques de réseau le proposent peu ou seulement à leurs clients. Les solutions se trouvent souvent auprès d'<strong>établissements spécialisés</strong>, qu'un courtier généraliste ne consulte pas toujours.</p>
+
+<h2 id="criteres">Les critères qui comptent</h2>
+<ul class="guide-list">
+<li><b>L'expérience du sujet.</b> Demandez combien de prêts hypothécaires il monte par an, et pour quels profils : héritiers, investisseurs, chefs d'entreprise, seniors.</li>
+<li><b>Les établissements consultés.</b> Banques de réseau et établissements spécialisés, pour comparer les deux.</li>
+<li><b>Une estimation sérieuse.</b> Il doit vous dire tôt ce que votre bien peut garantir, en général jusqu'à 70 % de sa valeur, moins les crédits en cours, et ce que cela donne en mensualité.</li>
+<li><b>Le coût complet.</b> Intérêts, assurance, frais de garantie, frais de dossier et honoraires, présentés ensemble.</li>
+<li><b>L'ORIAS et les honoraires.</b> Inscription vérifiable sur orias.fr, et aucun versement avant l'obtention du prêt.</li>
+</ul>
+
+<h2 id="cas">Des situations qui demandent de l'expertise</h2>
+<p>Payer des <a href="guide-pret-hypothecaire-succession.html">droits de succession</a> sans vendre, racheter la part d'un cohéritier, dégager des liquidités sur un patrimoine locatif, financer un projet professionnel avec ses biens personnels, ou, pour un senior, choisir entre <a href="pret-viager-hypothecaire.html">prêt viager hypothécaire</a> et vente en viager : chacune de ces situations a ses règles et ses pièges.</p>
+
+<h2 id="alerte">Les signaux qui doivent vous alerter</h2>
+<ul class="guide-list">
+<li>Un versement demandé avant l'obtention du prêt.</li>
+<li>Un montant promis sans estimation du bien ni étude de vos revenus.</li>
+<li>Un taux annoncé seul, sans le coût total ni les frais de garantie.</li>
+</ul>
+
+<h2 id="kairn">Et KAIRN ?</h2>
+<p>Le prêt hypothécaire est l'une de nos spécialités. Les dossiers sont suivis par <a href="conseiller-brendan-le-roux.html">Brendan Le Roux</a>, dirigeant de KAIRN, et <a href="conseiller-laetitia-bernard.html">Laëtitia Bernard</a>. Nous travaillons depuis Lorient avec des clients de toute la France, à distance, jusqu'à la signature chez un notaire proche de chez eux. Voir aussi nos <a href="cas-clients-pret-hypothecaire.html">cas clients</a>.</p>
+''',
+  sim="sim_hypo", sim_titre="Estimez ce que votre bien peut financer",
+  lien=("pret-hypothecaire.html","Notre service prêt hypothécaire"),
+  faqs=[("Un courtier en prêt hypothécaire peut-il intervenir partout en France ?","Oui. Le dossier se monte à distance et la garantie est signée chez un notaire proche du bien ou de chez vous."),
+        ("Combien coûte un courtier en prêt hypothécaire ?","Les honoraires sont fixés dans un mandat écrit et ne peuvent être payés qu'après l'obtention du prêt. Demandez le montant dès le départ et intégrez-le au coût total."),
+        ("Faut-il des revenus élevés pour un prêt hypothécaire ?","La valeur du bien compte beaucoup, mais la banque vérifie toujours que la mensualité reste supportable. Un bon courtier vous le dira avant de monter le dossier.")]
+),
+dict(
+  f="guide-choisir-courtier-regroupement-credits.html",
+  date="2026-12-21",
+  court="Choisir son courtier en regroupement",
+  tag="Regroupement de crédits",
+  seo=("Regroupement de crédits : comment choisir son courtier | KAIRN",
+       "Regroupement de crédits : les points à vérifier pour choisir un courtier sérieux, les questions à poser et les signaux d'alerte, à Lorient comme partout en France."),
+  h1="Regroupement de crédits : comment choisir son courtier",
+  chapo="Le regroupement de crédits attire beaucoup d'offres, toutes plus rassurantes les unes que les autres. Pour faire le bon choix, il faut regarder au-delà de la mensualité promise.",
+  minutes=5,
+  points=[("Le coût total","Pas seulement la nouvelle mensualité."),
+          ("Plusieurs scénarios","Avec et sans garantie, plusieurs durées."),
+          ("Un avis franc","Y compris quand l'opération ne vaut pas le coup.")],
+  body='''
+<h2 id="mensualite">Regarder au-delà de la mensualité</h2>
+<p>Un regroupement baisse en général la mensualité en <strong>allongeant la durée</strong>, ce qui peut augmenter le coût total. Un courtier sérieux vous présente toujours les deux chiffres côte à côte, avec les frais : indemnités de remboursement anticipé, frais de dossier, frais de garantie, honoraires.</p>
+
+<h2 id="criteres">Les points à vérifier</h2>
+<ul class="guide-list">
+<li><b>L'inscription à l'ORIAS</b>, vérifiable sur orias.fr.</li>
+<li><b>Aucun versement avant l'obtention du prêt</b> : c'est la loi.</li>
+<li><b>Plusieurs scénarios chiffrés</b> : avec ou sans garantie sur le bien, plusieurs durées, avec ou sans trésorerie.</li>
+<li><b>Les établissements consultés</b> : le regroupement passe souvent par des établissements spécialisés.</li>
+<li><b>Un bilan complet</b> de vos crédits et de votre budget avant toute proposition.</li>
+</ul>
+
+<h2 id="alerte">Les signaux qui doivent vous alerter</h2>
+<ul class="guide-list">
+<li>Une baisse de mensualité promise avant toute étude de votre situation.</li>
+<li>Un versement demandé pour « débloquer » le dossier.</li>
+<li>Aucune information sur la durée ni sur le coût total.</li>
+</ul>
+
+<h2 id="kairn">Et KAIRN ?</h2>
+<p>Nos dossiers de regroupement sont suivis par <a href="conseiller-laetitia-bernard.html">Laëtitia Bernard</a> et <a href="conseiller-tifenn-le-bouedec.html">Tifenn Le Bouëdec</a>. Nous présentons plusieurs scénarios avant toute décision, et nous disons franchement quand l'opération ne vaut pas le coup. Agence à Lorient, accompagnement partout en France, et des pages dédiées pour <a href="regroupement-credits-lorient.html">Lorient</a>, <a href="regroupement-credits-vannes.html">Vannes</a>, <a href="regroupement-credits-quimper.html">Quimper</a> ou <a href="regroupement-credits-rennes.html">Rennes</a>.</p>
+''',
+  sim="sim_rachat", sim_titre="Simulez votre regroupement",
+  lien=("rachat-de-credits.html","Notre service regroupement de crédits"),
+  faqs=[("Faut-il passer par un courtier pour un regroupement de crédits ?","Ce n'est pas obligatoire, mais un courtier compare plusieurs établissements spécialisés et chiffre plusieurs scénarios, ce qu'une banque seule ne fait pas."),
+        ("Un courtier peut-il refuser de faire le regroupement ?","Oui, et c'est bon signe : si l'opération coûte plus qu'elle ne rapporte, il doit vous le dire."),
+        ("Combien de temps faut-il ?","Comptez en général quelques semaines entre le premier bilan et le versement des fonds, selon la rapidité à réunir les documents et la présence ou non d'une garantie.")]
+),
 ]
 
 for _g in GUIDES_IMMO:

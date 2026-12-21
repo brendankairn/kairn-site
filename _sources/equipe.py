@@ -62,7 +62,7 @@ def conseiller_url(slug): return f"conseiller-{slug}.html"
 def _conseiller_page(c):
     f = conseiller_url(c["slug"])
     av = "".join(f'<article class="review"><div class="stars" aria-label="5 étoiles sur 5">★★★★★</div><p>{t}</p><footer><b>{a}</b>{p} · Avis Google</footer></article>' for a,p,t in c["avis"][:3])
-    avis_sec = (f'<section class="section white"><div class="wrap"><div class="section-head"><span class="eyebrow">Avis clients</span><h2>Ce que disent les clients de {c["prenom"]}</h2><p class="lead">Extraits d\'avis Google laissés sur la fiche KAIRN, notée 5,0 sur 204 avis.</p></div><div class="reviews">{av}</div></div></section>') if c["avis"] else ""
+    avis_sec = (f'<section class="section white"><div class="wrap"><div class="section-head"><span class="eyebrow">Avis clients</span><h2>Ce que disent les clients de {c["prenom"]}</h2><p class="lead">Extraits d\'avis Google laissés sur la fiche KAIRN, notée 5,0 sur 208 avis.</p></div><div class="reviews">{av}</div></div></section>') if c["avis"] else ""
     met = "".join(f'<a class="card" href="{u}"><h3>{n}</h3><span class="more">Découvrir {I["arrow"]}</span></a>' for n,u in c["metiers"])
     autres = "".join(f'<li><a href="{conseiller_url(o["slug"])}">{o["nom"]}</a> · {o["titre"]}</li>' for o in CONSEILLERS if o["slug"]!=c["slug"])
     body = f'''<section class="dark page-hero">{HEXWM}<div class="wrap conseiller-hero"><div><p class="crumbs"><a href="index.html">Accueil</a> / <a href="cabinet.html">Le cabinet</a> / {c["nom"]}</p>

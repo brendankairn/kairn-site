@@ -251,7 +251,7 @@ ZONES = [
   faqs=[("Intervenez-vous dans tout le Morbihan ?","Oui, sur tout le département et au-delà. Le rendez-vous peut se faire à l'agence de Lorient, en visio ou par téléphone."),
         ("Quels sont vos honoraires ?","L'étude est gratuite. Nos honoraires ne sont dus qu'une fois votre financement obtenu, à la signature, et ils sont annoncés dès le départ. Aucun versement ne peut être exigé avant."),
         ("Êtes-vous un courtier agréé ?","Oui. KAIRN (BMB Financement) est immatriculé à l'ORIAS sous le n° 14003265, vérifiable sur orias.fr, et couvert par une assurance de responsabilité civile professionnelle."),
-        ("Comment choisir un courtier dans le Morbihan ?","Vérifiez quatre points : l'immatriculation à l'ORIAS, des honoraires dus uniquement après l'obtention du prêt, le nombre de banques réellement sollicitées et des avis clients vérifiables. KAIRN est inscrit à l'ORIAS sous le n° 14003265, travaille avec plus de 20 banques et est noté 5,0 sur 204 avis Google."),
+        ("Comment choisir un courtier dans le Morbihan ?","Vérifiez quatre points : l'immatriculation à l'ORIAS, des honoraires dus uniquement après l'obtention du prêt, le nombre de banques réellement sollicitées et des avis clients vérifiables. KAIRN est inscrit à l'ORIAS sous le n° 14003265, travaille avec plus de 20 banques et est noté 5,0 sur 208 avis Google."),
         ("Quels financements proposez-vous dans le Morbihan ?","Le <a href='credit-immobilier.html'>prêt immobilier</a>, le <a href='pret-professionnel.html'>prêt professionnel</a>, le <a href='rachat-de-credits.html'>regroupement de crédits</a>, le <a href='pret-hypothecaire.html'>prêt hypothécaire</a>, le <a href='pret-viager-hypothecaire.html'>prêt viager hypothécaire</a> pour les seniors et l'<a href='assurance-emprunteur.html'>assurance de prêt</a>."),
         ("Accompagnez-vous les dossiers complexes ?","Oui, c'est une de nos spécialités : profils patrimoniaux (cadres, salariés, chefs d'entreprise, professions libérales), prêt hypothécaire, rachat de soulte, projets refusés par une première banque. Nous construisons un dossier argumenté et le présentons aux établissements qui financent ce type de profil.")]),
 
@@ -283,7 +283,7 @@ for z in ZONES:
 <section class="section"><div class="wrap">
 <div class="section-head"><span class="eyebrow">Simulateur</span><h2>Combien pouvez-vous emprunter ?</h2></div>{sim_capacite("z"+z["f"][8:12])}</div></section>
 <section class="section white"><div class="wrap split">
-<div class="section-head"><span class="eyebrow">Avis clients</span><h2>5,0 sur 204 avis Google</h2><p class="lead">Nos clients du pays de Lorient, du Morbihan et d'ailleurs en parlent mieux que nous.</p>
+<div class="section-head"><span class="eyebrow">Avis clients</span><h2>5,0 sur 208 avis Google</h2><p class="lead">Nos clients du pays de Lorient, du Morbihan et d'ailleurs en parlent mieux que nous.</p>
 <div><a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=KAIRN+8+mail+Jeanne+Villepreux+Lorient" rel="noopener">Lire les avis {I["arrow"]}</a></div></div>
 <div class="panel"><h3 style="font-size:1rem;letter-spacing:.06em">Communes accompagnées</h3><p style="margin-top:10px;color:var(--muted)">{z["communes"]}</p>
 <h3 style="font-size:1rem;letter-spacing:.06em;margin-top:22px">Nos autres secteurs</h3><div class="chips" style="margin-top:10px">{zone_links(z["f"])}</div>{services_chips(z["f"])}</div>

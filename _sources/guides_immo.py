@@ -324,6 +324,48 @@ dict(
         ("Un courtier peut-il refuser de faire le regroupement ?","Oui, et c'est bon signe : si l'opération coûte plus qu'elle ne rapporte, il doit vous le dire."),
         ("Combien de temps faut-il ?","Comptez en général quelques semaines entre le premier bilan et le versement des fonds, selon la rapidité à réunir les documents et la présence ou non d'une garantie.")]
 ),
+dict(
+  f="guide-choisir-courtier-pret-professionnel.html",
+  date="2026-12-21",
+  court="Choisir son courtier en prêt pro",
+  tag="Prêt professionnel",
+  seo=("Quel courtier pour un prêt professionnel à Lorient ? | KAIRN",
+       "Création, reprise, murs, matériel, profession libérale : comment choisir un courtier en prêt professionnel à Lorient et dans le Morbihan, et ce qu'il doit vous apporter."),
+  h1="Quel courtier pour un prêt professionnel à Lorient ?",
+  chapo="Pour financer une création, une reprise, des locaux ou du matériel, la banque juge un projet autant qu'un dossier. Un courtier en prêt professionnel vous aide à présenter les deux. Voici comment le choisir.",
+  minutes=5,
+  points=[("Un dossier bancable","Prévisionnel, apport, garanties."),
+          ("Les bonnes banques","Chacune a ses secteurs de prédilection."),
+          ("Le prêt et l'assurance","Négociés ensemble.")],
+  body='''
+<h2 id="role">Ce qu'un courtier en prêt pro doit vous apporter</h2>
+<ul class="guide-list">
+<li><b>Un dossier que la banque comprend vite</b> : présentation du projet, prévisionnel cohérent, apport, besoins réels.</li>
+<li><b>Le bon choix d'établissements</b> : chaque banque a ses secteurs et ses tailles de projet de prédilection, surtout en région.</li>
+<li><b>Les garanties</b> : caution personnelle, nantissement, Bpifrance, société de caution mutuelle. Le courtier cherche à les limiter.</li>
+<li><b>L'assurance emprunteur</b>, souvent négligée sur un prêt pro alors qu'elle pèse sur le coût.</li>
+</ul>
+
+<h2 id="criteres">Les points à vérifier</h2>
+<ul class="guide-list">
+<li><b>L'expérience du prêt professionnel</b>, pas seulement du prêt immobilier : demandez des exemples de projets proches du vôtre (commerce, artisan, profession libérale, murs en SCI).</li>
+<li><b>La connaissance du tissu local</b> : à Lorient, les banques connaissent bien le port, la pêche, l'artisanat, le commerce de centre-ville et les professions de santé.</li>
+<li><b>L'inscription à l'ORIAS</b> et des honoraires fixés par écrit.</li>
+<li><b>Un interlocuteur nommé</b>, joignable pendant toute la durée du projet.</li>
+</ul>
+
+<h2 id="projets">Les projets que nous finançons le plus</h2>
+<p><a href="guide-pret-creation-entreprise.html">Création d'entreprise</a>, <a href="guide-pret-reprise-entreprise.html">reprise de fonds de commerce ou de société</a>, <a href="guide-achat-murs-professionnels-sci.html">achat de murs en SCI</a>, <a href="guide-pret-profession-liberale.html">installation en profession libérale</a>, matériel, véhicules et travaux.</p>
+
+<h2 id="kairn">Et KAIRN ?</h2>
+<p>Cabinet installé à Lorient depuis 2012, inscrit à l'ORIAS sous le n° 14003265, KAIRN finance des entreprises et des professions libérales dans le Morbihan, le Finistère et partout en France, avec plus de 20 banques partenaires. Nos clients en parlent : « C'est notre 3ème projet avec eux, en perso et en pro, et c'est une réussite à chaque fois » (Mathieu C., avis Google). Voir aussi nos pages <a href="pret-professionnel-vannes.html">Vannes</a>, <a href="pret-professionnel-quimper.html">Quimper</a>, <a href="pret-professionnel-brest.html">Brest</a> et <a href="pret-professionnel-rennes.html">Rennes</a>.</p>
+''',
+  sim=None, sim_titre="",
+  lien=("pret-professionnel.html","Notre service prêt professionnel"),
+  faqs=[("Faut-il un courtier pour un prêt professionnel ?","Ce n'est pas obligatoire, mais un courtier présente le projet à plusieurs banques à la fois et sait lesquelles financent votre secteur. Cela fait souvent gagner du temps et de meilleures conditions."),
+        ("Ma banque actuelle suffit-elle ?","Elle vous connaît, c'est un atout. Mais sans comparaison, impossible de savoir si ses conditions sont bonnes. Le courtier peut d'ailleurs inclure votre banque dans la consultation."),
+        ("Quels documents préparer ?","Présentation du projet, prévisionnel sur trois ans, derniers bilans si l'entreprise existe, justificatifs d'apport, devis ou compromis, et vos documents personnels.")]
+),
 ]
 
 for _g in GUIDES_IMMO:

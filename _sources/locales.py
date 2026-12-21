@@ -47,7 +47,7 @@ ZONES = [
         ("Vendre et acheter autour du golfe : comment s'organiser ?","Le prêt relais permet d'acheter avant d'avoir vendu. Nous calculons votre budget dans les deux scénarios, vendre d'abord ou acheter d'abord, avant même la mise en vente. Notre guide <a href='guide-vendre-racheter-pret-relais.html'>Vendre pour racheter</a> détaille chaque étape.")]),
 
  dict(f="courtier-auray-carnac-quiberon.html", nom="Auray, Carnac et Quiberon", court="Auray · Carnac · Quiberon",
-  seo=("Courtier en prêt immobilier à Auray, Carnac, Quiberon · KAIRN",
+  seo=("Courtier à Auray, Carnac, Quiberon : prêt immobilier · KAIRN",
        "Courtier en financement pour Auray, Carnac, La Trinité-sur-Mer, Quiberon, Plouharnel, Étel et la ria. Résidence principale, secondaire, investissement. Étude gratuite."),
   h1="Financer votre projet à <span class='u'>Auray, Carnac ou Quiberon</span>",
   lead="Entre la ria d'Étel et la baie de Quiberon, les projets mélangent résidences principales, secondaires et locations saisonnières. Chacun demande un montage différent.",
@@ -193,7 +193,7 @@ ZONES = [
   faqs=[("Est-ce intéressant de passer par un courtier pour un petit budget ?","Oui. L'assurance de prêt et les frais de dossier pèsent proportionnellement plus lourd sur un petit prêt. Les négocier fait une vraie différence."),
         ("Peut-on financer les travaux dans le même prêt ?","Oui, sur la base de devis d'artisans. Certains travaux de rénovation énergétique ouvrent aussi droit à des aides et à des prêts spécifiques."),
         ("Comment se passe le suivi à distance ?","Par téléphone, en visio et via notre espace client sécurisé pour vos documents. Votre conseiller reste le même du début à la fin."),
-        ("Le DPE d'une maison change-t-il quelque chose pour le prêt ?",'Oui : une maison mal classée peut demander des travaux pour rester louable ou se revendre facilement. Nous intégrons ces travaux au financement et vérifions les aides possibles.'),
+        ("Le DPE d'une maison change-t-il quelque chose pour le prêt ?",'Oui : une maison au mauvais DPE peut demander des travaux pour rester louable ou se revendre facilement. Nous intégrons ces travaux au financement et vérifions les aides possibles.'),
         ('Je travaille à Rennes et veux acheter à Saint-Brieuc : est-ce possible ?','Oui. La banque regarde surtout vos revenus, la stabilité de votre emploi et votre reste à vivre, frais de transport compris. Nous en tenons compte dans le calcul du budget.')]),
 
  dict(f="courtier-saint-malo.html", nom="Saint-Malo", court="Saint-Malo",
@@ -286,7 +286,7 @@ for z in ZONES:
 <div class="section-head"><span class="eyebrow">Avis clients</span><h2>5,0 sur 204 avis Google</h2><p class="lead">Nos clients du pays de Lorient, du Morbihan et d'ailleurs en parlent mieux que nous.</p>
 <div><a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=KAIRN+8+mail+Jeanne+Villepreux+Lorient" rel="noopener">Lire les avis {I["arrow"]}</a></div></div>
 <div class="panel"><h3 style="font-size:1rem;letter-spacing:.06em">Communes accompagnées</h3><p style="margin-top:10px;color:var(--muted)">{z["communes"]}</p>
-<h3 style="font-size:1rem;letter-spacing:.06em;margin-top:22px">Nos autres secteurs</h3><div class="chips" style="margin-top:10px">{zone_links(z["f"])}</div></div>
+<h3 style="font-size:1rem;letter-spacing:.06em;margin-top:22px">Nos autres secteurs</h3><div class="chips" style="margin-top:10px">{zone_links(z["f"])}</div>{services_chips(z["f"])}</div>
 </div></section>
 <section class="section"><div class="wrap split"><div class="section-head"><span class="eyebrow">Questions fréquentes</span><h2>Vos questions</h2></div>{faq(z["faqs"])}</div></section>
 {cta_band(f"Un projet à {z['nom']} ?")}'''

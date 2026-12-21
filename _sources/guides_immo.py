@@ -117,7 +117,7 @@ dict(
 <p>Le prix du bien est versé le jour de la vente chez le notaire. La part des travaux est débloquée ensuite, au fur et à mesure, sur présentation des factures. Pendant cette période, vous payez en général des intérêts sur les sommes déjà versées.</p>
 
 <h2 id="energie">Rénovation énergétique</h2>
-<p>Un logement mal classé au diagnostic de performance énergétique est souvent moins cher à l'achat, mais demande des travaux d'isolation ou de chauffage. Des aides publiques et l'éco-prêt à taux zéro peuvent compléter le financement, sous conditions. Nous les intégrons au plan de financement quand vous y avez droit.</p>
+<p>Un logement avec une mauvaise note au diagnostic de performance énergétique est souvent moins cher à l'achat, mais demande des travaux d'isolation ou de chauffage. Des aides publiques et l'éco-prêt à taux zéro peuvent compléter le financement, sous conditions. Nous les intégrons au plan de financement quand vous y avez droit.</p>
 
 <h2 id="kairn">Notre rôle</h2>
 <p>Nous calculons le budget total, bien et travaux, nous vérifions que les devis rassurent la banque et nous négocions un prêt adapté au calendrier du chantier. Nous accompagnons les projets de rénovation à Lorient, dans le Morbihan, en Bretagne et partout en France.</p>

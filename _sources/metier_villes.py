@@ -64,6 +64,56 @@ RAC_VILLES = [
   faq_local=[("Pourquoi un courtier de Lorient pour Rennes ?","Le regroupement de crédits se monte très bien à distance, et nos spécialistes en traitent toute l'année. Vous avez un seul interlocuteur, joignable directement, et la signature se fait en ligne ou chez un notaire rennais."),
              ("Mon prêt immobilier est récent, peut-on le regrouper ?","Oui, mais il faut vérifier les indemnités de remboursement anticipé et les frais de garantie. Nous les intégrons dans le calcul pour savoir si l'opération reste intéressante.")],
   communes="Rennes, Cesson-Sévigné, Saint-Grégoire, Bruz, Chantepie, Saint-Jacques-de-la-Lande, Pacé, Betton, Thorigné-Fouillard, Vitré, Fougères, Redon."),
+ dict(f="regroupement-credits-saint-brieuc.html", ville="Saint-Brieuc", zone="Saint-Brieuc et la baie", local="courtier-saint-brieuc.html",
+  seo=("Regroupement de crédits à Saint-Brieuc · Courtier KAIRN",
+       "Regroupement de crédits à Saint-Brieuc, Plérin, Ploufragan, Langueux et dans la baie : une seule mensualité, avec ou sans garantie. Étude gratuite, suivi à distance."),
+  lead="Saint-Brieuc, Plérin, Ploufragan, Langueux, Trégueux : nous réunissons vos crédits en une seule mensualité, avec des scénarios chiffrés avant toute décision.",
+  h="Sur un budget modeste, chaque mensualité compte",
+  p="<p>Autour de la baie de Saint-Brieuc, beaucoup de ménages ont acheté avec un prêt raisonnable, puis ajouté un crédit pour la voiture, des travaux dans une maison ancienne ou l'équipement de la maison. Pris un par un, ces crédits passaient. Ensemble, ils pèsent.</p><p>Le regroupement de crédits les remplace par <strong>un seul prêt</strong>, avec une mensualité adaptée à vos revenus. Pour un propriétaire, la valeur de la maison peut servir de garantie et permettre une durée plus longue.</p><p>Nous vous montrons pour chaque scénario la mensualité, la durée et le coût total, puis nous présentons le dossier aux établissements spécialisés.</p>",
+  cas=[("Maison ancienne avec travaux","Intégrer le prêt travaux au regroupement."),("Propriétaire","Regroupement avec garantie sur le bien."),("Locataire","Regroupement des crédits à la consommation."),("Baisse de revenus","Retraite, séparation, changement d'emploi.")],
+  faq_local=[("Faut-il venir à Lorient depuis Saint-Brieuc ?","Non. Tout se fait par téléphone, en visio et dans votre espace client sécurisé. La signature a lieu en ligne ou chez un notaire de la baie."),
+             ("J'ai un prêt travaux en plus de mon prêt immobilier, peut-on tout réunir ?","Oui. Le prêt travaux, le prêt immobilier et les crédits à la consommation peuvent être repris dans un seul financement. Nous vérifions d'abord les frais de remboursement anticipé de chaque prêt.")],
+  communes="Saint-Brieuc, Plérin, Ploufragan, Langueux, Trégueux, Yffiniac, Hillion, Pordic, Binic-Étables-sur-Mer, Quintin, Lamballe-Armor, Guingamp."),
+ dict(f="regroupement-credits-saint-malo.html", ville="Saint-Malo", zone="Saint-Malo et la Côte d'Émeraude", local="courtier-saint-malo.html",
+  seo=("Regroupement de crédits à Saint-Malo · Courtier KAIRN",
+       "Regroupement de crédits à Saint-Malo, Dinard, Cancale, Dinan et sur la Côte d'Émeraude : une seule mensualité, avec ou sans garantie. Étude gratuite, à distance."),
+  lead="Saint-Malo, Dinard, Cancale, Dinan : sur la Côte d'Émeraude, nous montons votre regroupement de crédits à distance, avec un conseiller dédié.",
+  h="Logement cher, activité saisonnière : un budget à réorganiser",
+  p="<p>Sur la Côte d'Émeraude, le logement coûte cher et une partie de l'activité suit la saison touristique. Quand un prêt immobilier, un crédit auto et un crédit renouvelable s'additionnent, la fin de mois devient serrée, surtout l'hiver.</p><p>Le regroupement de crédits réunit ces prêts en <strong>une seule mensualité</strong>, calculée sur vos revenus de l'année. Si vous êtes propriétaire, à Saint-Malo ou ailleurs, votre bien peut servir de garantie pour obtenir une durée plus longue.</p><p>Nous chiffrons plusieurs scénarios côte à côte, avec le coût total, avant de solliciter les établissements.</p>",
+  cas=[("Activité saisonnière","Une mensualité calculée sur l'année."),("Propriétaire sur la côte","Regroupement avec garantie sur le bien."),("Résidence secondaire","Reprendre le prêt d'un second bien."),("Retraite","Alléger le budget au départ en retraite.")],
+  faq_local=[("Mes revenus baissent l'hiver, est-ce un problème ?","Non, si le dossier montre vos revenus sur une année complète. Nous présentons les justificatifs adaptés pour que la mensualité soit calculée sur une base réaliste."),
+             ("Intervenez-vous à Dinard et Dinan ?","Oui, sur toute la Côte d'Émeraude et le pays de Dinan. Tout se fait à distance et la signature a lieu en ligne ou chez un notaire proche de chez vous.")],
+  communes="Saint-Malo, Dinard, Cancale, Saint-Briac-sur-Mer, Saint-Lunaire, Pleurtuit, Saint-Jouan-des-Guérets, Châteauneuf-d'Ille-et-Vilaine, Dol-de-Bretagne, Dinan."),
+ dict(f="regroupement-credits-pontivy.html", ville="Pontivy", zone="Pontivy et le centre Bretagne", local="courtier-pontivy.html",
+  seo=("Regroupement de crédits à Pontivy · Courtier KAIRN",
+       "Regroupement de crédits à Pontivy, Loudéac, Baud, Locminé et en centre Bretagne : une seule mensualité, avec ou sans garantie. Courtier morbihannais, étude gratuite."),
+  lead="Pontivy, Loudéac, Baud, Locminé : en centre Bretagne, nous réunissons vos crédits en une seule mensualité, sans perdre de vue le coût total.",
+  h="En centre Bretagne, la voiture et la maison pèsent lourd",
+  p="<p>En centre Bretagne, on achète souvent une maison avec du terrain, et la voiture est indispensable, parfois deux. Un prêt immobilier, un ou deux crédits auto et un crédit renouvelable : le budget se tend vite.</p><p>Le regroupement de crédits remplace tout cela par <strong>un seul prêt</strong>. Pour un propriétaire, la maison peut servir de garantie pour allonger la durée et obtenir de meilleures conditions. Pour un locataire, un regroupement sans garantie reste possible.</p><p>Notre agence est à Lorient, dans le Morbihan : nous connaissons bien les établissements qui financent le secteur.</p>",
+  cas=[("Plusieurs crédits auto","Les réunir avec les autres prêts."),("Propriétaire d'une maison","Regroupement avec garantie sur le bien."),("Locataire","Regroupement sans garantie."),("Un projet à ajouter","Travaux, véhicule, imprévu.")],
+  faq_local=[("Peut-on vous rencontrer depuis Pontivy ?","Oui, à notre agence de Lorient, ou à distance par téléphone et en visio. Les documents se déposent dans un espace client sécurisé et la signature se fait en ligne ou chez un notaire du secteur."),
+             ("Peut-on inclure un crédit renouvelable ?","Oui, et c'est souvent le premier à regrouper : son coût est en général élevé. Le regroupement le solde et le remplace par une mensualité fixe, sur une durée connue.")],
+  communes="Pontivy, Noyal-Pontivy, Le Sourn, Cléguérec, Baud, Locminé, Rohan, Loudéac, Guémené-sur-Scorff, Josselin, Ploërmel."),
+ dict(f="regroupement-credits-concarneau.html", ville="Concarneau", zone="Concarneau et le sud Finistère", local="courtier-concarneau.html",
+  seo=("Regroupement de crédits à Concarneau · Courtier KAIRN",
+       "Regroupement de crédits à Concarneau, Trégunc, Fouesnant, Pont-Aven, Rosporden : une seule mensualité, avec ou sans garantie. Étude gratuite, courtier basé à Lorient."),
+  lead="Concarneau, Trégunc, Fouesnant, Pont-Aven : nous montons votre regroupement de crédits avec plusieurs scénarios chiffrés, en présentiel à Lorient ou à distance.",
+  h="Pêche, chantiers, tourisme : des budgets qui bougent",
+  p="<p>À Concarneau, entre le port, les chantiers navals et le tourisme, les revenus ne sont pas toujours les mêmes d'une année sur l'autre. Des crédits pris à un bon moment peuvent devenir lourds après un changement de situation.</p><p>Le regroupement de crédits réunit vos prêts en <strong>une seule mensualité</strong>, adaptée à vos revenus actuels. Pour un propriétaire, une garantie sur le bien permet souvent une durée plus longue et de meilleures conditions.</p><p>Notre agence de Lorient est à moins d'une heure : vous venez nous voir, ou tout se fait à distance.</p>",
+  cas=[("Revenus qui varient","Une mensualité calculée sur une base réaliste."),("Propriétaire","Regroupement avec garantie sur le bien."),("Séparation","Reprendre seul les crédits du couple."),("Trésorerie","Ajouter un projet au regroupement.")],
+  faq_local=[("Votre agence est-elle loin de Concarneau ?","Notre agence est à Lorient, à moins d'une heure. Beaucoup de clients du sud Finistère préfèrent pourtant tout faire à distance, jusqu'à la signature en ligne ou chez un notaire du secteur."),
+             ("Je travaille dans la pêche, est-ce un frein ?","Non. Nous présentons vos revenus sur plusieurs années, avec les justificatifs adaptés, aux établissements qui connaissent ces métiers.")],
+  communes="Concarneau, Trégunc, Névez, Pont-Aven, Rosporden, Melgven, Elliant, Saint-Yvi, Fouesnant, La Forêt-Fouesnant, Bannalec."),
+ dict(f="regroupement-credits-lannion.html", ville="Lannion", zone="Lannion et le Trégor", local="courtier-lannion.html",
+  seo=("Regroupement de crédits à Lannion · Courtier KAIRN",
+       "Regroupement de crédits à Lannion, Perros-Guirec, Trégastel, Ploumanac'h et dans le Trégor : une seule mensualité, avec ou sans garantie. Étude gratuite, à distance."),
+  lead="Lannion, Perros-Guirec, Trégastel, Pleumeur-Bodou : dans le Trégor, nous réunissons vos crédits en une seule mensualité, avec un conseiller dédié à distance.",
+  h="Salariés, retraités, propriétaires du Trégor",
+  p="<p>Dans le Trégor, on trouve à la fois des salariés des entreprises du numérique et des télécoms, des retraités installés sur la côte de Granit rose et des familles propriétaires d'une maison avec jardin. Les besoins sont différents, mais le principe est le même.</p><p>Le regroupement de crédits remplace vos prêts par <strong>un seul crédit</strong> et une seule mensualité adaptée à vos revenus. Pour un propriétaire, la valeur du bien peut servir de garantie.</p><p>Nous accompagnons nos clients du Trégor entièrement à distance, du bilan à la signature.</p>",
+  cas=[("Changement de poste","Adapter les mensualités à la nouvelle situation."),("Retraite sur la côte","Alléger le budget au départ en retraite."),("Propriétaire","Regroupement avec garantie sur le bien."),("Locataire","Regroupement sans garantie.")],
+  faq_local=[("Tout peut-il se faire à distance depuis Lannion ?","Oui. Bilan par téléphone ou en visio, documents dans l'espace client sécurisé, signature en ligne ou chez un notaire du Trégor."),
+             ("Je suis retraité, est-ce possible ?","Oui. La durée et l'assurance doivent être bien choisies selon l'âge. Le regroupement peut alléger les mensualités au moment où les revenus baissent.")],
+  communes="Lannion, Perros-Guirec, Trégastel, Pleumeur-Bodou, Ploumilliau, Louannec, Trébeurden, Plestin-les-Grèves, Tréguier, Paimpol."),
 ]
 
 PRO_VILLES = [
@@ -113,6 +163,9 @@ PRO_VILLES = [
 SERVICES_VILLE = {}
 for _v in RAC_VILLES: SERVICES_VILLE.setdefault(_v["local"],[]).append((_v["f"],"Regroupement de crédits à "+_v["ville"]))
 for _v in PRO_VILLES: SERVICES_VILLE.setdefault(_v["local"],[]).append((_v["f"],"Prêt professionnel à "+_v["ville"]))
+# Pages prêt hypothécaire bretonnes (contenu dans hypo_villes.py)
+for _l,_f,_n in [("courtier-lorient.html","pret-hypothecaire-lorient.html","Lorient"),("courtier-vannes.html","pret-hypothecaire-vannes.html","Vannes"),("courtier-rennes.html","pret-hypothecaire-rennes.html","Rennes"),("courtier-brest.html","pret-hypothecaire-brest.html","Brest"),("courtier-quimper.html","pret-hypothecaire-quimper.html","Quimper")]:
+    SERVICES_VILLE.setdefault(_l,[]).append((_f,"Prêt hypothécaire à "+_n))
 
 def villes_chips(liste, exclude=None):
     return "".join(f'<a class="chip" href="{v["f"]}">{v["ville"]}</a>' for v in liste if v["f"]!=exclude)
@@ -161,7 +214,7 @@ _WARN='<section class="section" style="padding-block:0 8px"><div class="wrap"><p
 
 for v in RAC_VILLES:
     _metier_ville_page(v, RAC_VILLES, "Regroupement de crédits", "rachat-de-credits.html", "Regroupement de crédits",
-        sim_rachat("r"+v["f"][21:25]), "Votre mensualité avant et après",
+        sim_rachat("r"+v["f"][21:-5].replace("-","")), "Votre mensualité avant et après",
         "Plusieurs scénarios, avant toute décision",
         "Bilan de vos crédits et de votre budget, scénarios chiffrés côte à côte (mensualité, durée, coût total, frais), puis dossier présenté aux établissements qui correspondent à votre profil.",
         "Lire notre guide du regroupement de crédits", "guide-regroupement-credits.html",
@@ -170,7 +223,7 @@ for v in RAC_VILLES:
 
 for v in PRO_VILLES:
     _metier_ville_page(v, PRO_VILLES, "Prêt professionnel", "pret-professionnel.html", "Prêt professionnel",
-        sim_pro("p"+v["f"][19:23]), "Estimez votre mensualité",
+        sim_pro("p"+v["f"][19:-5].replace("-","")), "Estimez votre mensualité",
         "Un dossier argumenté, plusieurs banques",
         "Analyse du projet, prévisionnel et garanties préparés avec vous et votre expert-comptable, puis présentation du dossier à plusieurs établissements et négociation des conditions.",
         "Lire notre guide du prêt de création d'entreprise", "guide-pret-creation-entreprise.html",

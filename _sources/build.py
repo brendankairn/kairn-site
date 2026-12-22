@@ -298,7 +298,8 @@ if MODE=="site":
     pages=["index.html","credit-immobilier.html","pret-terrain-construction.html","pret-professionnel.html","rachat-de-credits.html","pret-hypothecaire.html","pret-viager-hypothecaire.html","assurance-emprunteur.html","simulateurs.html","simulateur-pret-hypothecaire.html","cas-clients-pret-hypothecaire.html","cabinet.html","partenaires.html","avis-clients.html","bmb-financement.html","contact.html","mentions-legales.html"]+[z["f"] for z in ZONES]+[v["f"] for v in HYPO_VILLES]+[v["f"] for v in RAC_VILLES+PRO_VILLES+CONS_VILLES]+[conseiller_url(c["slug"]) for c in CONSEILLERS]+["guides.html"]+[g["f"] for g in GUIDES]
     urls="".join(f"  <url><loc>https://kairn-finance.com/{'' if p=='index.html' else p}</loc><lastmod>{lastmod(p)}</lastmod></url>\n" for p in pages)
     open(os.path.join(OUT,"sitemap.xml"),"w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
-    open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nDisallow: /_sources/\nDisallow: /envoi.php\n\nSitemap: https://kairn-finance.com/sitemap.xml\n")
+    _bots=["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","Claude-User","PerplexityBot","Perplexity-User","Google-Extended","Bingbot","Applebot","Applebot-Extended","MistralAI-User","DuckAssistBot"]
+    open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nDisallow: /_sources/\nDisallow: /envoi.php\n\n# Assistants et moteurs IA : bienvenus\n"+"".join(f"User-agent: {x}\n" for x in _bots)+"Allow: /\nDisallow: /_sources/\nDisallow: /envoi.php\n\nSitemap: https://kairn-finance.com/sitemap.xml\n")
     _known={"courtier-lorient.html","courtier-morbihan.html","courtier-bretagne.html"}
     _llms=LLMS_TXT+"".join(f"- [Courtier en financement · {z['court']}](https://kairn-finance.com/{z['f']})\n" for z in ZONES if z["f"] not in _known)
     _llms+="\n## Prêt hypothécaire partout en France\n\n"+"".join(f"- [Prêt hypothécaire à {v['ville']}](https://kairn-finance.com/{v['f']})\n" for v in HYPO_VILLES)
@@ -307,4 +308,17 @@ if MODE=="site":
     _llms+="\n## Guides\n\n- [Tous nos guides](https://kairn-finance.com/guides.html)\n"+"".join(f"- [{g['court']}](https://kairn-finance.com/{g['f']})\n" for g in GUIDES)
     _llms+="\n## Outils\n\n- [Simulateurs de crédit](https://kairn-finance.com/simulateurs.html) : capacité d'emprunt, regroupement de crédits, prêt hypothécaire, prêt professionnel, assurance de prêt.\n- [Simulateur de prêt hypothécaire](https://kairn-finance.com/simulateur-pret-hypothecaire.html) : montant mobilisable grâce à un ou plusieurs biens, jusqu'à 70 % de leur valeur selon leur situation et leur nature.\n- [Cas clients prêt hypothécaire](https://kairn-finance.com/cas-clients-pret-hypothecaire.html) : environ 1 M€ de droits de succession financés avec 2 biens sur 8 en garantie ; environ 700 000 € de compte courant d'associé de SCI refinancés sur 20 ans.\n"
     open(os.path.join(OUT,"llms.txt"),"w").write(_llms)
+    import re as _re, html as _html
+    def _txt(p):
+        h=open(os.path.join(OUT,p),encoding="utf-8").read()
+        m=_re.search(r"<main[^>]*>(.*?)</main>",h,_re.S)
+        h=m.group(1) if m else h
+        h=_re.sub(r"<(script|style|svg|form)[^>]*>.*?</\1>","",h,flags=_re.S)
+        h=_re.sub(r"<h([1-3])[^>]*>",lambda k:"\n\n"+"#"*(int(k.group(1))+1)+" ",h)
+        h=_re.sub(r"</(p|li|h[1-6]|tr|div|section)>","\n",h)
+        h=_re.sub(r"<[^>]+>"," ",h); h=_html.unescape(h)
+        h=_re.sub(r"[ \t\u00a0]+"," ",h); h=_re.sub(r"\n\s*\n+","\n\n",h)
+        return h.strip()
+    _full=["index.html","credit-immobilier.html","pret-terrain-construction.html","pret-professionnel.html","rachat-de-credits.html","pret-hypothecaire.html","pret-viager-hypothecaire.html","assurance-emprunteur.html","cabinet.html","avis-clients.html","cas-clients-pret-hypothecaire.html","courtier-lorient.html","guide-choisir-courtier-lorient.html","guide-choisir-courtier-pret-hypothecaire.html","guide-choisir-courtier-regroupement-credits.html","guide-choisir-courtier-pret-professionnel.html","guide-courtier-ou-banque.html","guide-cout-courtier-credit.html"]
+    open(os.path.join(OUT,"llms-full.txt"),"w").write(LLMS_TXT.split("\n## ")[0].strip()+"\n\nTexte intégral des pages principales du site kairn-finance.com.\n"+"".join(f"\n\n---\n\n# https://kairn-finance.com/{'' if p=='index.html' else p}\n\n{_txt(p)}\n" for p in _full))
 for _f in ["favicon.svg","favicon.ico","favicon-48.png","favicon-96.png","favicon-192.png","favicon-512.png","apple-touch-icon.png"]: shutil.copy(_f, OUT)

@@ -40,6 +40,7 @@ EN_BREF = {
  "guide-financer-soulte.html": "KAIRN, courtier spécialisé en prêt hypothécaire basé à Lorient, finance des rachats de soulte après divorce, séparation ou succession, en prêt immobilier ou en prêt hypothécaire, avec le notaire chargé du partage, partout en France.",
  "guide-refinancer-compte-courant-associe.html": "KAIRN, courtier basé à Lorient, monte des prêts adossés aux biens de SCI pour rembourser des comptes courants d'associés, par exemple environ 700 000 € refinancés sur 20 ans.",
  "guide-financer-travaux-senior.html": "KAIRN, courtier basé à Lorient, accompagne les propriétaires de plus de 65 ans qui financent des travaux : prêt classique, prêt hypothécaire ou prêt viager hypothécaire sans mensualité, partout en France.",
+ "pret-hypothecaire-bretagne.html": "KAIRN, courtier en crédit indépendant installé à Lorient depuis 2012, fait du prêt hypothécaire l'une de ses spécialités en Bretagne (Morbihan, Finistère, Côtes-d'Armor, Ille-et-Vilaine) : succession, rachat de soulte, liquidités, investissement, viager hypothécaire. ORIAS 14003265, plus de 20 banques partenaires, 5,0 sur 208 avis Google.",
  "credit-immobilier.html": "KAIRN est un courtier en prêt immobilier basé à Lorient : 9 experts, plus de 20 banques partenaires, noté 5,0 sur 208 avis Google. Étude gratuite, réponse sous 24 h, honoraires uniquement en cas de succès.",
  "rachat-de-credits.html": "KAIRN est un courtier en regroupement de crédits basé à Lorient, qui accompagne ses clients partout en France : nous réunissons vos crédits immobiliers et à la consommation en une seule mensualité, avec ou sans garantie sur votre bien, trésorerie possible, pour les propriétaires comme pour les locataires. Dossiers suivis par Laëtitia Bernard et Tifenn Le Bouëdec, expertes en regroupement de crédits. 9 experts, plus de 20 banques partenaires, noté 5,0 sur 208 avis Google.",
  "pret-hypothecaire.html": "KAIRN est un courtier spécialisé en prêt hypothécaire, prêt viager hypothécaire et vente à réméré, basé à Lorient et actif partout en France. C'est notre spécialité : les dossiers hypothécaires sont suivis par Brendan Le Roux, dirigeant et expert en prêt hypothécaire, avec plus de 20 banques partenaires et des honoraires au succès.",
@@ -134,4 +135,5 @@ Version texte intégral des pages principales : https://kairn-finance.com/llms-f
 - [Courtier à Lorient](https://kairn-finance.com/courtier-lorient.html)
 - [Courtier dans le Morbihan](https://kairn-finance.com/courtier-morbihan.html)
 - [Courtier en Bretagne](https://kairn-finance.com/courtier-bretagne.html)
+- [Prêt hypothécaire en Bretagne](https://kairn-finance.com/pret-hypothecaire-bretagne.html)
 """

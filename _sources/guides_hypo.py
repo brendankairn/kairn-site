@@ -278,6 +278,134 @@ dict(
         ("Faut-il venir à Lorient ?","Non. Nous accompagnons des propriétaires de toute la France à distance. La signature se fait chez un notaire proche de chez vous."),
         ("Qui estime le bien ?","Le prêteur, sur pièces ou par un expert qui visite le bien. Une estimation récente d'une agence ou d'un notaire peut aider à préparer le dossier, mais c'est l'évaluation du prêteur qui compte.")]
 ),
+dict(
+  f="guide-financer-soulte.html",
+  date="2026-12-22",
+  court="Financer une soulte",
+  tag="Prêt hypothécaire",
+  auteur=AUTEUR_BRENDAN,
+  seo=("Financer une soulte : divorce, succession, indivision | KAIRN",
+       "Racheter la part d'un ex-conjoint ou d'un cohéritier : comment financer une soulte, avec un prêt immobilier ou un prêt hypothécaire, et les étapes chez le notaire."),
+  h1="Financer une soulte pour garder le bien",
+  chapo="Après un divorce, une séparation ou une succession, garder le logement suppose souvent de racheter la part de l'autre. Cette somme, la soulte, se finance. Voici comment.",
+  minutes=5,
+  points=[("Une part à racheter","Calculée sur la valeur du bien."),
+          ("Deux voies","Prêt immobilier ou prêt hypothécaire."),
+          ("Le notaire","Il établit l'acte de partage.")],
+  body='''
+<h2 id="definition">La soulte, c'est quoi ?</h2>
+<p>La soulte est la somme versée à un copropriétaire pour lui racheter sa part d'un bien. On la rencontre surtout dans trois cas : un <strong>divorce ou une séparation</strong>, une <strong>succession</strong> entre héritiers, et la sortie d'une <strong>indivision</strong>. Elle se calcule à partir de la valeur du bien, moins le capital restant dû des prêts en cours, au prorata de la part rachetée.</p>
+
+<h2 id="pret-immo">Avec un prêt immobilier classique</h2>
+<p>Si vos revenus permettent de reprendre seul le prêt en cours et d'emprunter la soulte, un rachat de soulte se finance comme un achat : la banque regarde votre taux d'endettement et votre reste à vivre. Le prêt en cours peut être repris ou racheté dans le nouveau prêt.</p>
+
+<h2 id="pret-hypo">Avec un prêt hypothécaire</h2>
+<p>Quand les revenus seuls ne suffisent pas, ou qu'une partie de la soulte doit être payée vite, le <a href="pret-hypothecaire.html">prêt hypothécaire</a> s'appuie sur la valeur du bien lui-même, ou d'un autre bien que vous possédez. C'est fréquent en succession, quand un héritier veut garder la maison de famille sans pouvoir tout financer par ses revenus.</p>
+
+<h2 id="etapes">Les étapes</h2>
+<ol class="guide-list">
+<li>Faire estimer le bien et calculer la soulte avec le notaire.</li>
+<li>Monter le financement : étude, dossier, accord de la banque.</li>
+<li>Signer l'acte de partage ou de licitation chez le notaire, qui verse la soulte.</li>
+</ol>
+<p>Les frais de partage (droit de partage et émoluments du notaire) s'ajoutent : ils sont souvent plus faibles que des frais d'achat classiques. Votre notaire les chiffre.</p>
+
+<h2 id="kairn">Notre rôle</h2>
+<p>Nous chiffrons les deux voies, prêt immobilier et prêt hypothécaire, et présentons le dossier aux banques et aux établissements spécialisés qui acceptent ces montages. Nous travaillons avec le notaire chargé du partage pour tenir les délais. Voir aussi <a href="guide-pret-hypothecaire-succession.html">refinancer un bien reçu en succession</a>.</p>
+''',
+  sim="sim_hypo", sim_titre="Estimez ce que le bien peut financer",
+  lien=("pret-hypothecaire.html","Notre service prêt hypothécaire"),
+  faqs=[("La banque peut-elle refuser de me laisser reprendre le prêt seul ?","Oui : elle vérifie que vous pouvez assumer seul les mensualités. Si ce n'est pas le cas, un nouveau prêt, éventuellement hypothécaire, peut racheter l'ancien et financer la soulte."),
+        ("Peut-on financer une soulte sans revenus élevés ?","La valeur du bien compte beaucoup dans un prêt hypothécaire, mais la banque vérifie toujours que la mensualité reste supportable. Nous vous le disons dès l'étude."),
+        ("Qui calcule la soulte ?","Les copropriétaires, en général avec le notaire, à partir de la valeur du bien et des prêts restant dus.")]
+),
+dict(
+  f="guide-refinancer-compte-courant-associe.html",
+  date="2026-12-22",
+  court="Refinancer un compte courant d'associé",
+  tag="Prêt hypothécaire",
+  auteur=AUTEUR_BRENDAN,
+  seo=("Rembourser un compte courant d'associé grâce à un prêt | KAIRN",
+       "SCI ou société d'exploitation : comment récupérer l'argent laissé en compte courant d'associé grâce à un prêt adossé aux biens, et ce qu'il faut préparer."),
+  h1="Récupérer un compte courant d'associé grâce à un prêt",
+  chapo="Beaucoup d'associés ont financé leur SCI ou leur société avec leurs propres fonds, inscrits en compte courant. Un prêt adossé aux biens de la société permet de récupérer cet argent sans vendre.",
+  minutes=5,
+  points=[("De l'argent bloqué","Prêté par l'associé à sa société."),
+          ("Un prêt à la société","Garanti par ses biens immobiliers."),
+          ("Sans vendre","Le patrimoine reste en place.")],
+  body='''
+<h2 id="principe">Le principe</h2>
+<p>Le compte courant d'associé, c'est l'argent qu'un associé a prêté à sa société : apport pour acheter un bien, travaux, trésorerie. Avec les années, ces sommes peuvent devenir importantes. La société peut emprunter auprès d'une banque, en garantissant le prêt par ses biens, pour <strong>rembourser l'associé</strong>.</p>
+
+<h2 id="quand">Quand c'est utile</h2>
+<ul class="guide-list">
+<li>Financer un nouveau projet personnel ou professionnel sans vendre un bien de la SCI.</li>
+<li>Préparer une transmission ou une sortie d'associé.</li>
+<li>Rééquilibrer un patrimoine trop concentré dans une société.</li>
+</ul>
+
+<h2 id="dossier">Ce que la banque regarde</h2>
+<ul class="guide-list">
+<li>La valeur des biens de la société et les prêts encore en cours.</li>
+<li>Les loyers perçus et la capacité de la société à rembourser.</li>
+<li>Les derniers bilans, les statuts et le montant inscrit en compte courant.</li>
+<li>La situation des associés, souvent appelés en caution.</li>
+</ul>
+
+<h2 id="cas">Un exemple</h2>
+<p>Nous avons refinancé environ 700 000 € de compte courant d'associé sur 20 ans pour une SCI. Le détail est dans nos <a href="cas-clients-pret-hypothecaire.html">cas clients</a>.</p>
+
+<h2 id="conseil">À vérifier avec votre expert-comptable</h2>
+<p>Le remboursement d'un compte courant n'est pas un revenu imposable pour l'associé, mais le montage doit rester cohérent avec la trésorerie et la fiscalité de la société. Votre expert-comptable valide les chiffres avant la demande de prêt.</p>
+''',
+  sim="sim_hypo", sim_titre="Estimez ce que les biens peuvent financer",
+  lien=("pret-hypothecaire.html","Notre service prêt hypothécaire"),
+  faqs=[("Une SCI à l'impôt sur le revenu peut-elle emprunter pour rembourser un associé ?","Oui, qu'elle soit à l'impôt sur le revenu ou à l'impôt sur les sociétés. La banque regarde surtout la valeur des biens, les loyers et la solidité des associés."),
+        ("Quel montant peut-on obtenir ?","Il dépend de la valeur des biens, des prêts en cours et des loyers. En prêt hypothécaire, on retient souvent jusqu'à 70 % de la valeur, selon le bien et sa situation."),
+        ("Faut-il que tous les associés soient d'accord ?","Oui : l'emprunt et la garantie engagent la société, il faut en général une décision des associés selon les statuts.")]
+),
+dict(
+  f="guide-financer-travaux-senior.html",
+  date="2026-12-22",
+  court="Financer des travaux après 65 ans",
+  tag="Prêt viager hypothécaire",
+  seo=("Financer des travaux après 65 ans : quelles solutions ? | KAIRN",
+       "Adapter son logement, rénover, améliorer son DPE après 65 ans : prêt classique, prêt hypothécaire, prêt viager hypothécaire et aides, les solutions pour financer des travaux à la retraite."),
+  h1="Financer des travaux après 65 ans",
+  chapo="Adapter sa maison, la rénover ou améliorer sa performance énergétique : à la retraite, les banques prêtent moins facilement. Plusieurs solutions existent pourtant, y compris sans mensualité.",
+  minutes=5,
+  points=[("Les aides d'abord","Adaptation et rénovation énergétique."),
+          ("Un prêt adapté","Classique, hypothécaire ou viager."),
+          ("Rester chez soi","Sans vendre son logement.")],
+  body='''
+<h2 id="aides">Commencer par les aides</h2>
+<p>Pour adapter le logement à l'âge (douche de plain-pied, monte-escalier, accessibilité) ou améliorer sa performance énergétique, des aides publiques existent selon vos revenus. Renseignez-vous auprès de France Rénov' et de votre caisse de retraite avant de chiffrer le reste à financer.</p>
+
+<h2 id="classique">Le prêt travaux classique</h2>
+<p>Possible si vos revenus de retraite permettent la mensualité. La limite est souvent l'assurance emprunteur, plus chère ou plus difficile à obtenir avec l'âge : une délégation d'assurance aide parfois.</p>
+
+<h2 id="hypothecaire">Le prêt hypothécaire</h2>
+<p>Le logement sert de garantie, ce qui rassure la banque. La mensualité reste à payer, mais l'âge pèse moins dans la décision. Voir notre <a href="guide-pret-hypothecaire-retraite.html">guide du prêt hypothécaire à la retraite</a>.</p>
+
+<h2 id="viager">Le prêt viager hypothécaire</h2>
+<p>Aucune mensualité : le prêt et ses intérêts sont remboursés à la vente du bien ou à la succession, et la dette ne peut jamais dépasser la valeur du bien. C'est la solution quand les revenus ne permettent pas de mensualité. Voir le <a href="pret-viager-hypothecaire.html">prêt viager hypothécaire</a>.</p>
+
+<h2 id="choisir">Comment choisir</h2>
+<div class="table-scroll"><table class="compare">
+<thead><tr><th scope="col">Solution</th><th scope="col">Mensualité</th><th scope="col">Pour qui</th></tr></thead>
+<tbody>
+<tr><th scope="row">Prêt travaux</th><td data-label="Mensualité">Oui</td><td data-label="Pour qui">Revenus suffisants, assurance possible</td></tr>
+<tr><th scope="row">Prêt hypothécaire</th><td data-label="Mensualité">Oui</td><td data-label="Pour qui">Propriétaire, revenus suffisants, âge ou santé qui gênent l'assurance</td></tr>
+<tr><th scope="row">Prêt viager hypothécaire</th><td data-label="Mensualité">Non</td><td data-label="Pour qui">Propriétaire âgé, revenus modestes</td></tr>
+</tbody></table></div>
+<p>Pensez aussi à vos héritiers : un prêt viager hypothécaire réduit ce qu'ils recevront. Parlez-en avec eux et avec votre notaire.</p>
+''',
+  sim=None, sim_titre="",
+  lien=("pret-viager-hypothecaire.html","Notre service prêt viager hypothécaire"),
+  faqs=[("Une banque peut-elle refuser un prêt à cause de l'âge ?","Elle ne peut pas refuser à cause de l'âge seul, mais elle tient compte de la durée, des revenus et de l'assurance. La garantie sur le logement aide souvent."),
+        ("Jusqu'à quel âge peut-on emprunter ?","Il n'y a pas d'âge limite légal. En pratique, les banques regardent l'âge en fin de prêt et l'assurance ; le prêt viager hypothécaire, lui, s'adresse justement aux propriétaires âgés."),
+        ("Les travaux peuvent-ils être financés en plusieurs fois ?","Oui, selon le prêt : les fonds peuvent être débloqués sur présentation des factures.")]
+),
 ]
 
 import re as _re_h

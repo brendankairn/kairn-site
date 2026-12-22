@@ -366,6 +366,96 @@ dict(
         ("Ma banque actuelle suffit-elle ?","Elle vous connaît, c'est un atout. Mais sans comparaison, impossible de savoir si ses conditions sont bonnes. Le courtier peut d'ailleurs inclure votre banque dans la consultation."),
         ("Quels documents préparer ?","Présentation du projet, prévisionnel sur trois ans, derniers bilans si l'entreprise existe, justificatifs d'apport, devis ou compromis, et vos documents personnels.")]
 ),
+dict(
+  f="guide-courtier-ou-banque.html",
+  date="2026-12-22",
+  court="Courtier ou banque ?",
+  tag="Prêt immobilier",
+  seo=("Courtier ou banque : que choisir pour son prêt ? | KAIRN",
+       "Passer par sa banque ou par un courtier pour un prêt immobilier, professionnel ou un regroupement de crédits : avantages, limites, coût, et dans quels cas chaque option est la meilleure."),
+  h1="Courtier ou banque : que choisir pour votre prêt ?",
+  chapo="Votre banque vous connaît, un courtier compare. Les deux voies peuvent mener à un bon financement. Tout dépend de votre profil, de votre projet et du temps que vous voulez y consacrer.",
+  minutes=5,
+  points=[("La banque","Une seule offre, celle de la maison."),
+          ("Le courtier","Plusieurs banques consultées en même temps."),
+          ("Le coût","Des honoraires, payés seulement si le prêt est obtenu.")],
+  body='''
+<h2 id="banque">Passer directement par sa banque</h2>
+<p>Votre banque connaît vos comptes et votre historique. Si vous êtes un bon client et que votre projet est simple, elle peut faire une offre correcte, rapidement. Mais elle ne propose que ses propres conditions, et vous devez négocier seul. Pour comparer, il faut refaire le dossier dans chaque établissement.</p>
+
+<h2 id="courtier">Passer par un courtier</h2>
+<p>Le courtier présente votre dossier à plusieurs banques en même temps et négocie le taux, l'assurance, les garanties et les frais. Il sait quel établissement accepte quel profil. C'est souvent décisif pour les projets qui sortent du cadre : primo-accédant avec peu d'apport, profession libérale récemment installée, prêt hypothécaire, regroupement de crédits, terrain + construction.</p>
+
+<h2 id="tableau">En résumé</h2>
+<div class="table-scroll"><table class="compare">
+<thead><tr><th scope="col"></th><th scope="col">Votre banque</th><th scope="col">Un courtier</th></tr></thead>
+<tbody>
+<tr><th scope="row">Nombre d'offres</th><td data-label="Banque">Une</td><td data-label="Courtier">Plusieurs, comparées</td></tr>
+<tr><th scope="row">Négociation</th><td data-label="Banque">Par vous</td><td data-label="Courtier">Par le courtier, taux et assurance</td></tr>
+<tr><th scope="row">Coût</th><td data-label="Banque">Frais de dossier</td><td data-label="Courtier">Frais de dossier + honoraires, après obtention</td></tr>
+<tr><th scope="row">Profils atypiques</th><td data-label="Banque">Selon sa politique</td><td data-label="Courtier">Recherche de l'établissement adapté</td></tr>
+<tr><th scope="row">Temps passé</th><td data-label="Banque">Un rendez-vous par banque</td><td data-label="Courtier">Un seul dossier</td></tr>
+</tbody></table></div>
+
+<h2 id="les-deux">Les deux ne s'opposent pas</h2>
+<p>Un courtier peut inclure votre banque dans la consultation. Si elle fait la meilleure offre, vous restez chez elle, avec des conditions souvent meilleures que celles obtenues seul. Vous n'êtes jamais obligé d'accepter une offre présentée par le courtier.</p>
+
+<h2 id="quand">Quand le courtier fait la plus grande différence</h2>
+<ul class="guide-list">
+<li>Un premier achat avec un apport limité.</li>
+<li>Un projet professionnel : création, reprise, murs, installation libérale.</li>
+<li>Un <a href="pret-hypothecaire.html">prêt hypothécaire</a> ou un <a href="rachat-de-credits.html">regroupement de crédits</a>, qui passent souvent par des établissements spécialisés.</li>
+<li>Un calendrier serré, par exemple un compromis déjà signé.</li>
+</ul>
+
+<h2 id="kairn">Et KAIRN ?</h2>
+<p>Courtier installé à Lorient depuis 2012, inscrit à l'ORIAS sous le n° 14003265, KAIRN travaille avec plus de 20 banques. L'étude est gratuite et nos honoraires ne sont dus qu'une fois votre financement obtenu. Voir aussi <a href="guide-choisir-courtier-lorient.html">comment choisir son courtier</a> et <a href="guide-cout-courtier-credit.html">combien coûte un courtier</a>.</p>
+''',
+  sim="sim_capacite", sim_titre="Combien pouvez-vous emprunter ?",
+  lien=("credit-immobilier.html","Notre service prêt immobilier"),
+  faqs=[("Un courtier obtient-il toujours un meilleur taux que ma banque ?","Pas toujours, mais il compare plusieurs offres, y compris parfois celle de votre banque. Le gain se joue aussi sur l'assurance, les garanties et les frais, pas seulement sur le taux."),
+        ("Dois-je changer de banque si je passe par un courtier ?","La banque qui prête demande souvent de domicilier vos revenus. Les conditions sont négociées et précisées dans l'offre ; un courtier peut aussi les assouplir."),
+        ("Puis-je contacter ma banque et un courtier en même temps ?","Oui. Dites simplement au courtier ce que votre banque vous propose : il en tiendra compte pour la consultation.")]
+),
+dict(
+  f="guide-cout-courtier-credit.html",
+  date="2026-12-22",
+  court="Combien coûte un courtier ?",
+  tag="Prêt immobilier",
+  seo=("Combien coûte un courtier en crédit ? Honoraires et règles | KAIRN",
+       "Honoraires d'un courtier en crédit immobilier, professionnel ou en regroupement : comment ils sont fixés, quand ils sont payés, ce que dit la loi et comment les comparer au gain obtenu."),
+  h1="Combien coûte un courtier en crédit ?",
+  chapo="Les honoraires d'un courtier sont libres, mais encadrés. Voici comment ils sont fixés, quand vous les payez et comment savoir s'ils valent le coup.",
+  minutes=4,
+  points=[("Un mandat écrit","Le montant est connu dès le départ."),
+          ("Rien avant le prêt","C'est la loi pour les particuliers."),
+          ("Un calcul simple","Honoraires contre économies obtenues.")],
+  body='''
+<h2 id="comment">Comment le courtier est payé</h2>
+<p>Un courtier perçoit en général deux types de rémunération : des <strong>honoraires</strong> payés par le client, et parfois une commission versée par la banque qui accorde le prêt. Les honoraires sont fixés librement par chaque cabinet, souvent en pourcentage du montant emprunté avec un minimum, ou sous forme de forfait.</p>
+
+<h2 id="loi">Ce que dit la loi</h2>
+<ul class="guide-list">
+<li>Le courtier doit être inscrit à l'<strong>ORIAS</strong> comme intermédiaire en opérations de banque.</li>
+<li>Avant toute démarche, il vous remet un <strong>mandat écrit</strong> qui précise sa mission et sa rémunération.</li>
+<li>Pour un particulier, <strong>aucun versement ne peut être exigé avant l'obtention du prêt</strong>, c'est-à-dire avant le déblocage des fonds.</li>
+</ul>
+
+<h2 id="valoir">Comment savoir si ça vaut le coup</h2>
+<p>Comparez les honoraires au gain réel : écart de taux sur toute la durée, assurance emprunteur (souvent la plus grosse économie), frais de garantie et de dossier négociés. Ajoutez le temps gagné et, pour les dossiers difficiles, le simple fait d'obtenir un accord. Demandez au courtier de vous présenter ce calcul.</p>
+
+<h2 id="frais-bancaires">Ne pas confondre avec les frais de la banque</h2>
+<p>Les frais de dossier, de garantie (caution ou hypothèque) et l'assurance sont facturés par la banque ou l'assureur, avec ou sans courtier. Ils apparaissent dans l'offre de prêt et dans le TAEG.</p>
+
+<h2 id="kairn">Et KAIRN ?</h2>
+<p>Chez KAIRN, l'étude est gratuite. Le montant de nos honoraires est indiqué dans le mandat avant toute démarche, et ils ne sont dus qu'une fois votre financement obtenu. Demandez-nous le chiffrage pour votre projet : <a href="contact.html">contact</a>.</p>
+''',
+  sim=None, sim_titre="",
+  lien=("credit-immobilier.html","Notre service prêt immobilier"),
+  faqs=[("Peut-on négocier les honoraires d'un courtier ?","Ils sont fixés dans le mandat. Certains cabinets les adaptent selon le montant ou la complexité du dossier : posez la question avant de signer."),
+        ("Les honoraires du courtier sont-ils inclus dans le prêt ?","Ils peuvent souvent être financés dans le plan de financement, selon la banque et l'apport. Ils entrent alors dans le calcul du TAEG."),
+        ("Que se passe-t-il si le courtier ne trouve pas de prêt ?","Pour un particulier, vous ne payez rien : aucun honoraire ne peut être exigé avant l'obtention du prêt.")]
+),
 ]
 
 for _g in GUIDES_IMMO:

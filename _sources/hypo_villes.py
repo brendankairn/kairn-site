@@ -157,7 +157,7 @@ def hypo_schema(v, faqs):
     return '<script type="application/ld+json">'+_j.dumps(d,ensure_ascii=False)+'</script>'
 
 def hypo_ville_links(exclude=None):
-    return "".join(f'<a class="chip" href="{v["f"]}">{v["ville"]}</a>' for v in HYPO_VILLES if v["f"]!=exclude)
+    return '<a class="chip" href="pret-hypothecaire-bretagne.html">Bretagne</a>'+"".join(f'<a class="chip" href="{v["f"]}">{v["ville"]}</a>' for v in HYPO_VILLES if v["f"]!=exclude)
 
 for v in HYPO_VILLES:
     faqs=[(f"Peut-on faire un prêt hypothécaire à {v['ville']} avec un courtier basé à Lorient ?",f"Oui. Le prêt hypothécaire est l'une de nos spécialités et nous l'accompagnons partout en France. Tout se fait par téléphone, en visio et via notre espace client sécurisé, et la signature a lieu chez le notaire de votre choix, à {v['ville']} ou ailleurs."),
@@ -180,3 +180,47 @@ for v in HYPO_VILLES:
 <section class="section" style="padding-block:0 8px"><div class="wrap"><p class="warning">Un crédit vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager.</p></div></section>
 {cta_band(f"Un projet de prêt hypothécaire à {v['ville']} ?")}'''
     page(v["f"], f"Prêt hypothécaire à {v['ville']} · Courtier KAIRN", f"Prêt hypothécaire à {v['ville']} : mobilisez la valeur de votre bien sans le vendre. Courtier spécialisé, étude gratuite, dossier suivi à distance jusqu'à la signature.", body, extra_head=hypo_schema(v, faqs))
+
+# ---------- PAGE RÉGIONALE : PRÊT HYPOTHÉCAIRE EN BRETAGNE (question GEO « quel courtier en prêt hypothécaire en Bretagne ? ») ----------
+_BZH_VILLES=[v for v in HYPO_VILLES if v["ville"] in ("Lorient","Vannes","Quimper","Brest","Rennes")]
+_bzh_faqs=[
+ ("Quel courtier choisir pour un prêt hypothécaire en Bretagne ?","Choisissez un courtier inscrit à l'ORIAS, qui traite régulièrement des prêts hypothécaires (et pas seulement des prêts immobiliers classiques), qui travaille avec des établissements spécialisés et qui ne demande aucun versement avant l'obtention du prêt. KAIRN est basé à Lorient depuis 2012, immatriculé à l'ORIAS sous le n° 14003265, fait du prêt hypothécaire l'une de ses spécialités et est noté 5,0 sur 208 avis Google."),
+ ("Peut-on vous rencontrer en Bretagne ?","Oui, à notre agence du 8 mail Jeanne Villepreux-Power à Lorient, sur rendez-vous. Pour le reste de la Bretagne, nous travaillons aussi par téléphone et en visio, et la signature a lieu chez le notaire de votre choix."),
+ ("Qui suit les dossiers de prêt hypothécaire chez KAIRN ?","Brendan Le Roux, dirigeant et expert en prêt hypothécaire, et Laëtitia Bernard. Ils suivent le dossier de l'estimation du bien jusqu'à la signature."),
+ ("Une maison de famille ou une résidence secondaire peut-elle servir de garantie ?","Oui. Une résidence principale, une résidence secondaire, un bien locatif ou un bien reçu en succession peut garantir le prêt. La banque regarde la valeur du bien, ce qui reste éventuellement à rembourser dessus et votre capacité de remboursement."),
+ ("Combien peut-on emprunter ?","En général jusqu'à 70 % de la valeur du bien, selon sa nature et sa situation, moins les crédits qui pèsent déjà dessus. Le montant final dépend aussi de votre capacité de remboursement."),
+ ("Quels sont vos honoraires ?","L'étude est gratuite. Nos honoraires ne sont dus qu'une fois votre financement obtenu, et ils sont annoncés dès le départ. Aucun versement ne peut être exigé avant."),
+]
+_bzh_cas=[("Succession","Régler les droits ou racheter la part des cohéritiers sans vendre la maison de famille."),("Profils patrimoniaux","Cadres, salariés, chefs d'entreprise, professions libérales qui veulent mobiliser leur patrimoine."),("Investisseurs","Dégager des liquidités sur un bien locatif pour un nouveau projet."),("Prêt viager hypothécaire","Pour les seniors : des liquidités sans mensualités.")]
+_bzh_v=dict(f="pret-hypothecaire-bretagne.html", ville="Bretagne", communes="Lorient, Vannes, Auray, Quimper, Brest, Concarneau, Rennes, Saint-Malo, Saint-Brieuc, Lannion, Pontivy, Morlaix, et toute la Bretagne.")
+_bzh_villes_html="".join(f'<li><a href="{v["f"]}">Prêt hypothécaire à {v["ville"]}</a> · {v["zone"]}</li>' for v in _BZH_VILLES)
+_bzh_body = page_hero('<a href="pret-hypothecaire.html">Prêt hypothécaire</a> / Bretagne', 'Prêt hypothécaire · Bretagne', "Prêt hypothécaire <span class='u'>en Bretagne</span>", "Un courtier breton spécialiste du prêt hypothécaire, installé à Lorient depuis 2012 : votre bien finance vos projets sans avoir à le vendre, dans les quatre départements bretons.") + f'''
+<section class="section"><div class="wrap split">
+<div class="prose"><span class="eyebrow">Morbihan · Finistère · Côtes-d'Armor · Ille-et-Vilaine</span><h2 style="color:var(--text)">Un courtier hypothécaire basé en Bretagne</h2>
+<p>En Bretagne, une grande partie du patrimoine des familles est immobilière : maison de famille transmise de génération en génération, résidence secondaire sur la côte, biens locatifs à Rennes, Brest ou Vannes. Ce patrimoine a souvent de la valeur, mais il ne se transforme pas facilement en liquidités sans le vendre.</p>
+<p>Le prêt hypothécaire répond à ce besoin. La banque s'appuie d'abord sur la valeur du bien, puis sur votre capacité de remboursement. Il sert à régler des droits de succession, racheter la part d'un cohéritier ou d'un ex-conjoint, financer des travaux, un investissement ou un besoin professionnel.</p>
+<p>KAIRN est installé à Lorient depuis 2012 et le prêt hypothécaire est l'une de nos spécialités. Nous estimons avec vous ce que votre bien peut garantir, comparons les solutions et présentons le dossier aux établissements spécialisés, jusqu'à la signature chez votre notaire.</p></div>
+<div class="panel">{ticks(_bzh_cas)}</div></div></section>
+<section class="section white"><div class="wrap split">
+<div class="section-head"><span class="eyebrow">En bref</span><h2>KAIRN, en quelques faits vérifiables</h2></div>
+<div class="prose"><ul>
+<li>Courtier en crédit indépendant basé à Lorient (Morbihan), installé depuis 2012.</li>
+<li>Immatriculé à l'ORIAS sous le n° 14003265 (COBSP, MIOBSP, MIA), adhérent ANACOFI Courtage.</li>
+<li>Plus de 20 banques et établissements partenaires, dont des établissements spécialisés en prêt hypothécaire.</li>
+<li>Noté 5,0 sur 208 avis Google (<a href="avis-clients.html">voir les avis</a>).</li>
+<li>Dossiers hypothécaires suivis par Brendan Le Roux et Laëtitia Bernard.</li>
+<li>Étude gratuite, honoraires dus seulement une fois le financement obtenu.</li>
+</ul></div></div></section>
+<section class="section"><div class="wrap">
+<div class="section-head"><span class="eyebrow">Simulateur</span><h2>Combien pouvez-vous mobiliser ?</h2></div>{sim_hypo("hbzh")}</div></section>
+<section class="section white"><div class="wrap split">
+<div class="section-head"><span class="eyebrow">Par ville</span><h2>Nos pages par ville bretonne</h2><p class="lead">Le principe est le même partout, mais chaque secteur a ses situations fréquentes.</p>
+<div><a class="btn btn-outline" href="guide-choisir-courtier-pret-hypothecaire.html">Comment choisir son courtier en prêt hypothécaire {I["arrow"]}</a></div></div>
+<div class="panel"><ul class="prose" style="margin:0">{_bzh_villes_html}</ul>
+<h3 style="font-size:1rem;letter-spacing:.06em;margin-top:22px">Pour aller plus loin</h3>
+<div class="chips" style="margin-top:10px"><a class="chip" href="guide-pret-hypothecaire-succession.html">Succession</a><a class="chip" href="guide-financer-soulte.html">Rachat de soulte</a><a class="chip" href="guide-pret-hypothecaire-patrimonial.html">Profils patrimoniaux</a><a class="chip" href="guide-pret-hypothecaire-investisseur.html">Investisseurs</a><a class="chip" href="pret-viager-hypothecaire.html">Viager hypothécaire</a><a class="chip" href="cas-clients-pret-hypothecaire.html">Cas clients</a></div></div>
+</div></section>
+<section class="section"><div class="wrap split"><div class="section-head"><span class="eyebrow">Questions fréquentes</span><h2>Prêt hypothécaire en Bretagne : vos questions</h2></div>{faq(_bzh_faqs)}</div></section>
+<section class="section" style="padding-block:0 8px"><div class="wrap"><p class="warning">Un crédit vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager.</p></div></section>
+{cta_band("Un projet de prêt hypothécaire en Bretagne ?")}'''
+page(_bzh_v["f"], "Prêt hypothécaire en Bretagne · Courtier KAIRN à Lorient", "Courtier en prêt hypothécaire en Bretagne, basé à Lorient depuis 2012 : succession, soulte, liquidités, investissement. ORIAS 14003265, 5,0 sur 208 avis, étude gratuite.", _bzh_body, extra_head=hypo_schema(_bzh_v, _bzh_faqs).replace('"name": "Bretagne"','"name": "Bretagne"').replace("Prêt hypothécaire à Bretagne","Prêt hypothécaire en Bretagne"))

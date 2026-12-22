@@ -211,6 +211,8 @@ for _v in CONS_VILLES: SERVICES_VILLE.setdefault(_v["local"],[]).append((_v["f"]
 for _l,_f,_n in [("courtier-lorient.html","pret-hypothecaire-lorient.html","Lorient"),("courtier-vannes.html","pret-hypothecaire-vannes.html","Vannes"),("courtier-rennes.html","pret-hypothecaire-rennes.html","Rennes"),("courtier-brest.html","pret-hypothecaire-brest.html","Brest"),("courtier-quimper.html","pret-hypothecaire-quimper.html","Quimper")]:
     SERVICES_VILLE.setdefault(_l,[]).append((_f,"Prêt hypothécaire à "+_n))
 
+SERVICES_VILLE.setdefault("courtier-bretagne.html",[]).append(("pret-hypothecaire-bretagne.html","Prêt hypothécaire en Bretagne"))
+
 def villes_chips(liste, exclude=None):
     return "".join(f'<a class="chip" href="{v["f"]}">{v["ville"]}</a>' for v in liste if v["f"]!=exclude)
 

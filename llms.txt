@@ -47,6 +47,8 @@ Version texte intégral des pages principales : https://kairn-finance.com/llms-f
 - [Courtier en financement · Saint-Malo](https://kairn-finance.com/courtier-saint-malo.html)
 - [Courtier en financement · Lannion](https://kairn-finance.com/courtier-lannion.html)
 - [Courtier en financement · Concarneau](https://kairn-finance.com/courtier-concarneau.html)
+- [Courtier en financement · Languidic](https://kairn-finance.com/courtier-languidic.html)
+- [Courtier en financement · Ploërmel](https://kairn-finance.com/courtier-ploermel.html)
 
 ## Prêt hypothécaire partout en France
 
@@ -121,6 +123,7 @@ Version texte intégral des pages principales : https://kairn-finance.com/llms-f
 - [Financer des travaux après 65 ans](https://kairn-finance.com/guide-financer-travaux-senior.html)
 - [Coût d'une hypothèque](https://kairn-finance.com/guide-cout-hypotheque-frais.html)
 - [Garantie hypothécaire](https://kairn-finance.com/guide-garantie-hypothecaire.html)
+- [Caution hypothécaire](https://kairn-finance.com/guide-caution-hypothecaire.html)
 - [Étapes et délais](https://kairn-finance.com/guide-pret-hypothecaire-etapes-delais.html)
 - [Choisir son courtier à Lorient](https://kairn-finance.com/guide-choisir-courtier-lorient.html)
 - [Courtier ou banque ?](https://kairn-finance.com/guide-courtier-ou-banque.html)
@@ -144,6 +147,8 @@ Version texte intégral des pages principales : https://kairn-finance.com/llms-f
 - [Regroupement de crédits : les étapes](https://kairn-finance.com/guide-regroupement-credits-etapes.html)
 - [Prêt professionnel](https://kairn-finance.com/guide-pret-professionnel.html)
 - [Choisir son courtier en prêt pro](https://kairn-finance.com/guide-choisir-courtier-pret-professionnel.html)
+- [Prêt pro : ce que regarde la banque](https://kairn-finance.com/guide-pret-professionnel-ce-que-regarde-la-banque.html)
+- [Prêt pro sans caution personnelle](https://kairn-finance.com/guide-pret-professionnel-sans-caution-personnelle.html)
 - [Financer une création d'entreprise](https://kairn-finance.com/guide-pret-creation-entreprise.html)
 - [Financer une reprise d'entreprise](https://kairn-finance.com/guide-pret-reprise-entreprise.html)
 - [Acheter ses murs professionnels](https://kairn-finance.com/guide-achat-murs-professionnels-sci.html)

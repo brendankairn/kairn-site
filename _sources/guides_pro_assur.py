@@ -345,6 +345,9 @@ dict(
 <h2 id="rappel">Le prêt viager hypothécaire en deux phrases</h2>
 <p>C'est un prêt réservé aux propriétaires, garanti par leur logement, qui ne demande <strong>aucune mensualité</strong> : les intérêts s'ajoutent à la dette, et le tout est remboursé à la fin, en général lors de la succession ou de la vente du bien. Vous restez propriétaire et vous continuez à habiter chez vous. Notre <a href="guide-pret-viager-hypothecaire.html">guide complet</a> détaille le fonctionnement.</p>
 
+<h2 id="banques">Quelles banques proposent le prêt viager hypothécaire ?</h2>
+<p>Très peu. La plupart des grandes banques de réseau ne le proposent pas, ou seulement de façon ponctuelle et pour leurs clients. Les offres changent dans le temps : avant de vous déplacer, demandez à votre conseiller si l'établissement le pratique réellement aujourd'hui. Un courtier qui suit ce marché sait quels prêteurs sont actifs au moment de votre demande.</p>
+
 <h2 id="interlocuteurs">Les quatre interlocuteurs possibles</h2>
 <ul class="guide-list">
 <li><b>Votre banque.</b> C'est le premier réflexe, mais la plupart des banques de réseau ne proposent pas ce prêt. Si la vôtre le propose, demandez une offre écrite pour pouvoir comparer.</li>
@@ -376,7 +379,7 @@ dict(
   sim=None, sim_titre="",
   lien=("pret-viager-hypothecaire.html","Notre service prêt viager hypothécaire"),
   faqs=[("Qui contacter pour un prêt viager hypothécaire ?","Votre banque si elle le propose, ce qui est rare, un établissement spécialisé directement, ou un courtier qui connaît les quelques prêteurs actifs et peut comparer avec les autres solutions. Le notaire signe dans tous les cas l'acte et peut vous conseiller sur la succession."),
-        ("Les grandes banques proposent-elles le prêt viager hypothécaire ?","La plupart des banques de réseau ne le proposent pas. Il est surtout pratiqué par quelques établissements spécialisés."),
+        ("Quelle banque pratique le prêt viager hypothécaire ?","Très peu d'établissements le proposent, et la liste change dans le temps. La plupart des banques de réseau ne le pratiquent pas ou seulement pour certains clients. Un courtier qui suit ce marché sait quels prêteurs sont actifs au moment de votre demande."),
         ("Mes enfants doivent-ils être d'accord ?","Leur accord n'est pas exigé, mais le prêt réduit ce qui leur sera transmis. Il est préférable d'en parler en famille avant de signer, et de les associer aux rendez-vous si vous le souhaitez."),
         ("Combien coûte l'accompagnement d'un courtier ?","L'étude est gratuite. Les honoraires éventuels sont fixés dans un mandat écrit et ne peuvent être payés qu'une fois le prêt obtenu.")]
 ),
@@ -421,6 +424,141 @@ dict(
   faqs=[("Faut-il passer par un courtier pour changer d'assurance de prêt ?","Ce n'est pas obligatoire, mais un courtier compare les contrats à garanties équivalentes, prépare la demande de substitution et suit la réponse de la banque, ce qui évite la plupart des refus."),
         ("La banque peut-elle refuser le changement d'assurance ?","Seulement si les garanties du nouveau contrat ne sont pas équivalentes à celles qu'elle exige. Un refus doit être motivé par écrit."),
         ("Combien coûte un courtier en assurance de prêt ?","Chez KAIRN, le calcul de l'économie possible est gratuit. Les éventuels honoraires sont annoncés dès le départ.")]
+),
+dict(
+  f="guide-pret-professionnel-sans-caution-personnelle.html",
+  date="2026-12-23",
+  court="Prêt pro sans caution personnelle",
+  tag="Prêt professionnel",
+  seo=("Prêt professionnel sans caution personnelle : est-ce possible ? | KAIRN",
+       "Prêt professionnel sans caution du dirigeant : garanties de remplacement, caution limitée, nantissement, garantie d'un organisme, et comment négocier avec la banque."),
+  h1="Prêt professionnel sans caution personnelle : est-ce possible ?",
+  chapo="La caution personnelle du dirigeant est souvent demandée pour un prêt professionnel. Elle n'est pas toujours inévitable, et elle se négocie. Voici les solutions qui permettent de la réduire ou de la remplacer.",
+  minutes=4,
+  points=[("Souvent demandée","Surtout en création ou en reprise."),
+          ("Négociable","En montant, en durée, en part du prêt."),
+          ("Remplaçable","Par d'autres garanties, selon le dossier.")],
+  body='''
+<h2 id="pourquoi">Pourquoi la banque demande une caution</h2>
+<p>Une jeune société a peu d'historique et peu d'actifs. La caution personnelle rassure la banque : si l'entreprise ne rembourse pas, le dirigeant s'est engagé à le faire, jusqu'au montant prévu. Plus le dossier est solide, plus cette exigence se discute.</p>
+
+<h2 id="alternatives">Les solutions pour la réduire ou la remplacer</h2>
+<ul class="guide-list">
+<li><b>Une garantie d'un organisme spécialisé</b>, comme Bpifrance ou une société de caution mutuelle : elle couvre une partie du prêt et réduit d'autant ce que la banque attend du dirigeant.</li>
+<li><b>Le nantissement</b> du fonds de commerce, des parts sociales ou du matériel financé.</li>
+<li><b>Une hypothèque</b> sur les murs achetés par l'entreprise ou sur un bien de la SCI.</li>
+<li><b>Un apport plus important</b>, éventuellement renforcé par un prêt d'honneur, qui réduit le risque pris par la banque.</li>
+<li><b>Une caution limitée</b> : plafonnée en montant, limitée à une partie du prêt et à une durée précise, plutôt qu'illimitée.</li>
+</ul>
+
+<h2 id="negocier">Comment négocier</h2>
+<p>La meilleure carte, c'est le dossier : un prévisionnel réaliste, une expérience du métier, un apport, des garanties de substitution. Mettre plusieurs banques en concurrence permet aussi de comparer leurs exigences, qui varient beaucoup d'un établissement à l'autre. Voir aussi <a href="guide-pret-professionnel-ce-que-regarde-la-banque.html">ce que regarde la banque pour un prêt professionnel</a>.</p>
+
+<h2 id="attention">Avant de signer une caution</h2>
+<ul class="guide-list">
+<li>Vérifiez le montant maximum et la durée de l'engagement.</li>
+<li>Demandez si votre conjoint doit consentir, selon votre régime matrimonial.</li>
+<li>Gardez en tête que la caution engage votre patrimoine personnel jusqu'au montant prévu.</li>
+</ul>
+
+<h2 id="kairn">Et KAIRN ?</h2>
+<p>Nous présentons votre dossier à plusieurs banques et négocions les garanties en même temps que le taux : part couverte par un organisme, caution limitée, nantissement. Courtier installé à Lorient depuis 2012, ORIAS 14003265.</p>
+''',
+  sim="sim_pro", sim_titre="Estimez votre mensualité",
+  lien=("pret-professionnel.html","Notre service prêt professionnel"),
+  faqs=[("Peut-on obtenir un prêt professionnel sans caution personnelle ?","C'est possible selon le dossier, surtout avec un apport solide, une garantie d'un organisme spécialisé, un nantissement ou une hypothèque. En création, la banque demande souvent au moins une caution partielle, qui se négocie."),
+        ("Une caution peut-elle être limitée ?","Oui. Elle est plafonnée à un montant et peut être limitée à une partie du prêt et à une durée. Une caution sans limite n'est pas la norme à accepter."),
+        ("La garantie Bpifrance remplace-t-elle la caution ?","Elle couvre une partie du risque de la banque, ce qui réduit en général la part demandée au dirigeant. Elle ne supprime pas toujours toute caution.")]
+),
+dict(
+  f="guide-pret-professionnel-ce-que-regarde-la-banque.html",
+  date="2026-12-23",
+  court="Prêt pro : ce que regarde la banque",
+  tag="Prêt professionnel",
+  seo=("Prêt professionnel : ce que regarde la banque (apport, prévisionnel) | KAIRN",
+       "Apport, prévisionnel, expérience, capacité de remboursement, garanties : les critères qu'une banque examine avant d'accorder un prêt professionnel, et comment préparer votre dossier."),
+  h1="Prêt professionnel : ce que la banque regarde vraiment",
+  chapo="Avant d'accorder un prêt professionnel, la banque cherche à répondre à une question : l'entreprise pourra-t-elle rembourser ? Voici les critères qu'elle examine, et comment présenter chacun d'eux.",
+  minutes=5,
+  points=[("Le porteur de projet","Expérience, formation, implication."),
+          ("Les chiffres","Prévisionnel ou bilans, capacité de remboursement."),
+          ("L'apport et les garanties","Ce que vous engagez à côté de la banque.")],
+  body='''
+<h2 id="porteur">Vous, le porteur de projet</h2>
+<p>Votre expérience du métier, votre formation et votre connaissance du marché comptent beaucoup, surtout en création. La banque veut comprendre pourquoi vous allez réussir. Un CV clair et une présentation précise du projet font la différence.</p>
+
+<h2 id="chiffres">Les chiffres</h2>
+<ul class="guide-list">
+<li><b>En création ou en reprise :</b> un prévisionnel sur trois ans, avec des hypothèses de chiffre d'affaires justifiées, un plan de financement et un plan de trésorerie.</li>
+<li><b>Pour une entreprise existante :</b> les derniers bilans, la rentabilité et la capacité d'autofinancement, c'est-à-dire ce que l'activité dégage pour rembourser.</li>
+<li><b>La capacité de remboursement :</b> les échéances du nouveau prêt doivent rester couvertes avec une marge.</li>
+</ul>
+
+<h2 id="apport">L'apport</h2>
+<p>C'est la part du projet que vous financez vous-même. En création, les banques attendent souvent 20 à 30 % du projet, selon le secteur et le profil. Un <a href="guide-pret-creation-entreprise.html">prêt d'honneur</a> peut renforcer cet apport. Pour une entreprise existante, la banque regarde aussi la trésorerie et les fonds propres.</p>
+
+<h2 id="garanties">Les garanties</h2>
+<p>Caution personnelle, nantissement, hypothèque ou garantie d'un organisme comme Bpifrance : elles réduisent le risque de la banque. Elles se négocient, voir notre guide <a href="guide-pret-professionnel-sans-caution-personnelle.html">prêt professionnel sans caution personnelle</a>.</p>
+
+<h2 id="comptes">Vos comptes</h2>
+<p>La tenue des comptes personnels et professionnels, l'absence d'incidents de paiement et la cohérence entre ce que vous annoncez et ce que montrent vos relevés comptent aussi.</p>
+
+<h2 id="kairn">Et KAIRN ?</h2>
+<p>Nous construisons avec vous un dossier qui répond à chacun de ces points, puis nous le présentons à plusieurs banques. Création, reprise, murs professionnels, professions libérales : courtier installé à Lorient depuis 2012, ORIAS 14003265.</p>
+''',
+  sim="sim_pro", sim_titre="Estimez votre mensualité",
+  lien=("pret-professionnel.html","Notre service prêt professionnel"),
+  faqs=[("Quel apport pour un prêt professionnel ?","En création, les banques attendent souvent 20 à 30 % du projet, selon le secteur et le profil. Un prêt d'honneur peut compléter l'apport."),
+        ("Que regarde la banque pour un prêt professionnel ?","Le porteur de projet et son expérience, le prévisionnel ou les bilans, la capacité de remboursement, l'apport, les garanties et la tenue des comptes."),
+        ("Combien de temps pour obtenir un prêt professionnel ?","Comptez en général plusieurs semaines entre le dépôt d'un dossier complet et l'accord, davantage si une garantie d'un organisme est demandée.")]
+),
+dict(
+  f="guide-caution-hypothecaire.html",
+  date="2026-12-23",
+  court="Caution hypothécaire",
+  tag="Prêt hypothécaire",
+  auteur=AUTEUR_BRENDAN,
+  seo=("Caution hypothécaire : définition, fonctionnement et risques | KAIRN",
+       "Caution hypothécaire : quand un proche ou une société garantit votre prêt avec son bien. Fonctionnement, limites, différence avec la caution personnelle et l'hypothèque classique."),
+  h1="Caution hypothécaire : quand un bien d'un proche garantit votre prêt",
+  chapo="Vous empruntez, mais c'est le bien d'un parent, d'un associé ou d'une SCI qui sert de garantie. C'est la caution hypothécaire. Voici comment elle fonctionne, ce qu'elle engage et ce qu'elle n'engage pas.",
+  minutes=4,
+  points=[("Le bien d'un tiers","Il garantit la dette de l'emprunteur."),
+          ("Limitée au bien","Le garant n'engage pas ses autres biens."),
+          ("Chez le notaire","Acte authentique obligatoire.")],
+  body='''
+<h2 id="definition">Définition</h2>
+<p>Une caution hypothécaire, appelée aussi <strong>sûreté réelle pour autrui</strong>, est une hypothèque consentie par une personne sur son propre bien pour garantir le prêt d'une autre personne. Exemple : des parents acceptent que leur maison garantisse le prêt de leur enfant, ou une SCI familiale garantit le prêt de l'un des associés.</p>
+
+<h2 id="difference">Ce qui la distingue d'une caution classique</h2>
+<ul class="guide-list">
+<li><b>Caution personnelle.</b> La personne s'engage sur tout son patrimoine, jusqu'au montant prévu.</li>
+<li><b>Caution hypothécaire.</b> L'engagement porte uniquement sur le bien hypothéqué. En cas d'impayé, la banque peut faire valoir sa garantie sur ce bien, mais pas sur les autres biens ni sur les revenus du garant.</li>
+<li><b>Hypothèque classique.</b> C'est l'emprunteur lui-même qui donne son propre bien en garantie. Voir notre guide <a href="guide-garantie-hypothecaire.html">garantie hypothécaire</a>.</li>
+</ul>
+
+<h2 id="quand">Dans quels cas l'utiliser</h2>
+<ul class="guide-list">
+<li>Un emprunteur qui n'a pas encore de bien à donner en garantie, aidé par sa famille.</li>
+<li>Un chef d'entreprise dont la société emprunte, avec un bien personnel ou celui d'une SCI en garantie.</li>
+<li>Un projet <a href="pret-hypothecaire.html">hypothécaire</a> où le bien de valeur appartient à un autre membre de la famille.</li>
+</ul>
+
+<h2 id="precautions">Les précautions à prendre</h2>
+<ul class="guide-list">
+<li><b>Bien informer le garant.</b> Il risque de perdre son bien si l'emprunteur ne rembourse pas. Le notaire l'explique lors de la signature.</li>
+<li><b>Vérifier qui doit consentir.</b> Le conjoint, si le bien est commun ou s'il s'agit du logement de la famille ; les associés, selon les statuts, pour un bien de SCI.</li>
+<li><b>Prévoir la fin.</b> La garantie disparaît quand le prêt est remboursé ; en cas de vente du bien avant, une mainlevée est nécessaire. Les frais sont détaillés dans notre guide <a href="guide-cout-hypotheque-frais.html">Combien coûte une hypothèque ?</a></li>
+</ul>
+
+<h2 id="kairn">Et KAIRN ?</h2>
+<p>Nous montons régulièrement des dossiers où la garantie vient d'un proche ou d'une société familiale. Nous vérifions avec vous et le notaire qui doit signer, et nous présentons le dossier aux banques qui acceptent ce type de garantie. Courtier installé à Lorient depuis 2012, ORIAS 14003265.</p>
+''',
+  sim="sim_hypo", sim_titre="Estimez ce que le bien peut garantir",
+  lien=("pret-hypothecaire.html","Notre service prêt hypothécaire"),
+  faqs=[("Qu'est-ce qu'une caution hypothécaire ?","C'est une hypothèque qu'une personne consent sur son propre bien pour garantir le prêt d'une autre personne. Son engagement est limité à ce bien."),
+        ("Le garant doit-il rembourser le prêt si l'emprunteur ne paie pas ?","Il n'est pas tenu sur ses revenus ni sur ses autres biens. Mais la banque peut faire valoir sa garantie sur le bien hypothéqué."),
+        ("Une SCI peut-elle garantir le prêt d'un associé ?","Oui, si les statuts le permettent ou si les associés l'autorisent dans les conditions prévues. Le notaire le vérifie avant la signature.")]
 ),
 ]
 

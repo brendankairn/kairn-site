@@ -327,6 +327,101 @@ dict(
         ("La quotité est-elle la même pour toutes les garanties ?","Pas forcément. Certains contrats permettent des quotités différentes selon les garanties. Nous vérifions ce que la banque exige."),
         ("Un emprunteur seul peut-il être assuré à moins de 100 % ?","En général non : la banque demande que le prêt soit couvert en totalité.")]
 ),
+dict(
+  f="guide-pret-viager-hypothecaire-qui-contacter.html",
+  date="2026-12-22",
+  court="Viager hypothécaire : qui contacter",
+  tag="Prêt viager hypothécaire",
+  auteur=AUTEUR_BRENDAN,
+  seo=("Prêt viager hypothécaire : qui contacter ? | KAIRN",
+       "Banque, établissement spécialisé, courtier, notaire : qui contacter pour un prêt viager hypothécaire, dans quel ordre, et les questions à poser avant de signer."),
+  h1="Prêt viager hypothécaire : qui contacter, et dans quel ordre",
+  chapo="Peu d'établissements proposent le prêt viager hypothécaire, et beaucoup de seniors ne savent pas à qui s'adresser. Voici les interlocuteurs possibles, ce que chacun fait, et comment s'y prendre.",
+  minutes=4,
+  points=[("Peu de prêteurs","La plupart des banques ne le proposent pas."),
+          ("Un notaire obligatoire","Le prêt est signé chez lui."),
+          ("En parler en famille","Le prêt réduit ce qui sera transmis.")],
+  body='''
+<h2 id="rappel">Le prêt viager hypothécaire en deux phrases</h2>
+<p>C'est un prêt réservé aux propriétaires, garanti par leur logement, qui ne demande <strong>aucune mensualité</strong> : les intérêts s'ajoutent à la dette, et le tout est remboursé à la fin, en général lors de la succession ou de la vente du bien. Vous restez propriétaire et vous continuez à habiter chez vous. Notre <a href="guide-pret-viager-hypothecaire.html">guide complet</a> détaille le fonctionnement.</p>
+
+<h2 id="interlocuteurs">Les quatre interlocuteurs possibles</h2>
+<ul class="guide-list">
+<li><b>Votre banque.</b> C'est le premier réflexe, mais la plupart des banques de réseau ne proposent pas ce prêt. Si la vôtre le propose, demandez une offre écrite pour pouvoir comparer.</li>
+<li><b>Un établissement spécialisé.</b> Quelques prêteurs seulement le pratiquent en France. Vous pouvez les contacter directement, mais vous n'aurez que leur offre.</li>
+<li><b>Un courtier qui connaît le viager hypothécaire.</b> Il sait quels prêteurs sont actifs, compare leurs conditions, et vérifie avec vous si un <a href="guide-viager-hypothecaire-ou-vente-viager.html">prêt viager, une vente en viager</a> ou un <a href="pret-hypothecaire.html">prêt hypothécaire classique</a> convient mieux.</li>
+<li><b>Votre notaire.</b> Il signe obligatoirement l'acte et inscrit la garantie. Il peut aussi vous conseiller sur la succession et sur ce que le prêt changera pour vos héritiers.</li>
+</ul>
+
+<h2 id="ordre">Dans quel ordre s'y prendre</h2>
+<ol class="guide-list">
+<li><b>Clarifier le besoin</b> : montant, usage (travaux, aide aux enfants, compléter la retraite, rembourser un crédit), délai.</li>
+<li><b>Faire estimer le logement</b> : le montant prêté dépend de sa valeur et de votre âge.</li>
+<li><b>Comparer les solutions</b> avec un courtier ou directement auprès des prêteurs.</li>
+<li><b>En parler en famille</b>, et avec le notaire, avant de signer.</li>
+<li><b>Recevoir l'offre</b>, puis respecter le délai de réflexion de 10 jours prévu par la loi, avant la signature chez le notaire. Les <a href="guide-pret-viager-hypothecaire-etapes.html">étapes détaillées</a> sont dans notre guide.</li>
+</ol>
+
+<h2 id="questions">Les questions à poser avant de signer</h2>
+<ul class="guide-list">
+<li>Quel montant est prêté, et quel sera le montant dû dans 10, 15 ou 20 ans ?</li>
+<li>Quels sont tous les frais : dossier, garantie, notaire, honoraires éventuels ?</li>
+<li>Peut-on rembourser par anticipation, et à quelles conditions ?</li>
+<li>Que se passe-t-il pour les héritiers au décès, et quels sont leurs choix ?</li>
+</ul>
+
+<h2 id="kairn">Et KAIRN ?</h2>
+<p>KAIRN est un courtier en crédit indépendant installé à Lorient depuis 2012, immatriculé à l'ORIAS sous le n° 14003265. Le prêt hypothécaire et le prêt viager hypothécaire font partie de nos spécialités. Nous étudions votre situation, comparons les solutions avec vous et, si vous le souhaitez, avec vos proches, puis accompagnons le dossier jusqu'à la signature chez votre notaire, partout en France et à distance si besoin. L'étude est gratuite.</p>
+''',
+  sim=None, sim_titre="",
+  lien=("pret-viager-hypothecaire.html","Notre service prêt viager hypothécaire"),
+  faqs=[("Qui contacter pour un prêt viager hypothécaire ?","Votre banque si elle le propose, ce qui est rare, un établissement spécialisé directement, ou un courtier qui connaît les quelques prêteurs actifs et peut comparer avec les autres solutions. Le notaire signe dans tous les cas l'acte et peut vous conseiller sur la succession."),
+        ("Les grandes banques proposent-elles le prêt viager hypothécaire ?","La plupart des banques de réseau ne le proposent pas. Il est surtout pratiqué par quelques établissements spécialisés."),
+        ("Mes enfants doivent-ils être d'accord ?","Leur accord n'est pas exigé, mais le prêt réduit ce qui leur sera transmis. Il est préférable d'en parler en famille avant de signer, et de les associer aux rendez-vous si vous le souhaitez."),
+        ("Combien coûte l'accompagnement d'un courtier ?","L'étude est gratuite. Les honoraires éventuels sont fixés dans un mandat écrit et ne peuvent être payés qu'une fois le prêt obtenu.")]
+),
+dict(
+  f="guide-choisir-courtier-assurance-pret.html",
+  date="2026-12-22",
+  court="Choisir son courtier en assurance de prêt",
+  tag="Assurance de prêt",
+  seo=("Assurance de prêt : faut-il passer par un courtier ? | KAIRN",
+       "Changer d'assurance de prêt avec la loi Lemoine : ce que fait un courtier, comment le choisir, les points à vérifier sur les garanties et les signaux d'alerte."),
+  h1="Assurance de prêt : comment choisir son courtier",
+  chapo="Depuis la loi Lemoine, vous pouvez changer d'assurance de prêt à tout moment. Encore faut-il comparer des garanties équivalentes et faire accepter le changement par la banque. C'est là qu'un courtier est utile.",
+  minutes=4,
+  points=[("À tout moment","Grâce à la loi Lemoine."),
+          ("Garanties équivalentes","La banque ne peut refuser que sur ce point."),
+          ("Calcul gratuit","De l'économie possible, chez KAIRN.")],
+  body='''
+<h2 id="role">Ce que fait un courtier en assurance de prêt</h2>
+<p>Il compare les contrats du marché avec celui de votre banque, vérifie que les garanties sont au moins équivalentes à celles exigées par votre prêteur, prépare la demande de substitution et suit la réponse de la banque. Pour vous, l'enjeu est souvent une économie sur le coût total de l'assurance, à garanties égales. Voir notre guide sur la <a href="guide-assurance-pret-loi-lemoine.html">loi Lemoine</a>.</p>
+
+<h2 id="criteres">Les critères pour le choisir</h2>
+<ul class="guide-list">
+<li><b>L'ORIAS.</b> Un intermédiaire en assurance doit être immatriculé, vérifiable sur orias.fr.</li>
+<li><b>La comparaison à garanties égales.</b> Un tarif plus bas avec des garanties moindres sera refusé par la banque, ou vous couvrira moins bien.</li>
+<li><b>Le suivi de la substitution.</b> Il doit gérer l'envoi à la banque, la réponse et l'avenant, pas seulement vous donner un devis.</li>
+<li><b>Les situations de santé.</b> En cas de <a href="guide-assurance-pret-risque-aggrave-aeras.html">risque aggravé</a>, il doit connaître la convention AERAS et le <a href="guide-assurance-pret-questionnaire-sante.html">droit à l'oubli</a>.</li>
+<li><b>La transparence.</b> Le coût total sur la durée restante, pas seulement la mensualité.</li>
+</ul>
+
+<h2 id="alerte">Les signaux qui doivent vous alerter</h2>
+<ul class="guide-list">
+<li>Une économie annoncée sans avoir vu votre offre de prêt ni la fiche standardisée d'information.</li>
+<li>Aucune mention des garanties, seulement un prix.</li>
+<li>Une pression pour résilier avant que la banque ait accepté le nouveau contrat.</li>
+</ul>
+
+<h2 id="kairn">Et KAIRN ?</h2>
+<p>KAIRN est un courtier en crédit indépendant installé à Lorient depuis 2012, immatriculé à l'ORIAS sous le n° 14003265. Nous calculons gratuitement l'économie possible sur votre assurance de prêt, comparons à garanties équivalentes et suivons la substitution auprès de votre banque, à Lorient comme partout en France.</p>
+''',
+  sim="sim_assurance", sim_titre="Estimez votre économie",
+  lien=("assurance-emprunteur.html","Notre service assurance de prêt"),
+  faqs=[("Faut-il passer par un courtier pour changer d'assurance de prêt ?","Ce n'est pas obligatoire, mais un courtier compare les contrats à garanties équivalentes, prépare la demande de substitution et suit la réponse de la banque, ce qui évite la plupart des refus."),
+        ("La banque peut-elle refuser le changement d'assurance ?","Seulement si les garanties du nouveau contrat ne sont pas équivalentes à celles qu'elle exige. Un refus doit être motivé par écrit."),
+        ("Combien coûte un courtier en assurance de prêt ?","Chez KAIRN, le calcul de l'économie possible est gratuit. Les éventuels honoraires sont annoncés dès le départ.")]
+),
 ]
 
 for _g in GUIDES_PRO_ASSUR:

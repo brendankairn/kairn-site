@@ -521,12 +521,15 @@ for g in GUIDES:
     toc = "".join('<li><a href="#%s">%s</a></li>' % (a, _re.sub(r"^\d+\. ", "", t)) for a,t in _re.findall(r'<h2 id="([^"]+)">([^<]+)</h2>', g["body"]))
     pts = "".join(f'<div><b>{b}</b><span>{s}</span></div>' for b,s in g["points"])
     simfn = globals()[g["sim"]] if g.get("sim") else None
+    _cta_in = f'''<div class="panel guide-inline-cta" style="margin:28px 0;border-left:4px solid var(--accent,#7091a6)"><p style="margin:0 0 6px;font-weight:700;color:var(--text)">Votre situation ressemble à celle-ci ?</p><p class="fine" style="margin:0 0 14px">Un expert KAIRN en {g["tag"].lower()} étudie votre dossier gratuitement et vous rappelle sous 24 h. Nos honoraires ne sont dus qu'une fois votre financement obtenu.</p><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primary btn-sm" type="button" data-callback>Être rappelé</button><a class="btn btn-outline btn-sm num" href="tel:{TEL}">{PHONE}</a></div></div>'''
+    _h2s=[m.start() for m in _re.finditer(r'<h2 id=', g["body"])]
+    _gbody = (g["body"][:_h2s[2]]+_cta_in+g["body"][_h2s[2]:]) if len(_h2s)>=4 else g["body"]+_cta_in
     body = f'''
 <section class="dark page-hero guide-hero">{HEXWM}<div class="wrap"><p class="crumbs"><a href="index.html">Accueil</a> / <a href="{GUIDES_HUB}">Guides</a> / {g["court"]}</p>
 <span class="eyebrow">Guide · {g["tag"]}</span><h1 style="margin-top:14px;max-width:24ch">{g["h1"]}</h1><p class="lead" style="margin-top:18px">{g["chapo"]}</p>
 <p class="guide-meta">Par {('<a href="'+g["auteur"][1]+'" style="color:inherit">'+g["auteur"][0]+'</a>, '+g["auteur"][2]) if g.get("auteur") else "l'équipe KAIRN"} · mis à jour le {_date_fr(g.get("date",GUIDE_DATE))} · {g["minutes"]} min de lecture</p></div></section>
 <section class="section white"><div class="wrap guide-grid">
-<article class="guide-body"><div class="guide-points">{pts}</div>{g["body"]}</article>
+<article class="guide-body"><div class="guide-points">{pts}</div>{_gbody}</article>
 <aside class="guide-aside"><nav class="panel guide-toc" aria-label="Sommaire"><h3>Sommaire</h3><ol>{toc}</ol></nav>
 <div class="panel guide-cta"><h3>Un avis sur votre situation ?</h3><p class="fine">Un expert KAIRN étudie votre dossier gratuitement et vous répond sous 24 h.</p>
 <button class="btn btn-primary" type="button" data-callback style="width:100%;justify-content:center">Être rappelé</button>

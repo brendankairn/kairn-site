@@ -439,9 +439,13 @@ part = page_hero("Nos partenaires","Nos partenaires","Un réseau solide <span cl
 <div><div class="section-head"><span class="eyebrow">Vente immobilière</span><h2>Choizimmo, pour choisir son agence</h2><p class="lead">Choizimmo est un comparateur gratuit et sans engagement qui aide les vendeurs à choisir l'agence immobilière la plus adaptée à leur bien, à partir des ventes enregistrées par l'État (DVF). Le vendeur estime son bien en ligne, puis un conseiller le visite, affine le prix et lui présente les agences qui vendent le mieux les biens comme le sien.</p><p style="margin-top:14px"><a class="btn btn-outline" href="https://choizimmo.fr">Découvrir Choizimmo {I["arrow"]}</a></p></div></div>
 <div><a href="https://choizimmo.fr" style="display:inline-block;text-decoration:none">{logos([("Choizimmo","choizimmo")])}</a></div>
 </div></section>
+<section class="section white"><div class="wrap split">
+<div><div class="section-head"><span class="eyebrow">Marchands de biens</span><h2>LeBonFlip, la communauté des marchands de biens</h2><p class="lead">LeBonFlip réunit des marchands de biens de toute la France autour d'une communauté d'entraide, d'outils gratuits comme un simulateur de marge, d'une newsletter et d'un club privé pour sécuriser ses opérations. De notre côté, nous accompagnons les marchands de biens dans le financement de leurs opérations d'achat-revente, en nom propre comme en société.</p><p style="margin-top:14px"><a class="btn btn-outline" href="https://lebonflip.com">Découvrir LeBonFlip {I["arrow"]}</a> <a class="btn btn-outline" href="guide-pret-marchand-de-biens.html">Financer une opération de marchand de biens {I["arrow"]}</a></p></div></div>
+<div><a href="https://lebonflip.com" style="display:inline-block;text-decoration:none">{logos([("LeBonFlip","lebonflip")])}</a></div>
+</div></section>
 <section class="section" style="padding-block:28px 0"><div class="wrap"><p class="fine">Liste non exhaustive. Les marques et logos cités appartiennent à leurs propriétaires respectifs. KAIRN est un courtier indépendant : aucun de ces établissements ne détient de participation dans le cabinet.</p></div></section>
 {cta_band()}'''
-page("partenaires.html","Nos partenaires · Banques, notaires et assureurs · KAIRN","Les banques, notaires, spécialistes de l'assurance de prêt et partenaires immobiliers avec lesquels KAIRN, courtier à Lorient, travaille pour financer votre projet.",part)
+page("partenaires.html","Nos partenaires · Banques, notaires et assureurs · KAIRN","Les banques, notaires, spécialistes de l'assurance de prêt et partenaires immobiliers (Choizimmo, LeBonFlip) avec lesquels KAIRN, courtier à Lorient, travaille pour financer votre projet.",part)
 
 def _rv(txt, nom, ctx):
     return f'<article class="review"><div class="stars" aria-label="5 étoiles sur 5">★★★★★</div><p>« {txt} »</p><footer><b>{nom}</b>{ctx} · Avis Google</footer></article>'

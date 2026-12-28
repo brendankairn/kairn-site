@@ -143,6 +143,7 @@ dict(
 
 <h2 id="notre-role">Notre rôle</h2>
 <p>Nous travaillons avec des banques régionales, des banques privées et des financeurs spécialisés qui connaissent l'activité de marchand de biens. Nous mettons votre opération en concurrence, et nous suivons le dossier jusqu'au déblocage des fonds, pour que vous puissiez signer l'achat dans les délais du compromis.</p>
+<p>Pour vous former et échanger avec d'autres marchands de biens, nous recommandons <a href="https://lebonflip.com">LeBonFlip</a>, notre partenaire : une communauté, des outils gratuits comme un simulateur de marge, et un club pour avancer entouré.</p>
 ''',
   sim="sim_pro", sim_titre="Simulez le financement de votre opération",
   lien=("pret-professionnel.html","Notre service prêt professionnel"),

@@ -229,7 +229,7 @@ dict(
 </tbody></table></div>
 
 <h2 id="kairn">Et KAIRN ?</h2>
-<p>Nous sommes un cabinet de courtage installé à Lorient depuis 2012, inscrit à l'ORIAS sous le n° 14003265. Neuf personnes, plus de 20 banques partenaires, une note de 5,0 sur 208 avis Google. Nous traitons le prêt immobilier, le terrain + construction, le regroupement de crédits, le prêt professionnel, le prêt hypothécaire et l'assurance de prêt. L'étude est gratuite et nos honoraires ne sont dus qu'une fois votre financement obtenu.</p>
+<p>Nous sommes un cabinet de courtage installé à Lorient depuis 2012, inscrit à l'ORIAS sous le n° 14003265. Neuf personnes, plus de 20 banques partenaires, une note de 5,0 sur 208 avis Google. Nous traitons le prêt immobilier, le terrain + construction, le regroupement de crédits, le prêt professionnel, le prêt hypothécaire et l'assurance de prêt. L'étude est gratuite et nos honoraires ne sont dus qu'une fois votre financement obtenu. Tout sur notre agence : <a href="courtier-lorient.html">votre courtier à Lorient</a>.</p>
 ''',
   sim="sim_capacite", sim_titre="Combien pouvez-vous emprunter ?",
   lien=("courtier-lorient.html","Notre agence de Lorient"),

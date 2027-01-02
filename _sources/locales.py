@@ -12,8 +12,15 @@ ZONES = [
   intro="<p>Le courtage immobilier à Lorient, c'est d'abord connaître les banques du secteur et leurs critères. Acheter un appartement en centre-ville, une maison à Keryado ou à Merville, un premier logement près de la gare ou un bien à rénover : chaque projet lorientais a ses contraintes. Nous savons quelles banques financent volontiers les biens anciens avec travaux, lesquelles regardent d'abord la stabilité du contrat de travail, et lesquelles acceptent un apport réduit.</p><p>Beaucoup de nos clients travaillent sur le port, à l'arsenal, à l'hôpital du Scorff, dans l'agroalimentaire ou à leur compte. Chaque profil se présente différemment à une banque : c'est précisément notre métier. Côté Finistère, nous sommes aussi votre <a href='courtier-quimperle.html'>courtier à Quimperlé</a>, à une vingtaine de minutes.</p>",
   projets=[("Premier achat","Budget réel, attestation de financement, dispositifs d'aide à l'accession."),("Achat avec travaux","Financer le bien et la rénovation dans un seul prêt."),("Investissement locatif","Studio étudiant, colocation, immeuble de rapport."),("Renégociation","Faire baisser le coût d'un prêt en cours.")],
   communes="Lorient, Lanester, Ploemeur, Larmor-Plage, Quéven, Caudan, Hennebont, Inzinzac-Lochrist, Guidel, Gâvres, Port-Louis, Riantec, Locmiquélic.",
+  local_h="Pourquoi choisir un courtier lorientais ?",
+  local="""<p>Un courtier à Lorient, ce n'est pas seulement un intermédiaire qui envoie votre dossier à plusieurs banques. C'est une équipe qui connaît les agences du pays de Lorient, sait comment elles lisent un dossier et peut vous rencontrer en face à face. KAIRN est installé à Lorient depuis 2012 : neuf personnes, plus de 20 banques partenaires et une note de 5,0 sur Google, portée par des clients qui habitent pour beaucoup Lorient et ses environs.</p>
+<p><b>Ce que nous faisons pour vous.</b> Nous calculons votre budget réel, y compris les frais de notaire, l'assurance et la garantie. Nous montons un dossier complet, puis nous le présentons aux banques qui correspondent à votre profil. Nous comparons les offres sur leur coût total, pas seulement sur le taux, et nous vous suivons jusqu'à la signature chez le notaire. L'étude est gratuite, nous répondons sous 24 h, et nos honoraires ne sont dus qu'une fois votre financement obtenu.</p>
+<p><b>Tous vos projets, une seule équipe.</b> Achat de résidence principale, <a href="faire-construire-lorient.html">terrain et construction à Lorient</a>, <a href="pret-professionnel.html">prêt professionnel</a> pour un commerce ou un cabinet, <a href="regroupement-credits-lorient.html">regroupement de crédits à Lorient</a>, <a href="pret-hypothecaire-lorient.html">prêt hypothécaire à Lorient</a> ou <a href="assurance-emprunteur.html">assurance de prêt</a> : chaque dossier est suivi par un conseiller et une coordinatrice. Vous pouvez découvrir <a href="cabinet.html">l'équipe du cabinet</a> et <a href="avis-clients.html">les avis de nos clients</a>.</p>
+<p><b>Comment bien choisir ?</b> Vérifiez l'inscription à l'ORIAS (la nôtre : 14003265), la façon dont le courtier est payé et le nombre de banques qu'il consulte vraiment. Nous avons détaillé ces critères dans notre guide <a href="guide-choisir-courtier-lorient.html">quel courtier choisir à Lorient</a>.</p>""",
   faqs=[("Où se trouve votre agence à Lorient ?","Au 8 mail Jeanne Villepreux-Power, 56100 Lorient. Nous vous recevons du lundi au vendredi et le samedi sur rendez-vous. Le premier échange peut aussi se faire par téléphone ou en visio."),
         ("Travaillez-vous avec les banques lorientaises ?","Oui, avec plus de 20 établissements, dont les réseaux mutualistes très présents en Bretagne et les banques nationales. Nous mettons votre dossier en concurrence pour obtenir le meilleur ensemble taux, assurance et frais."),
+        ("Combien coûte un courtier à Lorient ?","L'étude de votre projet est gratuite. Nos honoraires ne sont dus qu'une fois votre financement obtenu, et ils sont annoncés par écrit avant tout engagement. Le gain obtenu sur le taux, l'assurance et les frais dépasse souvent ce coût : nous vous montrons le calcul. Voir aussi <a href='guide-cout-courtier-credit.html'>combien coûte un courtier</a>."),
+        ("Quel courtier choisir à Lorient ?","Un courtier inscrit à l'ORIAS, transparent sur sa rémunération, qui consulte réellement plusieurs banques et connaît le secteur. KAIRN remplit ces critères depuis 2012, avec plus de 20 banques partenaires et une note de 5,0 sur Google. Nos critères détaillés sont dans le guide <a href='guide-choisir-courtier-lorient.html'>quel courtier choisir à Lorient</a>."),
         ("Combien de temps pour un accord à Lorient ?","Un accord de principe arrive en général en quelques jours, une offre de prêt sous 2 à 4 semaines. Nous suivons le dossier jusqu'à la signature chez le notaire.")]),
 
  dict(f="courtier-pays-de-lorient.html", nom="le pays de Lorient", court="Pays de Lorient",
@@ -298,6 +305,12 @@ ZONES = [
         ("Quels financements proposez-vous ?","Crédit immobilier, prêt professionnel, regroupement de crédits, prêt hypothécaire, assurance de prêt, ainsi que des solutions patrimoniales comme le viager hypothécaire.")]),
 ]
 
+def a_nom(n):
+    if n.startswith("le pays"): return "au "+n[3:]
+    if n.startswith("le "): return "dans "+n
+    if n.startswith("la "): return "en "+n[3:]
+    return "à "+n
+
 def zone_links(exclude=None):
     return "".join(f'<a class="chip" href="{z["f"]}">{z["court"]}</a>' for z in ZONES if z["f"]!=exclude)
 
@@ -307,7 +320,7 @@ for z in ZONES:
 <div class="prose"><span class="eyebrow">{z["court"]}</span><h2 style="color:var(--text)">{z["intro_h"]}</h2>{z["intro"]}</div>
 <div class="panel">{ticks(z["projets"])}</div></div></section>{f'\n<section class="section" style="padding-top:0"><div class="wrap"><div class="prose" style="max-width:820px"><span class="eyebrow">Bon à savoir</span><h2 style="color:var(--text)">{z["local_h"]}</h2>{z["local"]}</div></div></section>' if z.get("local") else ""}
 <section class="section white"><div class="wrap">
-<div class="section-head"><span class="eyebrow">Nos expertises</span><h2>Tous vos financements, à {z["nom"]}</h2></div>
+<div class="section-head"><span class="eyebrow">Nos expertises</span><h2>Tous vos financements, {a_nom(z["nom"])}</h2></div>
 <div class="cards">{"".join(f'<a class="card" href="{f}"><div class="ico">{I[i]}</div><span class="tag">{tag}</span><h3>{t}</h3><p>{d}</p><span class="more">Découvrir {I["arrow"]}</span></a>' for f,i,t,tag,d,k in EXPERTISES)}</div></div></section>
 <section class="section"><div class="wrap">
 <div class="section-head"><span class="eyebrow">Simulateur</span><h2>Combien pouvez-vous emprunter ?</h2></div>{sim_capacite("z"+z["f"][8:12])}</div></section>
@@ -318,5 +331,5 @@ for z in ZONES:
 <h3 style="font-size:1rem;letter-spacing:.06em;margin-top:22px">Nos autres secteurs</h3><div class="chips" style="margin-top:10px">{zone_links(z["f"])}</div>{services_chips(z["f"])}</div>
 </div></section>
 <section class="section"><div class="wrap split"><div class="section-head"><span class="eyebrow">Questions fréquentes</span><h2>Vos questions</h2></div>{faq(z["faqs"])}</div></section>
-{cta_band(f"Un projet à {z['nom']} ?")}'''
+{cta_band(f"Un projet {a_nom(z['nom'])} ?")}'''
     page(z["f"], z["seo"][0], z["seo"][1], body, local=z, extra_head=faq_schema(z["faqs"]))
